@@ -1,0 +1,12 @@
+import ReplayWidePairFeedbackFrameBoundary1728
+
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.History.Scaffold.LinearBoundary.periods_declines
+#print axioms CanonicalResidual.WidePairSupport.Capacity.SeparatedMenus.QuietBlocks.FeedbackPadding.FrameBoundary.recognized_declines
+#print axioms CanonicalResidual.WidePairSupport.Capacity.SeparatedMenus.QuietBlocks.FeedbackPadding.FrameBoundary.reduction_declines
+#print axioms CanonicalResidual.WidePairSupport.Capacity.SeparatedMenus.QuietBlocks.FeedbackPadding.FrameBoundary.portfolio_cannot_cover_sat
+#print axioms CanonicalResidual.WidePairSupport.Capacity.SeparatedMenus.QuietBlocks.FeedbackPadding.FrameBoundary.decideCNF_agrees
+#print axioms CanonicalResidual.WidePairSupport.Capacity.SeparatedMenus.QuietBlocks.FeedbackPadding.FrameBoundary.decideCNF_poly
+#print axioms CanonicalResidual.WidePairSupport.Capacity.SeparatedMenus.QuietBlocks.FeedbackPadding.FrameBoundary.Replay.positive_image_declines
+#print axioms CanonicalResidual.WidePairSupport.Capacity.SeparatedMenus.QuietBlocks.FeedbackPadding.FrameBoundary.Replay.matched_images_decline
+#print axioms CanonicalResidual.WidePairSupport.Capacity.SeparatedMenus.QuietBlocks.FeedbackPadding.FrameBoundary.Replay.binary_control
+

@@ -1,0 +1,27 @@
+import ResidualIncidenceSaturatedOneSharedMinor
+
+#print axioms CanonicalResidual.WideAuxiliary.JointBoundary.phase_majority_of_triples
+#print axioms CanonicalResidual.WideAuxiliary.JointBoundary.phase_majority
+#print axioms CanonicalResidual.WideAuxiliary.JointBoundary.OneShared.extends_triples
+#print axioms CanonicalResidual.WideAuxiliary.JointBoundary.OneShared.wing_external
+#print axioms CanonicalResidual.WideAuxiliary.JointBoundary.OneShared.shared_external
+#print axioms CanonicalResidual.WideAuxiliary.JointBoundary.OneShared.capacity
+#print axioms CanonicalResidual.WideAuxiliary.JointBoundary.OneShared.aligned_capacity
+#print axioms CanonicalResidual.WideAuxiliary.JointBoundary.OneShared.opposite_capacity
+#print axioms CanonicalResidual.WideAuxiliary.JointBoundary.OneShared.needs_two
+#print axioms CanonicalResidual.WideAuxiliary.JointBoundary.OneShared.row_exact
+#print axioms CanonicalResidual.WideAuxiliary.JointBoundary.OneShared.source_width
+#print axioms CanonicalResidual.WideAuxiliary.JointBoundary.OneShared.source_contains
+#print axioms CanonicalResidual.WideAuxiliary.JointBoundary.OneShared.source_exact
+#print axioms CanonicalResidual.WideAuxiliary.JointBoundary.OneShared.source_aux_count
+#print axioms CanonicalResidual.WideAuxiliary.JointBoundary.OneShared.no_direct_projection
+#print axioms CanonicalResidual.WideAuxiliary.JointBoundary.OneShared.source_direct_declines
+#print axioms CanonicalResidual.WideAuxiliary.JointBoundary.OneShared.extends_restrict_list
+#print axioms CanonicalResidual.WideAuxiliary.JointBoundary.OneShared.restriction_lower
+#print axioms CanonicalResidual.WideAuxiliary.JointBoundary.OneShared.source_minor_requires_two
+#print axioms CanonicalResidual.WideAuxiliary.JointBoundary.OneShared.direct_declines_from_minor
+#print axioms CanonicalResidual.WideAuxiliary.JointBoundary.OneShared.Controls.minor_replays
+#print axioms CanonicalResidual.WideAuxiliary.JointBoundary.OneShared.Controls.original_width
+#print axioms CanonicalResidual.WideAuxiliary.JointBoundary.OneShared.Controls.original_direct_declines
+#print axioms CanonicalResidual.WideAuxiliary.JointBoundary.OneShared.Controls.aligned_pair_one_suffices
+#print axioms CanonicalResidual.WideAuxiliary.JointBoundary.OneShared.Controls.aligned_pair_zero_impossible

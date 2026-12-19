@@ -1,0 +1,11 @@
+# Milestone 289 — Short resolution before affine extraction
+
+`NarrowAffine.narrow` enumerates one round of ordered pairs of input clauses and their complementary pivots. It deduplicates the literals of each resolvent and keeps rows of width at most three. `strengthen_exact` proves equality of models on every assignment. For an input of (m) clauses of width at most three, `narrow_count` bounds the number of appended rows, including repeated rows, by (3m^2).
+
+The binary-encoding proof charges the pair enumeration, pivot and width tests, literal removal and deduplication, and the existing affine extraction and decision procedure. `partial_poly` also charges the fallback to the width-four refuter. `partial_exact` certifies any definite answer, and `partial_preserves` preserves every definite answer of the fallback.
+
+The comparison uses the K3,3 parity formula from #288. Replace one clause (x_0 \lor x_1 \lor x_2) by (x_0 \lor t) and \(\neg t \lor x_1 \lor x_2\) with fresh (t=x_9). Resolving on (t) restores the clause and makes the original contradictory vertex equations available to the affine extractor. Direct extraction on the split input yields a system satisfied by the all-false assignment. The width-four invariant survives via the signed substitution (t=\neg x_0). It sends the two new source clauses to a tautology and the removed source clause, respectively, and commutes with each splitting rule up to exchanging its premises. The source table and candidate pool of the actual #287 refuter are covered by that invariant. `strict_fixture` states the three outcomes on the same formula.
+
+This comparison concerns direct affine extraction and the #287 width-four refuter. It leaves the behavior of other affine recognizers on the example open. It gives a polynomial-cost partial procedure for arbitrary encoded input, with a proved strict gain over the two stated baselines on this input. Completeness for arbitrary 3-CNF remains open.
+
+Replay, in order, with `pwsh -NoProfile -File work/check-research-lean.ps1 -Source` and each of `outputs/ResidualPhaseNarrowAffine.lean`, `outputs/ResidualPhaseNarrowAffineNative.lean`, `outputs/ResidualPhaseNarrowAffineTransport.lean`, and `outputs/ResidualPhaseNarrowAffineFixture.lean`.

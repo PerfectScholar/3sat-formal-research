@@ -1,0 +1,22 @@
+import ResidualImplicationSyndromeLeafBatchReplay
+
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.Batch.mem_others
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.Batch.summarize_exact
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.Batch.patch
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.Batch.reduced_sat
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.Batch.finish_exact
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.Batch.solve_exact
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.Batch.solveRaw_exact
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.Batch.sameRows_exact
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.Batch.solveWith_exact
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.Batch.others_poly
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.Batch.port_poly
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.Batch.survey_poly
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.Batch.reduced_poly
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.Batch.solve_poly
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.Batch.solveRaw_poly
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.Batch.sameRows_poly
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.Batch.solveWith_poly
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.Batch.Replay.forgetting_port_changes_rank
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.Batch.Replay.ready_first_choice_can_stall
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.Batch.Replay.batch_can_hide_a_second_cut

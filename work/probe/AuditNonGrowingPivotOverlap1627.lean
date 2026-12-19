@@ -1,0 +1,29 @@
+import ReplayNonGrowingPivotOverlap1627
+
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.packet_count
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.overlap_forces
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.covered_exact
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.pick_spec
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.pick_forces
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.contract_exact
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.step_sat
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.covered_poly
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.tails_poly
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.pick_poly
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.contract_poly
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.step_poly
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.contract_length
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.contract_literals
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.contract_decreases
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.advance_poly
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.saturate_sat
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.saturate_fixed
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.saturate_poly
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.Replay.single_control
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.Replay.shared_escapes_previous_passes
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.Replay.shared_contracts
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.Replay.signed_contracts
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.Replay.reordered_contracts
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.Replay.same_name_contradiction
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.Replay.same_name_unsatisfiable
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.Replay.repeated_overlap

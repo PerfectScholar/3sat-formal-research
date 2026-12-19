@@ -1,0 +1,17 @@
+import ResidualWidePairIndexedStall
+import ResidualWidePairIndexedStallPairs
+
+#print axioms CanonicalResidual.WidePairSupport.IndexedProbing.Closure.catalogue_mem_lit
+#print axioms CanonicalResidual.WidePairSupport.IndexedProbing.Closure.no_singleton_verdict_iff
+#print axioms CanonicalResidual.WidePairSupport.IndexedProbing.Closure.round_stalls_iff
+#print axioms CanonicalResidual.WidePairSupport.IndexedProbing.Closure.run_after_halt
+#print axioms CanonicalResidual.WidePairSupport.IndexedProbing.Closure.finish_stalls_iff
+#print axioms CanonicalResidual.WidePairSupport.IndexedProbing.Closure.Fano.full_unsat
+#print axioms CanonicalResidual.WidePairSupport.IndexedProbing.Closure.Fano.punctured_sat
+#print axioms CanonicalResidual.WidePairSupport.IndexedProbing.Closure.Fano.full_pair_answers
+#print axioms CanonicalResidual.WidePairSupport.IndexedProbing.Closure.Fano.pair_marks_in_conditional
+#print axioms CanonicalResidual.WidePairSupport.IndexedProbing.Closure.Fano.pair_marks_refute
+#print axioms CanonicalResidual.WidePairSupport.IndexedProbing.Closure.Fano.punctured_same_pair_sat
+#print axioms CanonicalResidual.WidePairSupport.IndexedProbing.Closure.Fano.conditional_rejects_full
+#print axioms CanonicalResidual.WidePairSupport.IndexedProbing.Closure.Fano.portfolio_rejects_full
+

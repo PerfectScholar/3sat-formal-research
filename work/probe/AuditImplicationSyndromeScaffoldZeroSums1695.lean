@@ -1,0 +1,25 @@
+import ResidualImplicationSyndromeScaffoldZeroSumsNative
+import ResidualImplicationSyndromeScaffoldZeroSumsReplay
+
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.History.Scaffold.Periods.Counting.Differences.ZeroSums.plus_length
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.History.Scaffold.Periods.Counting.Differences.ZeroSums.dot_plus
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.History.Scaffold.Periods.Counting.Differences.ZeroSums.zeroSum_exact
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.History.Scaffold.Periods.Counting.Differences.ZeroSums.zeroSum_signatures_exact
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.History.Scaffold.Periods.Counting.Differences.ZeroSums.entry_value
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.History.Scaffold.Periods.Counting.Differences.ZeroSums.links_width
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.History.Scaffold.Periods.Counting.Differences.ZeroSums.links_sound
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.History.Scaffold.Periods.Counting.Differences.ZeroSums.bank_units
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.History.Scaffold.Periods.Counting.Differences.ZeroSums.bank_links
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.History.Scaffold.Periods.Counting.Differences.ZeroSums.contract_exact
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.History.Scaffold.Periods.Counting.Differences.ZeroSums.decideCNF_exact
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.History.Scaffold.Periods.Counting.Differences.ZeroSums.decideCNF_retains
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.History.Scaffold.Periods.Counting.Differences.ZeroSums.plus_poly
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.History.Scaffold.Periods.Counting.Differences.ZeroSums.zeroSum_poly
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.History.Scaffold.Periods.Counting.Differences.ZeroSums.link_poly
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.History.Scaffold.Periods.Counting.Differences.ZeroSums.links_poly
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.History.Scaffold.Periods.Counting.Differences.ZeroSums.bankFor_poly
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.History.Scaffold.Periods.Counting.Differences.ZeroSums.contract_poly
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.History.Scaffold.Periods.Counting.Differences.ZeroSums.finish_poly
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.History.Scaffold.Periods.Counting.Differences.ZeroSums.decideCNF_poly
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.History.Scaffold.Periods.Counting.Differences.ZeroSums.Replay.good_sat
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.History.Scaffold.Periods.Counting.Differences.ZeroSums.Replay.bad_unsat

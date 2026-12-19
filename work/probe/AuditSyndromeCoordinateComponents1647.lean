@@ -1,0 +1,34 @@
+import ReplaySyndromeCoordinateComponents1647
+import ReplaySyndromeCoordinateGraph1647
+
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.CoordinateComponents.layout_perm
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.CoordinateComponents.layout_separated
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.CoordinateComponents.mask_length
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.CoordinateComponents.choices_groups
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.CoordinateComponents.choices_perm
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.CoordinateComponents.split_exact
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.CoordinateComponents.attempt_sound
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.CoordinateComponents.attempt_total
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.CoordinateComponents.attempt_total_localCuts
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.CoordinateComponents.layout_poly
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.CoordinateComponents.attempt_poly
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.CoordinateComponents.solve_sound
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.CoordinateComponents.solve_retains
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.CoordinateComponents.solve_poly
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.CoordinateComponents.successful_prefix_bound
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.CoordinateComponents.prefix_survives
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.CoordinateComponents.cut_solution_lower
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.CoordinateComponents.Replay.interleaved_refuses_small_cap
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.CoordinateComponents.Replay.replay_quiet
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.CoordinateComponents.Replay.replay_old_refuses
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.CoordinateComponents.Replay.replay_components_decide
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.CoordinateComponents.Replay.replay_same_cap_decides
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.CoordinateComponents.Replay.replay_default_unpartitioned_refuses
+#print axioms CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Representatives.Syndrome.Closure.Split.attempt_sound
+#print axioms CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Representatives.Syndrome.Closure.Split.attempt_poly
+#print axioms CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Representatives.Syndrome.Closure.Split.attempt_retains
+#print axioms CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Representatives.Syndrome.Closure.Split.attemptCNF_sound
+#print axioms CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Representatives.Syndrome.Closure.Split.attemptCNF_poly
+#print axioms CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Representatives.Syndrome.Closure.Split.P_eq_NP_if_total
+#print axioms CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Representatives.Syndrome.Closure.Split.Replay.sample_simple
+

@@ -1,0 +1,33 @@
+import ResidualCNFParityEliminationMatchingComponentHallControls
+
+#print axioms CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Matching.Hardness.Bounded.conflict_symm
+#print axioms CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Matching.Hardness.Bounded.live_of_choice
+#print axioms CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Matching.Hardness.Bounded.menu_nodup
+#print axioms CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Matching.Hardness.Bounded.port_injective
+#print axioms CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Matching.Hardness.Bounded.clash_of_conflict
+#print axioms CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Matching.Hardness.Bounded.component_card_le
+#print axioms CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Matching.Hardness.Bounded.conflict_label_eq
+#print axioms CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Matching.Hardness.Bounded.componentFibre_card_le
+#print axioms CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Matching.Hardness.Bounded.respectsConflicts_exact
+#print axioms CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Matching.Hardness.Bounded.componentLists_length
+#print axioms CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Matching.Hardness.Bounded.componentProbe_sound
+#print axioms CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Matching.Hardness.Bounded.componentProbe_of_matchable
+#print axioms CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Matching.Hardness.Bounded.hall_deficit_le_charge_shortfall
+#print axioms CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Matching.Hardness.Bounded.component_matchable_of_charge
+#print axioms CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Matching.Hardness.Bounded.componentProbe_refusal_deficit
+#print axioms CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Matching.Hardness.Bounded.ternary_menu_charge
+#print axioms CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Matching.Hardness.Bounded.componentProbe_of_charge
+#print axioms CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Matching.Hardness.Bounded.componentProbe_of_ternary_menus
+#print axioms CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Matching.Hardness.Bounded.respectsConflicts_poly
+#print axioms CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Matching.Hardness.Bounded.positiveAttempt_poly
+#print axioms CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Matching.Hardness.Bounded.componentProbe_poly
+#print axioms CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Matching.Hardness.Bounded.runWithComponents_poly
+#print axioms CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Matching.Hardness.Bounded.runWithComponents_exact
+#print axioms CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Matching.Hardness.Bounded.runWithComponents_extends
+#print axioms CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Matching.Hardness.Bounded.emitted_menus_three
+#print axioms CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Matching.Hardness.Bounded.pathControl_new_accepts
+#print axioms CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Matching.Hardness.Bounded.pathControls_same_matching_instance
+#print axioms CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Matching.Hardness.Bounded.pathControl_matching_can_miss
+#print axioms CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Matching.Hardness.Bounded.pathControl_matching_refusal_can_be_unsat
+#print axioms CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Matching.Hardness.every_option_feasible
+#print axioms CanonicalResidual.SemanticSupport.ChoiceMatching.conflict_poly

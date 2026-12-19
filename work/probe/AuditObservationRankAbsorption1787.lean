@@ -1,0 +1,30 @@
+import ReplayObservationRankAbsorption1787
+
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.Shared.Absorbed.promoted_visible
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.Shared.Absorbed.board_pin_equiv
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.Shared.Absorbed.equal_models_same_rank
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.Shared.Absorbed.rank_promoted_add
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.Shared.Absorbed.residual_rank_bound
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.Shared.Absorbed.validate_sound
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.Shared.Absorbed.certifies_empty
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.Shared.Absorbed.finish_exact
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.Shared.Absorbed.closed_sat
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.Shared.Absorbed.solve_exact
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.Shared.Absorbed.solve_retains
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.Shared.Absorbed.solve_of_cleared
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.Shared.Absorbed.finish_poly
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.Shared.Absorbed.solve_poly
+#print axioms CanonicalResidual.MonochromaticLinearPadding.Recovery.ExactOne.SharedStack.Absorbed.solve_exact
+#print axioms CanonicalResidual.MonochromaticLinearPadding.Recovery.ExactOne.SharedStack.Absorbed.solve_retains
+#print axioms CanonicalResidual.MonochromaticLinearPadding.Recovery.ExactOne.SharedStack.Absorbed.solve_of_cleared
+#print axioms CanonicalResidual.MonochromaticLinearPadding.Recovery.ExactOne.SharedStack.Absorbed.solve_poly
+#print axioms CanonicalResidual.MonochromaticLinearPadding.Recovery.ExactOne.SharedStack.Absorbed.Replay.raw_unit_geometry
+#print axioms CanonicalResidual.MonochromaticLinearPadding.Recovery.ExactOne.SharedStack.Absorbed.Replay.raw_unit_certificate
+#print axioms CanonicalResidual.MonochromaticLinearPadding.Recovery.ExactOne.SharedStack.Absorbed.Replay.raw_unit_closes
+#print axioms CanonicalResidual.MonochromaticLinearPadding.Recovery.ExactOne.SharedStack.Absorbed.Replay.raw_unit_recovered
+#print axioms CanonicalResidual.MonochromaticLinearPadding.Recovery.ExactOne.SharedStack.Absorbed.Replay.triangle_contraction
+#print axioms CanonicalResidual.MonochromaticLinearPadding.Recovery.ExactOne.SharedStack.Absorbed.Replay.one_parity_removed
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.Shared.Absorbed.triangle_board_exact
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.Shared.Absorbed.triangle_denial_iff
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.Shared.Absorbed.triangle_promotes
+#print axioms CanonicalResidual.MonochromaticLinearPadding.Recovery.ExactOne.SharedStack.Absorbed.Replay.raw_unit_triangle_pin

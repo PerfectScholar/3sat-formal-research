@@ -1,0 +1,41 @@
+CanonicalResidual.SemanticSupport.ChoiceMatching.decideMatch_exact
+  (rows : CanonicalResidual.SemanticSupport.ChoiceMatching.Lists) :
+  CanonicalResidual.SemanticSupport.ChoiceMatching.decideMatch rows = true ↔
+    CanonicalResidual.SemanticSupport.ChoiceMatching.Matchable rows
+CanonicalResidual.SemanticSupport.ChoiceMatching.decideMatch_poly :
+  Turing.MultiTapeTM.ComputableInPolyTime CanonicalResidual.SemanticSupport.ChoiceMatching.decideMatch
+    CanonicalResidual.SemanticSupport.ChoiceMatching.Rs✝ Turing.MultiTapeTM.encBool
+BooleanWitnessAlgebra.Conditional.Syndrome.CoordinateComponents.split_exact (q : Instance) :
+  RePair.HasSum q ↔
+    CoordinateComponents.within q = true ∧
+      ∀ bs ∈ CoordinateComponents.layout q.2, RePair.HasSum (CoordinateComponents.part q.1 bs)
+BooleanWitnessAlgebra.Conditional.Syndrome.UnitMatching.attemptInBasis_sound {q : Instance} {v : Bool}
+  (out : UnitMatching.attemptInBasis q = some v) : v = true ↔ RePair.HasSum q
+BooleanWitnessAlgebra.Conditional.Syndrome.UnitMatching.attemptInBasis_poly :
+  Turing.MultiTapeTM.ComputableInPolyTime UnitMatching.attemptInBasis
+    BooleanWitnessAlgebra.Conditional.Syndrome.UnitMatching.I✝
+    BooleanWitnessAlgebra.Conditional.Syndrome.UnitMatching.O✝
+CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Representatives.Syndrome.Closure.UnitSplit.attemptCNF_sound
+  {f : Cslib.Logic.PL.CNF ℕ} {v : Bool}
+  (out :
+    CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Representatives.Syndrome.Closure.UnitSplit.attemptCNF
+        f =
+      some v) :
+  v = true ↔ f ∈ Cslib.Complexity.ThreeSAT
+CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Representatives.Syndrome.Closure.UnitSplit.attemptCNF_poly :
+  Turing.MultiTapeTM.ComputableInPolyTime
+    CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Representatives.Syndrome.Closure.UnitSplit.attemptCNF
+    Cslib.Complexity.encCNF
+    CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Representatives.Syndrome.Closure.UnitSplit.O✝
+'BooleanWitnessAlgebra.Conditional.Syndrome.UnitMatching.attemptInBasis_sound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BooleanWitnessAlgebra.Conditional.Syndrome.UnitMatching.attemptInBasis_poly' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Representatives.Syndrome.Closure.UnitSplit.attemptCNF_sound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Representatives.Syndrome.Closure.UnitSplit.attemptCNF_poly' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

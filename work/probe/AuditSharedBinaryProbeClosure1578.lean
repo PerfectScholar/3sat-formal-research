@@ -1,0 +1,9 @@
+import ResidualSharedBinaryProbeClosureBarrier
+
+#print axioms CanonicalResidual.BinaryBankHull.LearnedFrame.ScopedDenial.Feedback.Barrier.full_denial_model
+#print axioms CanonicalResidual.PinSummary.ExteriorScope.SharedBinaryProbeClosure.Barrier.prepared_sat_iff_touched
+#print axioms CanonicalResidual.PinSummary.ExteriorScope.SharedBinaryProbeClosure.Barrier.rounds_universal
+#print axioms CanonicalResidual.PinSummary.ExteriorScope.SharedBinaryProbeClosure.Barrier.close_universal_iff
+#print axioms CanonicalResidual.PinSummary.ExteriorScope.SharedBinaryProbeClosure.Barrier.run_undecided
+#print axioms CanonicalResidual.PinSummary.ExteriorScope.SharedBinaryProbeClosure.Barrier.k33_local_extension
+#print axioms CanonicalResidual.PinSummary.ExteriorScope.SharedBinaryProbeClosure.Barrier.k33_binary_undecided_affine_refutes

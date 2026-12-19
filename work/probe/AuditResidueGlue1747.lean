@@ -1,0 +1,29 @@
+import ReplayResidueGlue1747
+
+#print axioms CanonicalResidual.ModThreeDense.PairMasks.ResidueReadouts.LocalLift.field_extends
+#print axioms CanonicalResidual.ModThreeDense.PairMasks.ResidueReadouts.LocalLift.Glue.name_ne
+#print axioms CanonicalResidual.ModThreeDense.PairMasks.ResidueReadouts.LocalLift.Glue.live_bound
+#print axioms CanonicalResidual.ModThreeDense.PairMasks.ResidueReadouts.LocalLift.Glue.rename_x
+#print axioms CanonicalResidual.ModThreeDense.PairMasks.ResidueReadouts.LocalLift.Glue.rename_y
+#print axioms CanonicalResidual.ModThreeDense.PairMasks.ResidueReadouts.LocalLift.Glue.rename_z
+#print axioms CanonicalResidual.ModThreeDense.PairMasks.ResidueReadouts.LocalLift.Glue.rename_inj
+#print axioms CanonicalResidual.ModThreeDense.PairMasks.ResidueReadouts.LocalLift.Glue.combine_boundary
+#print axioms CanonicalResidual.ModThreeDense.PairMasks.ResidueReadouts.LocalLift.Glue.combine_aux
+#print axioms CanonicalResidual.ModThreeDense.PairMasks.ResidueReadouts.LocalLift.Glue.combine_reads
+#print axioms CanonicalResidual.ModThreeDense.PairMasks.ResidueReadouts.LocalLift.Glue.packet_shape
+#print axioms CanonicalResidual.ModThreeDense.PairMasks.ResidueReadouts.LocalLift.Glue.assemble_shape
+#print axioms CanonicalResidual.ModThreeDense.PairMasks.ResidueReadouts.LocalLift.Glue.packet_restrict
+#print axioms CanonicalResidual.ModThreeDense.PairMasks.ResidueReadouts.LocalLift.Glue.assembled_restrict
+#print axioms CanonicalResidual.ModThreeDense.PairMasks.ResidueReadouts.LocalLift.Glue.assembled_extend
+#print axioms CanonicalResidual.ModThreeDense.PairMasks.ResidueReadouts.LocalLift.Glue.assembled_exact
+#print axioms CanonicalResidual.ModThreeDense.PairMasks.ResidueReadouts.LocalLift.Glue.assembled_boolean_unique
+#print axioms CanonicalResidual.ModThreeDense.PairMasks.ResidueReadouts.LocalLift.Glue.columns_match
+#print axioms CanonicalResidual.ModThreeDense.PairMasks.ResidueReadouts.LocalLift.Glue.models_assemble
+#print axioms CanonicalResidual.ModThreeDense.PairMasks.ResidueReadouts.LocalLift.Glue.assemble_live
+#print axioms CanonicalResidual.ModThreeDense.PairMasks.ResidueReadouts.LocalLift.Glue.product_fiber
+#print axioms CanonicalResidual.ModThreeDense.PairMasks.ResidueReadouts.LocalLift.Glue.packet_poly
+#print axioms CanonicalResidual.ModThreeDense.PairMasks.ResidueReadouts.LocalLift.Glue.assemble_poly
+#print axioms CanonicalResidual.ModThreeDense.PairMasks.ResidueReadouts.LocalLift.Glue.Replay.overlap_sat
+#print axioms CanonicalResidual.ModThreeDense.PairMasks.ResidueReadouts.LocalLift.Glue.Replay.overlap_nine_field_models
+#print axioms CanonicalResidual.ModThreeDense.PairMasks.ResidueReadouts.LocalLift.Glue.Replay.blocked_unsat
+#print axioms CanonicalResidual.ModThreeDense.PairMasks.ResidueReadouts.LocalLift.Glue.Replay.blocked_twenty_seven_field_models

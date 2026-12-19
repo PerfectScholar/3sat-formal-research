@@ -1,0 +1,13 @@
+import ReplayMonochromaticLinear1776
+
+#print axioms CanonicalResidual.MonochromaticLinearPadding.Recovery.fixed_below_eight
+#print axioms CanonicalResidual.MonochromaticLinearPadding.Recovery.private_removed
+#print axioms CanonicalResidual.MonochromaticLinearPadding.Recovery.home_kept
+#print axioms CanonicalResidual.MonochromaticLinearPadding.Recovery.recover
+#print axioms CanonicalResidual.MonochromaticLinearPadding.Recovery.recovered_rows
+#print axioms CanonicalResidual.MonochromaticLinearPadding.Recovery.recovered_linear
+#print axioms CanonicalResidual.MonochromaticLinearPadding.Recovery.recovered_sat
+#print axioms CanonicalResidual.MonochromaticLinearPadding.Recovery.recovered_poly
+#print axioms CanonicalResidual.MonochromaticLinearPadding.Recovery.recovered_reduction
+#print axioms CanonicalResidual.MonochromaticLinearPadding.Recovery.P_eq_NP_of_recovered_solver
+#print axioms CanonicalResidual.MonochromaticLinearPadding.Recovery.Replay.controls

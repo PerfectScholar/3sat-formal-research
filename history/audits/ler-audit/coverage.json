@@ -1,0 +1,75 @@
+{
+  "latest_registered_milestone": 1699,
+  "ledger_sha256": "91ba0d178a017b556b16e25bbbc37dfe5b2503c81aa0e9f5e11de72c6e36451f",
+  "ledger_milestones": 1699,
+  "structural_evidence_status": "insufficient for full-history LER",
+  "snapshot_complete_versioned_graphs_found": 0,
+  "retroactive_pairs_in_early_aggregate": 16,
+  "retroactive_declaration_ref_weight": 224,
+  "adjacent_sampled_concept_depth_changes": {
+    "0": 312,
+    "1": 445
+  },
+  "gap_ranges_with_no_formal_dependency_candidate_rows": [
+    [
+      1,
+      5
+    ],
+    [
+      15,
+      15
+    ],
+    [
+      24,
+      24
+    ],
+    [
+      33,
+      33
+    ],
+    [
+      207,
+      224
+    ],
+    [
+      251,
+      251
+    ],
+    [
+      266,
+      266
+    ],
+    [
+      281,
+      566
+    ],
+    [
+      1079,
+      1079
+    ],
+    [
+      1161,
+      1161
+    ],
+    [
+      1172,
+      1172
+    ],
+    [
+      1601,
+      1699
+    ]
+  ],
+  "milestones_with_zero_decl_labels": 0,
+  "milestones_with_zero_lean_paths": 0,
+  "windows_spanning_some_input_period": {
+    "50": 1650,
+    "100": 1600,
+    "200": 1500
+  },
+  "windows_with_comparable_incremental_graph_features_over_the_full_design": {
+    "50": 0,
+    "100": 0,
+    "200": 0
+  }
+}

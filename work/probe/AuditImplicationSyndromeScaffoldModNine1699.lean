@@ -1,0 +1,37 @@
+import ResidualImplicationSyndromeScaffoldModNineNative
+import ResidualImplicationSyndromeScaffoldModNineReplay
+
+#print axioms CanonicalResidual.ModNineDense.residue_embed
+#print axioms CanonicalResidual.ModNineDense.width_step
+#print axioms CanonicalResidual.ModNineDense.parked_step
+#print axioms CanonicalResidual.ModNineDense.step_exact
+#print axioms CanonicalResidual.ModNineDense.elimination
+#print axioms CanonicalResidual.ModNineDense.finish_exact
+#print axioms CanonicalResidual.ModNineDense.decide_exact
+#print axioms CanonicalResidual.ModNineDense.step_size
+#print axioms CanonicalResidual.ModNineDense.step_poly
+#print axioms CanonicalResidual.ModNineDense.divide_poly
+#print axioms CanonicalResidual.ModNineDense.finish_poly
+#print axioms CanonicalResidual.ModNineDense.decide_poly
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.History.Scaffold.Periods.Counting.Nine.compileWidth
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.History.Scaffold.Periods.Counting.Nine.dot_row
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.History.Scaffold.Periods.Counting.Nine.compileModels
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.History.Scaffold.Periods.Counting.Nine.compatible9_exact
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.History.Scaffold.Periods.Counting.Nine.compatible9_implies_mod3
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.History.Scaffold.Periods.Counting.Nine.recover9_sound
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.History.Scaffold.Periods.Counting.Nine.reject_sound
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.History.Scaffold.Periods.Counting.Nine.decideCNF_exact
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.History.Scaffold.Periods.Counting.Nine.decideCNF_retains
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.History.Scaffold.Periods.Counting.Nine.compile9_poly
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.History.Scaffold.Periods.Counting.Nine.compatible9_poly
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.History.Scaffold.Periods.Counting.Nine.reject_poly
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.History.Scaffold.Periods.Counting.Nine.fallback_poly
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.History.Scaffold.Periods.Counting.Nine.finish_poly
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.History.Scaffold.Periods.Counting.Nine.decideCNF_poly
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.History.Scaffold.Periods.Counting.Nine.Replay.obstruction_mod3
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.History.Scaffold.Periods.Counting.Nine.Replay.obstruction_mod9
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.History.Scaffold.Periods.Counting.Nine.Replay.obstruction_strict
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.History.Scaffold.Periods.Counting.Nine.Replay.partialLift_mod3
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.History.Scaffold.Periods.Counting.Nine.Replay.partialLift_sat
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.History.Scaffold.Periods.Counting.Nine.Replay.partialLift_compatible9
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.History.Scaffold.Periods.Counting.Nine.Replay.chosen_residue_unliftable

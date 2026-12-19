@@ -1,0 +1,46 @@
+{
+  "snapshot": 2063,
+  "base_full_audit": 2062,
+  "ledger_sha256": "8a09933bf58b79134a24bdfdf59163c8a40ab6727d534a40fc9daa79563742ed",
+  "checked_bridge_cone_objects": 5231,
+  "changed_cone_objects": [],
+  "new_or_changed_source_review": [
+    {
+      "file": "ResidualIncidencePhaseIdentificationDirectedCriticalRowsTwoAnchorsSignedCoverStallPeelFixed.lean",
+      "inventory_module": false,
+      "bridge_cone_module": false,
+      "sha256": "ac5809890a8ae0a6cd122e04689809a97bc38379c25387158c2ba0da0cabe5fc",
+      "bridge_candidates": []
+    },
+    {
+      "file": "ResidualIncidencePhaseIdentificationDirectedCriticalRowsTwoAnchorsSignedCoverStallPeelFixedCertificate.lean",
+      "inventory_module": false,
+      "bridge_cone_module": false,
+      "sha256": "ecc12e460db9342dd735d0715acd34ab29ed45772415f2600efa712433b374a7",
+      "bridge_candidates": []
+    },
+    {
+      "file": "ResidualIncidencePhaseIdentificationDirectedCriticalRowsTwoAnchorsSignedCoverStallPeelFixedControls.lean",
+      "inventory_module": false,
+      "bridge_cone_module": false,
+      "sha256": "dba4383e176e22857364a2dae5f7c891b727dc61f6606b57654f122ee0926aa8",
+      "bridge_candidates": []
+    },
+    {
+      "file": "ResidualIncidencePhaseIdentificationDirectedCriticalRowsTwoAnchorsSignedCoverStallPeelFixedCost.lean",
+      "inventory_module": false,
+      "bridge_cone_module": false,
+      "sha256": "cbc14e3361cfda2988fa10418c7d883da02771e9fa2d9892bf3110a81eadc518",
+      "bridge_candidates": []
+    },
+    {
+      "file": "ResidualIncidencePhaseIdentificationDirectedCriticalRowsTwoAnchorsSignedCoverStallPeelFixedOrder.lean",
+      "inventory_module": false,
+      "bridge_cone_module": false,
+      "sha256": "9abe76df679db4ec1fad3d568c6589f86279ca7cd1256e1b66889e5f66050e9b",
+      "bridge_candidates": []
+    }
+  ],
+  "YD": "The new normalize entry preserves evaluation, with no new partial-decider step on the reviewed maximum route.",
+  "ZD": "The new normalize entry stays inside the existing signed-alias and signed-board component. No new join on the fixed list was certified."
+}

@@ -1,0 +1,29 @@
+import ReplayObservationRankSharedNative1785
+
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.Shared.Stack.reached_menu_encoding_le
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.Shared.Stack.initial_safe
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.Shared.Stack.safe_task_encoding
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.Shared.Stack.safe_state_encoding
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.Shared.Stack.safe_tick
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.Shared.Stack.tick_poly
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.Shared.Stack.control_budget_poly
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.Shared.Stack.tape_budget_poly
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.Shared.Stack.initial_poly
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.Shared.Stack.run_iterate
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.Shared.Stack.execute_native
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.Shared.Stack.solve_native
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.Shared.Stack.execute_exact
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.Shared.evaluate_none_child
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.Shared.solveFuel_none_terminal
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.Shared.solve_none_terminal
+#print axioms CanonicalResidual.MonochromaticLinearPadding.Recovery.ExactOne.SharedStack.query_exact
+#print axioms CanonicalResidual.MonochromaticLinearPadding.Recovery.ExactOne.SharedStack.query_poly
+#print axioms CanonicalResidual.MonochromaticLinearPadding.Recovery.ExactOne.SharedStack.solve_poly
+#print axioms CanonicalResidual.MonochromaticLinearPadding.Recovery.ExactOne.SharedStack.solve_exact
+#print axioms CanonicalResidual.MonochromaticLinearPadding.Recovery.ExactOne.SharedStack.solve_retains
+#print axioms CanonicalResidual.MonochromaticLinearPadding.Recovery.ExactOne.SharedStack.P_eq_NP_of_positive_coverage
+#print axioms CanonicalResidual.MonochromaticLinearPadding.Recovery.ExactOne.SharedStack.solve_none_terminal
+#print axioms CanonicalResidual.MonochromaticLinearPadding.Recovery.ExactOne.SharedStack.P_eq_NP_of_terminal_coverage
+#print axioms CanonicalResidual.MonochromaticLinearPadding.Recovery.ExactOne.SharedStack.Replay.affine_terminal_control
+#print axioms CanonicalResidual.MonochromaticLinearPadding.Recovery.ExactOne.SharedStack.Replay.affine_terminal_stalls
+#print axioms CanonicalResidual.MonochromaticLinearPadding.Recovery.ExactOne.SharedStack.Replay.raw_empty_entry

@@ -1,0 +1,40 @@
+import ResidualWidePairCapacityColourHardness
+import ResidualWidePairCapacityColourReplay
+
+#print axioms CanonicalResidual.WidePairSupport.Capacity.ColourImages.binary_parts
+#print axioms CanonicalResidual.WidePairSupport.Capacity.ColourImages.seed_alive
+#print axioms CanonicalResidual.WidePairSupport.Capacity.ColourImages.lit_mem_row
+#print axioms CanonicalResidual.WidePairSupport.Capacity.ColourImages.row_mem
+#print axioms CanonicalResidual.WidePairSupport.Capacity.ColourImages.alphabet_colour
+#print axioms CanonicalResidual.WidePairSupport.Capacity.ColourImages.seed_edge
+#print axioms CanonicalResidual.WidePairSupport.Capacity.ColourImages.step_keeps_seed
+#print axioms CanonicalResidual.WidePairSupport.Capacity.ColourImages.closed_eq_seed
+#print axioms CanonicalResidual.WidePairSupport.Capacity.ColourImages.misses_false
+#print axioms CanonicalResidual.WidePairSupport.Capacity.ColourImages.rows_survive
+#print axioms CanonicalResidual.WidePairSupport.Capacity.ColourImages.hall_of_fibres
+#print axioms CanonicalResidual.WidePairSupport.Capacity.ColourImages.tags_rowDistinct
+#print axioms CanonicalResidual.WidePairSupport.Capacity.ColourImages.vertexAt_inj
+#print axioms CanonicalResidual.WidePairSupport.Capacity.ColourImages.vertexAt_mem
+#print axioms CanonicalResidual.WidePairSupport.Capacity.ColourImages.domains_length
+#print axioms CanonicalResidual.WidePairSupport.Capacity.ColourImages.domain_at
+#print axioms CanonicalResidual.WidePairSupport.Capacity.ColourImages.boardOffer_mem
+#print axioms CanonicalResidual.WidePairSupport.Capacity.ColourImages.boardOffer_inj
+#print axioms CanonicalResidual.WidePairSupport.Capacity.ColourImages.compat_colours
+#print axioms CanonicalResidual.WidePairSupport.Capacity.ColourImages.allows_colours
+#print axioms CanonicalResidual.WidePairSupport.Capacity.ColourImages.relaxation_passes
+#print axioms CanonicalResidual.WidePairSupport.Capacity.ColourImages.index_of_vertex
+#print axioms CanonicalResidual.WidePairSupport.Capacity.ColourImages.option_as_colour
+#print axioms CanonicalResidual.WidePairSupport.Capacity.ColourImages.wedge_exact
+#print axioms CanonicalResidual.WidePairSupport.Capacity.ColourImages.exact_declines_iff
+#print axioms CanonicalResidual.WidePairSupport.Capacity.ColourImages.direct_declines
+#print axioms CanonicalResidual.WidePairSupport.Capacity.ColourImages.small_of_triangleFree
+#print axioms CanonicalResidual.WidePairSupport.Capacity.ColourImages.wedge_of_degree
+#print axioms CanonicalResidual.WidePairSupport.Capacity.ColourImages.hard_image_declines
+#print axioms CanonicalResidual.WidePairSupport.Capacity.ColourImages.reduction
+#print axioms CanonicalResidual.WidePairSupport.Capacity.ColourImages.language_hard
+#print axioms CanonicalResidual.WidePairSupport.Capacity.ColourImages.recover_poly
+#print axioms CanonicalResidual.WidePairSupport.Capacity.ColourImages.recover_exact
+#print axioms CanonicalResidual.WidePairSupport.Capacity.ColourImages.language_complete
+#print axioms CanonicalResidual.WidePairSupport.Capacity.ColourImages.P_eq_NP_of_solver
+#print axioms CanonicalResidual.WidePairSupport.Capacity.ColourImages.Replay.path_sat
+#print axioms CanonicalResidual.WidePairSupport.Capacity.ColourImages.Replay.wheel_unsat

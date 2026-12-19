@@ -1,0 +1,17 @@
+import ResidualPhaseChoiceHellyProductOnePerDemand
+
+#print axioms CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.ShortTail.RawWidth.OnePerDemand.lift_compiled_model
+#print axioms CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.ShortTail.RawWidth.OnePerDemand.compiled_iff
+#print axioms CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.ShortTail.RawWidth.OnePerDemand.reply_exact
+#print axioms CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.ShortTail.RawWidth.OnePerDemand.reply_poly
+#print axioms CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.ShortTail.RawWidth.OnePerDemand.guard_exact
+#print axioms CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.ShortTail.RawWidth.OnePerDemand.guarded_reply_exact
+#print axioms CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.ShortTail.RawWidth.OnePerDemand.guard_poly
+#print axioms CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.ShortTail.RawWidth.OnePerDemand.guarded_reply_poly
+#print axioms CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.ShortTail.RawWidth.OnePerDemand.guard_distinct
+#print axioms CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.ShortTail.RawWidth.OnePerDemand.guarded_distinct_accepts_model_signal
+#print axioms CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.ShortTail.RawWidth.OnePerDemand.padded_job_model
+#print axioms CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.ShortTail.RawWidth.OnePerDemand.padded_raw_satisfiable
+#print axioms CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.ShortTail.RawWidth.OnePerDemand.padded_raw_local_gap
+#print axioms CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.ShortTail.RawWidth.OnePerDemand.raw_sat_on_no_instance
+

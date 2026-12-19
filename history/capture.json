@@ -1,0 +1,22 @@
+{
+  "cutoff": 2513,
+  "raw_records": 2579,
+  "registered_lean_files": 9893,
+  "total_lean_files": 10794,
+  "supplemental_lean_files": 800,
+  "coverage_lean_files": 101,
+  "registered_bytes": 83446563,
+  "source_changes_after_read": [],
+  "ledger_sha256": "c3d1628803599bc7ed34ce9e1071efe40d0af16b69374ba8af98053a5151c3ba",
+  "crosswalk_sha256": "56d16bd15370fc5b235f7e8aec395717a940a03b09a1b6f059b61800f71f3196",
+  "capture_start_utc": "2026-12-19T15:14:56.384374+00:00",
+  "capture_end_utc": "2026-12-19T15:16:40.593637+00:00",
+  "latest_at_end": 2513,
+  "path_redactions": {
+    "account_names": 0,
+    "private_chat_links": 0,
+    "local_paths": 13
+  },
+  "copied_notes": 664,
+  "excluded_notes": 1
+}

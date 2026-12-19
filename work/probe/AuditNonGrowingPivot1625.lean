@@ -1,0 +1,25 @@
+import ResidualNonGrowingPivotNative
+import ResidualNonGrowingPivotDegrees
+import ResidualNonGrowingPivotReplay
+
+#print axioms CanonicalResidual.NonGrowingPivot.normalize_exact
+#print axioms CanonicalResidual.NonGrowingPivot.step_sat
+#print axioms CanonicalResidual.NonGrowingPivot.step_length
+#print axioms CanonicalResidual.NonGrowingPivot.step_decreases_names
+#print axioms CanonicalResidual.NonGrowingPivot.iterate_fixed
+#print axioms CanonicalResidual.NonGrowingPivot.prepare_sat
+#print axioms CanonicalResidual.NonGrowingPivot.prepare_fixed
+#print axioms CanonicalResidual.NonGrowingPivot.allowed_poly
+#print axioms CanonicalResidual.NonGrowingPivot.pick_poly
+#print axioms CanonicalResidual.NonGrowingPivot.prepare_poly
+#print axioms CanonicalResidual.NonGrowingPivot.prepare_storage
+#print axioms CanonicalResidual.NonGrowingPivot.normalize_plain
+#print axioms CanonicalResidual.NonGrowingPivot.allowed_iff_degrees
+#print axioms CanonicalResidual.NonGrowingPivot.pick_none_iff_degrees
+#print axioms CanonicalResidual.NonGrowingPivot.Replay.keeps_width_four
+#print axioms CanonicalResidual.NonGrowingPivot.Replay.accepts_row_count_equality
+#print axioms CanonicalResidual.NonGrowingPivot.Replay.sat_core_fixed
+#print axioms CanonicalResidual.NonGrowingPivot.Replay.unsat_core_fixed
+#print axioms CanonicalResidual.NonGrowingPivot.Replay.sat_core_satisfiable
+#print axioms CanonicalResidual.NonGrowingPivot.Replay.unsat_core_unsatisfiable
+#print axioms CanonicalResidual.NonGrowingPivot.P_eq_NP_of_fixed_solver

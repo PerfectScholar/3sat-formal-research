@@ -1,0 +1,27 @@
+import ReplaySyndromeDemandPairs1657
+
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.DemandPairs.project_exact
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.DemandPairs.possible_exact
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.DemandPairs.class_preserves
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.DemandPairs.representative_exact
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.DemandPairs.representativeMask_length
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.DemandPairs.representative_live
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.DemandPairs.all_residuals_match
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.DemandPairs.accepts_sound
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.DemandPairs.possible_poly
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.DemandPairs.representativeMask_poly
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.DemandPairs.consistent_poly
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.DemandPairs.accepts_poly
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.DemandPairs.attemptInBasis_sound
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.DemandPairs.attemptInBasis_poly
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.DemandPairs.solve_sound
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.DemandPairs.solve_retains
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.DemandPairs.solve_poly
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.DemandPairs.Replay.joint_replay
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.DemandPairs.Replay.mixed_replay
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.DemandPairs.Replay.negative_controls
+#print axioms CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Representatives.Syndrome.Closure.PairDemandSplit.attempt_poly
+#print axioms CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Representatives.Syndrome.Closure.PairDemandSplit.attemptCNF_sound
+#print axioms CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Representatives.Syndrome.Closure.PairDemandSplit.attemptCNF_retains
+#print axioms CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Representatives.Syndrome.Closure.PairDemandSplit.attemptCNF_poly
+#print axioms CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Representatives.Syndrome.Closure.PairDemandSplit.P_eq_NP_if_total

@@ -1,0 +1,17 @@
+.replay/
+.lake/
+*.olean
+*.ilean
+*.olean.private
+*.olean.server
+*.ir
+*.c
+*.o
+*.exe
+*.dll
+*.so
+*.log
+__pycache__/
+.env
+.env.*
+.DS_Store

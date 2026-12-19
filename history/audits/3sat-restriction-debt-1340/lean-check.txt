@@ -1,0 +1,84 @@
+CanonicalResidual.OppositeBinaryBalance.Feedback.Ternary.AffineHull.run (f : Cslib.Logic.PL.CNF ℕ) : Option Bool
+'CanonicalResidual.OppositeBinaryBalance.Feedback.Ternary.AffineHull.run_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanonicalResidual.OppositeBinaryBalance.Feedback.Ternary.AffineHull.run_poly' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+def CanonicalResidual.ConditionalPartitionParity.Recovery.recoverPair : ℕ ×
+    CanonicalResidual.ConditionalPartitionParity.Board × CanonicalResidual.ConditionalPartitionParity.Board →
+  Option CanonicalResidual.ConditionalPartitionParity.Switch :=
+fun p =>
+  match recover ((p.1, false), p.2.1), recover ((p.1, true), p.2.2) with
+  | some lo, some hi => some (p.1, lo, hi)
+  | x, x_1 => none
+CanonicalResidual.ConditionalPartitionParity.Recovery.recoverAt_models
+  {p : CanonicalResidual.PhaseJoin.AffineDenialFusion.Query × ℕ}
+  {s : CanonicalResidual.ConditionalPartitionParity.Switch} (hit : recoverAt p = some s) :
+  s.1 = p.2 ∧
+    ∀ (b : Bool) (a : CanonicalResidual.ConditionalPartitionParity.Assignment),
+      Cslib.Logic.PL.AffineSystem.Holds
+          (CanonicalResidual.OppositeBinaryBalance.Feedback.snapshot
+              (CanonicalResidual.PhaseJoin.AffineDenialFusion.PhaseCover.Adaptive.PhaseTransfer.Exact.Factors.SignedCoverStream.Gram.Difference.Alternation.Guarded.slice
+                p.1 p.2 b)).1
+          a ↔
+        CanonicalResidual.ConditionalPartitionParity.InPhase s b a
+CanonicalResidual.ConditionalPartitionParity.Transversal.partialProjectAt_complete
+  (p : CanonicalResidual.PhaseJoin.AffineDenialFusion.Query × ℕ) : (partialProjectAt p).isSome = (recoverAt p).isSome
+def CanonicalResidual.ConditionalPartitionParity.Transversal.checkedCompactSolveAt : CanonicalResidual.PhaseJoin.AffineDenialFusion.Query ×
+    ℕ →
+  Option Bool :=
+fun p =>
+  (recoverAt p).bind fun s =>
+    if (narrowOn s false p.1.2 || narrowOn s true p.1.2) = true then
+      decideResidual (tidyPair (completedImages s (Rectangular.shared s) p.1.2))
+    else none
+CanonicalResidual.ConditionalPartitionParity.Transversal.checkedCompactSolveAt_exact
+  {p : CanonicalResidual.PhaseJoin.AffineDenialFusion.Query × ℕ} {b : Bool} (hit : checkedCompactSolveAt p = some b) :
+  b = true ↔ ∃ a, CanonicalResidual.PhaseJoin.AffineUnitPropagation.Holds p.1 a
+'CanonicalResidual.ConditionalPartitionParity.Transversal.checkedCompactSolveAt_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanonicalResidual.ConditionalPartitionParity.Transversal.checkedCompactSolveAt_poly' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CanonicalResidual.ConditionalPartitionParity.Transversal.three_blocks_still_ternary :
+  compactAt (threeBlockRaw, 0) = some ([[(5, true), (6, true), (7, true)]], [[(5, true), (6, true), (7, true)]]) ∧
+    compactSolveAt (threeBlockRaw, 0) = none
+CanonicalResidual.ConditionalPartitionParity.Transversal.three_blocks_no_choice_is_binary
+  {s : CanonicalResidual.ConditionalPartitionParity.Switch} (hit : recoverAt (threeBlockRaw, 0) = some s) {b : Bool}
+  {ks : Keys} (ok : PhaseKeys s b ks) : binary (tidy (image s ks b threeBlockRaw.2)) = false
+CanonicalResidual.ConditionalPartitionParity.Transversal.three_block_no_binary_projection (g : Cslib.Logic.PL.CNF ℕ)
+  (small : ∀ r ∈ g, List.length r ≤ 2) :
+  ¬∀ (a : CanonicalResidual.ConditionalPartitionParity.Assignment),
+      GuardedCoreProjection.Projects g [5, 6, 7] a ↔
+        Cslib.Logic.PL.CNF.eval a [[(5, true), (6, true), (7, true)]] = true
+CanonicalResidual.ConditionalPartitionParity.Transversal.repeated_block_now_decides :
+  partialSolveAt (repeatedBlockRaw, 0) = none ∧ compactSolveAt (repeatedBlockRaw, 0) = some true
+CanonicalResidual.ConditionalPartitionParity.Transversal.Range.prepared_diagonal (f : Cslib.Logic.PL.CNF ℕ) :
+  (prepared f).1 = (prepared f).2
+CanonicalResidual.ConditionalPartitionParity.Transversal.Range.prepared_gate_refuses (f : Cslib.Logic.PL.CNF ℕ) :
+  narrowOn bottleneck false (shell (marked f)) = false ∧ narrowOn bottleneck true (shell (marked f)) = false
+CanonicalResidual.ConditionalPartitionParity.Transversal.Range.P_eq_NP_of_prepared_wide_solver (solve : Residual → Bool)
+  (time :
+    Turing.MultiTapeTM.ComputableInPolyTime solve CanonicalResidual.ConditionalPartitionParity.Transversal.Range.R✝
+      CanonicalResidual.ConditionalPartitionParity.Transversal.Range.B✝)
+  (correct :
+    ∀ (f : Cslib.Logic.PL.CNF ℕ), (∀ r ∈ f, List.length r ≤ 3) → (solve (prepared f) = true ↔ Satisfiable (prepared f)))
+  {α : Type} (enc : α ↪ List Bool) : Cslib.Complexity.P enc = Cslib.Complexity.NP enc
+'CanonicalResidual.ConditionalPartitionParity.Transversal.Range.P_eq_NP_of_prepared_wide_solver' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CanonicalResidual.ConditionalPartitionParity.Transversal.Range.automatic_units_change_fixed_output :
+  (compactAt
+          (CanonicalResidual.ConditionalPartitionParity.Transversal.Range.replay✝
+            CanonicalResidual.ConditionalPartitionParity.Transversal.Range.units✝)).isSome =
+      true ∧
+    compactAt
+          (CanonicalResidual.ConditionalPartitionParity.Transversal.Range.replay✝
+            CanonicalResidual.ConditionalPartitionParity.Transversal.Range.units✝) ≠
+        some (compile CanonicalResidual.ConditionalPartitionParity.Transversal.Range.units✝) ∧
+      compactSolveAt
+          (CanonicalResidual.ConditionalPartitionParity.Transversal.Range.replay✝
+            CanonicalResidual.ConditionalPartitionParity.Transversal.Range.units✝) =
+        some true

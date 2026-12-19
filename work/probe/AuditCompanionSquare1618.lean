@@ -1,0 +1,34 @@
+import ReplayCompanionSquare1618
+
+#print axioms CanonicalResidual.CompanionSquare.witnessed_exact
+#print axioms CanonicalResidual.CompanionSquare.forces_exact
+#print axioms CanonicalResidual.CompanionSquare.forces_sound
+#print axioms CanonicalResidual.CompanionSquare.additions_member
+#print axioms CanonicalResidual.CompanionSquare.contract_exact
+#print axioms CanonicalResidual.CompanionSquare.contract_sat
+#print axioms CanonicalResidual.CompanionSquare.reachable_unit
+#print axioms CanonicalResidual.CompanionSquare.removes_witnessed_wide_rows
+#print axioms CanonicalResidual.CompanionSquare.proposal_of_corner
+#print axioms CanonicalResidual.CompanionSquare.any_square_keeps_unit
+#print axioms CanonicalResidual.CompanionSquare.trials_bound
+#print axioms CanonicalResidual.CompanionSquare.collapseForMatching_sat
+#print axioms CanonicalResidual.CompanionSquare.proposal_poly
+#print axioms CanonicalResidual.CompanionSquare.trials_poly
+#print axioms CanonicalResidual.CompanionSquare.witnessed_poly
+#print axioms CanonicalResidual.CompanionSquare.forces_poly
+#print axioms CanonicalResidual.CompanionSquare.additions_poly
+#print axioms CanonicalResidual.CompanionSquare.contract_poly
+#print axioms CanonicalResidual.CompanionSquare.collapseForMatching_poly
+#print axioms CanonicalResidual.CompanionSquare.refutes_sound
+#print axioms CanonicalResidual.CompanionSquare.refutes_poly
+#print axioms CanonicalResidual.CompanionSquare.solve_exact
+#print axioms CanonicalResidual.CompanionSquare.solve_poly
+#print axioms CanonicalResidual.CompanionSquare.padded_unit_recovery
+#print axioms CanonicalResidual.CompanionSquare.Tests.reversed_contracts_in_one
+#print axioms CanonicalResidual.CompanionSquare.Tests.can_use_short_witness
+#print axioms CanonicalResidual.CompanionSquare.Tests.removing_corner_stops_unit
+#print axioms CanonicalResidual.CompanionSquare.Tests.missing_corner_model
+#print axioms CanonicalResidual.CompanionSquare.Tests.keeps_other_uses_of_pivot
+#print axioms CanonicalResidual.CompanionSquare.Tests.rename_injective
+#print axioms CanonicalResidual.CompanionSquare.Tests.shuffled_sat
+#print axioms CanonicalResidual.CompanionSquare.Tests.balanced_not_refuted

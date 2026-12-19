@@ -1,0 +1,136 @@
+source	start	end	rows	milestones_with_evidence_rows	first	last	distinct_positive_row_counts	median_rows_per_recorded_milestone
+early_forward_module_birth_pairs	1	1699	1532	198	6	206	18	7.0
+early_forward_module_birth_pairs	1	206	1532	198	6	206	18	7.0
+early_forward_module_birth_pairs	207	232	0	0			0	
+early_forward_module_birth_pairs	233	280	0	0			0	
+early_forward_module_birth_pairs	281	566	0	0			0	
+early_forward_module_birth_pairs	567	708	0	0			0	
+early_forward_module_birth_pairs	709	1600	0	0			0	
+early_forward_module_birth_pairs	1601	1653	0	0			0	
+early_forward_module_birth_pairs	1654	1699	0	0			0	
+early_forward_declaration_refs	1	1699	46231	198	6	206	163	202.0
+early_forward_declaration_refs	1	206	46231	198	6	206	163	202.0
+early_forward_declaration_refs	207	232	0	0			0	
+early_forward_declaration_refs	233	280	0	0			0	
+early_forward_declaration_refs	281	566	0	0			0	
+early_forward_declaration_refs	567	708	0	0			0	
+early_forward_declaration_refs	709	1600	0	0			0	
+early_forward_declaration_refs	1601	1653	0	0			0	
+early_forward_declaration_refs	1654	1699	0	0			0	
+probe_edge_rows	1	1699	53210	252	6	280	197	168.5
+probe_edge_rows	1	206	49744	198	6	206	165	206.5
+probe_edge_rows	207	232	400	8	225	232	8	40.5
+probe_edge_rows	233	280	3066	46	233	280	40	61.0
+probe_edge_rows	281	566	0	0			0	
+probe_edge_rows	567	708	0	0			0	
+probe_edge_rows	709	1600	0	0			0	
+probe_edge_rows	1601	1653	0	0			0	
+probe_edge_rows	1654	1699	0	0			0	
+middle_candidate_rows	1	1699	56026	143	567	709	129	374
+middle_candidate_rows	1	206	0	0			0	
+middle_candidate_rows	207	232	0	0			0	
+middle_candidate_rows	233	280	0	0			0	
+middle_candidate_rows	281	566	0	0			0	
+middle_candidate_rows	567	708	55933	142	567	708	128	374.0
+middle_candidate_rows	709	1600	93	1	709	709	1	93
+middle_candidate_rows	1601	1653	0	0			0	
+middle_candidate_rows	1654	1699	0	0			0	
+late_candidate_rows	1	1699	127483	889	709	1600	304	128
+late_candidate_rows	1	206	0	0			0	
+late_candidate_rows	207	232	0	0			0	
+late_candidate_rows	233	280	0	0			0	
+late_candidate_rows	281	566	0	0			0	
+late_candidate_rows	567	708	0	0			0	
+late_candidate_rows	709	1600	127483	889	709	1600	304	128
+late_candidate_rows	1601	1653	0	0			0	
+late_candidate_rows	1654	1699	0	0			0	
+curated_inheritance_482_rows	1	1699	102	79	404	482	3	1
+curated_inheritance_482_rows	1	206	0	0			0	
+curated_inheritance_482_rows	207	232	0	0			0	
+curated_inheritance_482_rows	233	280	0	0			0	
+curated_inheritance_482_rows	281	566	102	79	404	482	3	1
+curated_inheritance_482_rows	567	708	0	0			0	
+curated_inheritance_482_rows	709	1600	0	0			0	
+curated_inheritance_482_rows	1601	1653	0	0			0	
+curated_inheritance_482_rows	1654	1699	0	0			0	
+curated_witness_to_566_rows	1	1699	50	50	483	566	1	1.0
+curated_witness_to_566_rows	1	206	0	0			0	
+curated_witness_to_566_rows	207	232	0	0			0	
+curated_witness_to_566_rows	233	280	0	0			0	
+curated_witness_to_566_rows	281	566	50	50	483	566	1	1.0
+curated_witness_to_566_rows	567	708	0	0			0	
+curated_witness_to_566_rows	709	1600	0	0			0	
+curated_witness_to_566_rows	1601	1653	0	0			0	
+curated_witness_to_566_rows	1654	1699	0	0			0	
+witness_chain_nodes_1600	1	1699	948	948	164	1600	1	1.0
+witness_chain_nodes_1600	1	206	38	38	164	206	1	1.0
+witness_chain_nodes_1600	207	232	20	20	207	232	1	1.0
+witness_chain_nodes_1600	233	280	38	38	233	280	1	1.0
+witness_chain_nodes_1600	281	566	225	225	283	566	1	1
+witness_chain_nodes_1600	567	708	81	81	567	708	1	1
+witness_chain_nodes_1600	709	1600	546	546	709	1600	1	1.0
+witness_chain_nodes_1600	1601	1653	0	0			0	
+witness_chain_nodes_1600	1654	1699	0	0			0	
+concept_depth_audit_points	1	1699	777	777	206	1600	1	1
+concept_depth_audit_points	1	206	1	1	206	206	1	1
+concept_depth_audit_points	207	232	0	0			0	
+concept_depth_audit_points	233	280	1	1	280	280	1	1
+concept_depth_audit_points	281	566	6	6	300	566	1	1.0
+concept_depth_audit_points	567	708	0	0			0	
+concept_depth_audit_points	709	1600	769	769	710	1600	1	1
+concept_depth_audit_points	1601	1653	0	0			0	
+concept_depth_audit_points	1654	1699	0	0			0	
+dated_bridge_inventory_rows	1	1699	327	284	101	1597	5	1.0
+dated_bridge_inventory_rows	1	206	30	21	101	198	3	1
+dated_bridge_inventory_rows	207	232	1	1	207	207	1	1
+dated_bridge_inventory_rows	233	280	7	6	234	279	2	1.0
+dated_bridge_inventory_rows	281	566	77	70	288	564	3	1.0
+dated_bridge_inventory_rows	567	708	31	26	567	706	2	1.0
+dated_bridge_inventory_rows	709	1600	181	160	712	1597	4	1.0
+dated_bridge_inventory_rows	1601	1653	0	0			0	
+dated_bridge_inventory_rows	1654	1699	0	0			0	
+verified_sufficient_obligation_rows	1	1699	282	245	3	1600	4	1
+verified_sufficient_obligation_rows	1	206	2	2	3	203	1	1.0
+verified_sufficient_obligation_rows	207	232	0	0			0	
+verified_sufficient_obligation_rows	233	280	0	0			0	
+verified_sufficient_obligation_rows	281	566	2	1	524	524	1	2
+verified_sufficient_obligation_rows	567	708	0	0			0	
+verified_sufficient_obligation_rows	709	1600	278	242	782	1600	4	1.0
+verified_sufficient_obligation_rows	1601	1653	0	0			0	
+verified_sufficient_obligation_rows	1654	1699	0	0			0	
+selected_verified_interface_rows	1	1699	13	13	82	1653	1	1
+selected_verified_interface_rows	1	206	3	3	82	156	1	1
+selected_verified_interface_rows	207	232	0	0			0	
+selected_verified_interface_rows	233	280	0	0			0	
+selected_verified_interface_rows	281	566	2	2	289	407	1	1.0
+selected_verified_interface_rows	567	708	1	1	705	705	1	1
+selected_verified_interface_rows	709	1600	4	4	887	1357	1	1.0
+selected_verified_interface_rows	1601	1653	3	3	1615	1653	1	1
+selected_verified_interface_rows	1654	1699	0	0			0	
+historical_entry_candidate_rows	1	1699	514	91	3	156	14	5
+historical_entry_candidate_rows	1	206	514	91	3	156	14	5
+historical_entry_candidate_rows	207	232	0	0			0	
+historical_entry_candidate_rows	233	280	0	0			0	
+historical_entry_candidate_rows	281	566	0	0			0	
+historical_entry_candidate_rows	567	708	0	0			0	
+historical_entry_candidate_rows	709	1600	0	0			0	
+historical_entry_candidate_rows	1601	1653	0	0			0	
+historical_entry_candidate_rows	1654	1699	0	0			0	
+selected_condition_first_seen_rows	1	1699	49	48	1	841	2	1.0
+selected_condition_first_seen_rows	1	206	32	31	1	206	2	1
+selected_condition_first_seen_rows	207	232	3	3	214	230	1	1
+selected_condition_first_seen_rows	233	280	1	1	233	233	1	1
+selected_condition_first_seen_rows	281	566	5	5	368	552	1	1
+selected_condition_first_seen_rows	567	708	5	5	588	662	1	1
+selected_condition_first_seen_rows	709	1600	3	3	727	841	1	1
+selected_condition_first_seen_rows	1601	1653	0	0			0	
+selected_condition_first_seen_rows	1654	1699	0	0			0	
+selected_route_or_gate_rows	1	1699	24	16	904	1340	3	1.0
+selected_route_or_gate_rows	1	206	0	0			0	
+selected_route_or_gate_rows	207	232	0	0			0	
+selected_route_or_gate_rows	233	280	0	0			0	
+selected_route_or_gate_rows	281	566	0	0			0	
+selected_route_or_gate_rows	567	708	0	0			0	
+selected_route_or_gate_rows	709	1600	24	16	904	1340	3	1.0
+selected_route_or_gate_rows	1601	1653	0	0			0	
+selected_route_or_gate_rows	1654	1699	0	0			0	

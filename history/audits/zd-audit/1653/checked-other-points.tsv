@@ -1,0 +1,19 @@
+milestone	related_paths	decision	source
+0	全部	帳本基線，零筆已核驗接通；非對未封存成果的斷言	outputs/GuardedAffineResearch.lean:1
+75	有界投影、二元求解	給定分組的投影送入通用 2-SAT，未核認為接上 #77 的局部縮短路徑	outputs/ResidualCrossingProjectionComplexity.lean:1
+92	probe,affine	同一對已接通的路徑把兩類推理放進共用短子句固定點	outputs/ResidualConsequenceClosure.lean:1
+100	有界投影、區域黏合	有給定布局的正確子程序，未在本批固定路徑核認獨立增量	outputs/ResidualParallelProjection.lean:1
+408	tables,affine	仿射消去和相容性查核共同回寫詞表，強化 #407 已接通的同一對路徑	outputs/ResidualScopeAffineFeedbackNative.lean:1
+708	resolution,affine	強化已連通的分量，短消解閉包作為仿射與帶符號推理的共同輸入	outputs/ResidualThreeLiteralFeedback.lean:1
+891	rook_price,complement	同一對既有路徑強化成跨分量加總的上下界	outputs/ResidualProbeSharedSeedPairCoverComponentBandBatchNative.lean:1
+1013	colour,affine	同一對既有路徑加入投影後的聯合仿射包	outputs/ResidualColourPairRigidSelectorProjectedHull.lean:1
+1251	tickets,matching	由按位置配置擴展到跨列的二跳資源辨識	outputs/ResidualChainResourceMatchingNative.lean:1
+1252	tickets,matching	補上合格鏈式輸入的完整模型回填	outputs/ResidualChainResourceLiftingNative.lean:1
+1359	selectors,affine	在既有共用仿射狀態上先投影隱藏名稱，仍是同一對路徑	outputs/ResidualMonotoneSelectorAffineInterfaceNative.lean:1
+1616	cofactor,affine	共用更新前後的兩段消去工作帶，同一對既有路徑	outputs/ResidualFourChoiceFeedbackRoundAffineNative.lean:1
+1624	tickets,matching	同一對既有路徑擴充容量二匹配	outputs/ResidualChainResourceMatchingCapacity.lean:1
+1648	syndrome	在校驗向量流程中重建座標並沿用已接上的分組	outputs/AffineConditionalSyndromeBasisComponentsNative.lean:1
+1649	syndrome	同一校驗向量路徑內的兩半共享割介面	outputs/AffineConditionalSyndromeSharedCutNative.lean:1
+1650	syndrome	先檢查秩，入口與 #1649 在所有輸入上等價	outputs/AffineConditionalSyndromeSharedCutAdmissionNative.lean:1
+1651	syndrome	同一校驗向量路徑內推廣為樹狀合成	outputs/AffineConditionalSyndromeSharedTreeNative.lean:1
+1652	syndrome	樹狀共享表的下界	outputs/AffineConditionalSyndromeSharedTreeCliqueLower.lean:1

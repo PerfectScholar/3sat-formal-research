@@ -1,0 +1,28 @@
+import ReplayDemandSharedSign1772
+
+#print axioms CanonicalResidual.ConflictTransversal.Rectangle.rectangle_clause_lower
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.Relative.DemandSharedSign.explicit_frame
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.Relative.DemandSharedSign.explicit_frame_edges
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.Relative.DemandSharedSign.frame_projection
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.Relative.DemandSharedSign.models_projection
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.Relative.DemandSharedSign.job_exact
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.Relative.DemandSharedSign.pair_query_exact
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.Relative.DemandSharedSign.sites_count
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.Relative.DemandSharedSign.frame_count
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.Relative.DemandSharedSign.frame_width
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.Relative.DemandSharedSign.compatible_eq
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.Relative.DemandSharedSign.support_fixed
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.Relative.DemandSharedSign.plan_exists_eq
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.Relative.DemandSharedSign.function_fixed
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.Relative.DemandSharedSign.frame_count_le
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.Relative.DemandSharedSign.reduce_exact
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.Relative.DemandSharedSign.selectedName_poly
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.Relative.DemandSharedSign.signName_poly
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.Relative.DemandSharedSign.link_poly
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.Relative.DemandSharedSign.frame_poly
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.Relative.DemandSharedSign.demands_poly
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.Relative.DemandSharedSign.job_poly
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.Relative.DemandSharedSign.reduce_poly
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.Relative.DemandSharedSign.P_eq_NP_of_shared_sign_solver
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.Relative.DemandSharedSign.Replay.rectangle_quadratic
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.Relative.DemandSharedSign.Replay.rectangle_shared_linear

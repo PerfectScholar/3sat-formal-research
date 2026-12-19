@@ -1,0 +1,21 @@
+import ResidualImplicationSyndromePartitionNative
+import ResidualImplicationSyndromePartitionReplay
+
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.Partition.layout_separated
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.Partition.layout_binary_subset
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.Partition.pack_exact
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.Partition.layout_exact
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.Partition.layout_sat
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.Partition.meet_domain
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.Partition.decideParts_exact
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.Partition.run_exact
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.Partition.run_total_localRank
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.Partition.candidates_add
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.Partition.solve_exact
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.Partition.solve_retains
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.Partition.decideCNF_exact
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.Partition.layout_poly
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.Partition.decideParts_poly
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.Partition.run_poly
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.Partition.solve_poly
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.Partition.decideCNF_poly

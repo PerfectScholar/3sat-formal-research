@@ -1,0 +1,47 @@
+import ResidualSemanticSupportPrivateWitnessLargeAttempt
+import ResidualSemanticSupportPrivateWitnessLargeControls
+
+#print axioms CanonicalResidual.SemanticSupport.PrivateWitness.Phases.Large.orient_complete
+#print axioms CanonicalResidual.SemanticSupport.PrivateWitness.Phases.Large.orient_sound
+#print axioms CanonicalResidual.SemanticSupport.PrivateWitness.Phases.Large.correct_iff_sat
+#print axioms CanonicalResidual.SemanticSupport.PrivateWitness.Phases.Large.horn_pick_correct
+#print axioms CanonicalResidual.SemanticSupport.PrivateWitness.Phases.Large.binary_pick_correct
+#print axioms CanonicalResidual.SemanticSupport.PrivateWitness.Phases.Large.local_query_correct
+#print axioms CanonicalResidual.SemanticSupport.PrivateWitness.Phases.Large.make_lookup
+#print axioms CanonicalResidual.SemanticSupport.PrivateWitness.Phases.Large.common_orientation_success
+#print axioms CanonicalResidual.SemanticSupport.PrivateWitness.Phases.Large.make_total_for_keys
+#print axioms CanonicalResidual.SemanticSupport.PrivateWitness.Phases.Large.summary_reuses
+#print axioms CanonicalResidual.SemanticSupport.PrivateWitness.Phases.Large.lift_large
+#print axioms CanonicalResidual.SemanticSupport.PrivateWitness.Phases.Large.lift_ready
+#print axioms CanonicalResidual.SemanticSupport.PrivateWitness.Phases.Large.exact_writeBack
+#print axioms CanonicalResidual.SemanticSupport.PrivateWitness.Phases.Large.replay_writeBack
+#print axioms CanonicalResidual.SemanticSupport.PrivateWitness.Phases.Large.explore_found
+#print axioms CanonicalResidual.SemanticSupport.PrivateWitness.Phases.Large.explore_total_on_candidate
+#print axioms CanonicalResidual.SemanticSupport.PrivateWitness.Phases.Large.reduce_exact
+#print axioms CanonicalResidual.SemanticSupport.PrivateWitness.Phases.Large.reduce_replays
+#print axioms CanonicalResidual.SemanticSupport.PrivateWitness.Phases.Large.reduce_strict
+#print axioms CanonicalResidual.SemanticSupport.PrivateWitness.Phases.Large.orient_poly
+#print axioms CanonicalResidual.SemanticSupport.PrivateWitness.Phases.Large.mask_word_poly
+#print axioms CanonicalResidual.SemanticSupport.PrivateWitness.Phases.Large.local_query_poly
+#print axioms CanonicalResidual.SemanticSupport.PrivateWitness.Phases.Large.make_poly
+#print axioms CanonicalResidual.SemanticSupport.PrivateWitness.Phases.Large.full_flood_poly
+#print axioms CanonicalResidual.SemanticSupport.PrivateWitness.Phases.Large.full_candidates_poly
+#print axioms CanonicalResidual.SemanticSupport.PrivateWitness.Phases.Large.region_query_poly
+#print axioms CanonicalResidual.SemanticSupport.PrivateWitness.Phases.Large.explore_poly
+#print axioms CanonicalResidual.SemanticSupport.PrivateWitness.Phases.Large.reduce_poly
+#print axioms CanonicalResidual.SemanticSupport.PrivateWitness.Phases.Large.reduce_width
+#print axioms CanonicalResidual.SemanticSupport.PrivateWitness.Phases.Large.reduce_sat
+#print axioms CanonicalResidual.SemanticSupport.PrivateWitness.Phases.Large.phase_try_exact
+#print axioms CanonicalResidual.SemanticSupport.PrivateWitness.Phases.Large.phase_try_poly
+#print axioms CanonicalResidual.SemanticSupport.PrivateWitness.Phases.Large.attempt_exact
+#print axioms CanonicalResidual.SemanticSupport.PrivateWitness.Phases.Large.attempt_preserves
+#print axioms CanonicalResidual.SemanticSupport.PrivateWitness.Phases.Large.attempt_poly
+#print axioms CanonicalResidual.SemanticSupport.PrivateWitness.Phases.Large.Controls.core_size
+#print axioms CanonicalResidual.SemanticSupport.PrivateWitness.Phases.Large.Controls.arbitrarily_large_cache
+#print axioms CanonicalResidual.SemanticSupport.PrivateWitness.Phases.Large.Controls.same_phase_key
+#print axioms CanonicalResidual.SemanticSupport.PrivateWitness.Phases.Large.Controls.shared_mask_for_wide_keys
+#print axioms CanonicalResidual.SemanticSupport.PrivateWitness.Phases.Large.Controls.incompatible_masks
+#print axioms CanonicalResidual.SemanticSupport.PrivateWitness.Phases.Large.Controls.unknown_separate_from_unsat
+#print axioms CanonicalResidual.SemanticSupport.PrivateWitness.Phases.Large.Controls.prior_cap_zero_has_no_region
+#print axioms CanonicalResidual.SemanticSupport.PrivateWitness.Phases.Large.Controls.source_scan_from_cnf
+#print axioms CanonicalResidual.SemanticSupport.PrivateWitness.Phases.Large.Controls.lifted_original

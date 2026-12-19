@@ -1,0 +1,26 @@
+import ReplayAffineBinaryCover1680
+
+#print axioms CanonicalResidual.AffineBinaryCover.mul_span
+#print axioms CanonicalResidual.AffineBinaryCover.span_closed
+#print axioms CanonicalResidual.AffineBinaryCover.blocks_independent
+#print axioms CanonicalResidual.AffineBinaryCover.span_rank
+#print axioms CanonicalResidual.AffineBinaryCover.exists_blocks
+#print axioms CanonicalResidual.AffineBinaryCover.exists_optimal
+#print axioms CanonicalResidual.AffineBinaryCover.span_inside
+#print axioms CanonicalResidual.AffineBinaryCover.stable_coset
+#print axioms CanonicalResidual.AffineBinaryCover.translated_span_closed
+#print axioms CanonicalResidual.AffineBinaryCover.piece_card_le
+#print axioms CanonicalResidual.AffineBinaryCover.coset_card
+#print axioms CanonicalResidual.AffineBinaryCover.cover_lower
+#print axioms CanonicalResidual.AffineBinaryCover.cover_attained
+#print axioms CanonicalResidual.AffineBinaryCover.stable_iff_majority
+#print axioms CanonicalResidual.AffineBinaryCover.hull_exact
+#print axioms CanonicalResidual.AffineBinaryCover.binary_cover_attained
+#print axioms CanonicalResidual.AffineBinaryCover.projected_stable
+#print axioms CanonicalResidual.AffineBinaryCover.projected_binary_cover_lower
+#print axioms CanonicalResidual.AffineBinaryCover.Replay.in_board
+#print axioms CanonicalResidual.AffineBinaryCover.Replay.board_rank
+#print axioms CanonicalResidual.AffineBinaryCover.Replay.chosen_card
+#print axioms CanonicalResidual.AffineBinaryCover.Replay.chosen_optimal
+#print axioms CanonicalResidual.AffineBinaryCover.Replay.two_rows_need_four_parts
+#print axioms CanonicalResidual.AffineBinaryCover.Replay.two_rows_binary_cover_attains

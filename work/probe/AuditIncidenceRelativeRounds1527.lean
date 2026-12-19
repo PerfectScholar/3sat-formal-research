@@ -1,0 +1,31 @@
+import ResidualIncidenceSaturatedRelativeLinearHard
+
+#print axioms CanonicalResidual.IncidenceAutarky.has_name_exact
+#print axioms CanonicalResidual.IncidenceAutarky.zone_on_disjoint_side
+#print axioms CanonicalResidual.IncidenceAutarky.drops_iff_zone
+#print axioms CanonicalResidual.IncidenceAutarky.erase_append_disjoint
+#print axioms CanonicalResidual.IncidenceSaturated.Relative.Rounds.LinearFixed.linear_balanced_separates
+#print axioms CanonicalResidual.IncidenceSaturated.Relative.Rounds.LinearFixed.linear_balanced_zone_singleton
+#print axioms CanonicalResidual.IncidenceSaturated.Relative.Rounds.LinearFixed.linear_balanced_no_selected
+#print axioms CanonicalResidual.IncidenceSaturated.Relative.Rounds.LinearFixed.erase_of_linear_balanced
+#print axioms CanonicalResidual.IncidenceSaturated.Relative.Rounds.LinearFixed.reduce_of_linear_balanced
+#print axioms CanonicalResidual.IncidenceSaturated.Relative.Rounds.LinearFixed.linear_balanced_no_ready
+#print axioms CanonicalResidual.IncidenceSaturated.Relative.Rounds.LinearFixed.linear_balanced_offered_pair_declines
+#print axioms CanonicalResidual.IncidenceSaturated.Relative.Rounds.LinearFixed.balanced_relabel
+#print axioms CanonicalResidual.IncidenceSaturated.Relative.Rounds.LinearFixed.sweep_of_no_offer
+#print axioms CanonicalResidual.IncidenceSaturated.Relative.Rounds.LinearFixed.source_sweep_linear_balanced
+#print axioms CanonicalResidual.IncidenceSaturated.Relative.Rounds.LinearFixed.finish_binary_declines_linear_balanced
+#print axioms CanonicalResidual.IncidenceSaturated.Relative.Rounds.LinearFixed.hard_input_shape
+#print axioms CanonicalResidual.IncidenceSaturated.Relative.Rounds.LinearFixed.hard_input_dense
+#print axioms CanonicalResidual.IncidenceSaturated.Relative.Rounds.LinearFixed.hard_input_sat
+#print axioms CanonicalResidual.IncidenceSaturated.Relative.Rounds.LinearFixed.hard_input_poly
+#print axioms CanonicalResidual.IncidenceSaturated.Relative.Rounds.LinearFixed.hard_input_pass
+#print axioms CanonicalResidual.IncidenceSaturated.Relative.Rounds.LinearFixed.hard_input_terminal_declines
+#print axioms CanonicalResidual.IncidenceSaturated.Relative.Rounds.LinearFixed.hard_image_sat
+#print axioms CanonicalResidual.IncidenceSaturated.Relative.Rounds.LinearFixed.hard_image_poly
+#print axioms CanonicalResidual.IncidenceSaturated.Relative.Rounds.LinearFixed.hard_image_shape
+#print axioms CanonicalResidual.IncidenceSaturated.Relative.Rounds.LinearFixed.fixed_image_npHard
+#print axioms CanonicalResidual.IncidenceSaturated.Relative.Rounds.LinearFixed.terminal_miss_npHard
+#print axioms CanonicalResidual.IncidenceSaturated.Relative.Rounds.LinearFixed.P_eq_NP_of_fixed_image_solver
+#print axioms CanonicalResidual.IncidenceSaturated.Relative.Rounds.LinearFixed.hard_images_both_outcomes
+#print axioms CanonicalResidual.IncidenceSaturated.Relative.Rounds.LinearFixed.hard_terminal_misses_both

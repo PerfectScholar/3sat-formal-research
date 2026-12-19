@@ -1,0 +1,41 @@
+import ResidualBinaryBankDemandRadiusTernaryDenialCritical
+import ResidualPhaseChoiceHellyCriticalControls
+
+#print axioms CanonicalResidual.ProjectionWidth.ChoiceHelly.Anchored.link_of_coherent
+#print axioms CanonicalResidual.ProjectionWidth.ChoiceHelly.Anchored.support_pair
+#print axioms CanonicalResidual.ProjectionWidth.ChoiceHelly.Anchored.supports_poly
+#print axioms CanonicalResidual.ProjectionWidth.ChoiceHelly.Anchored.linked_poly
+#print axioms CanonicalResidual.ProjectionWidth.ChoiceHelly.Anchored.around_poly
+#print axioms CanonicalResidual.ProjectionWidth.ChoicePair.TernaryDenial.JointClosure.Absorption.Factored.AnchoredEntry.after_prepare_exact
+#print axioms CanonicalResidual.ProjectionWidth.ChoicePair.TernaryDenial.JointClosure.Absorption.Factored.AnchoredEntry.follow_exact
+#print axioms CanonicalResidual.ProjectionWidth.ChoicePair.TernaryDenial.JointClosure.Absorption.Factored.AnchoredEntry.or_else_poly
+#print axioms CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.check_trim
+#print axioms CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.check_of_anchored
+#print axioms CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.critical_common
+#print axioms CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.critical_project_exact
+#print axioms CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.advance_exact
+#print axioms CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.sweep_exact
+#print axioms CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.finish_exact
+#print axioms CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.covers_poly
+#print axioms CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.check_witnesses_poly
+#print axioms CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.check_triple_poly
+#print axioms CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.anchors_poly
+#print axioms CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.check_poly
+#print axioms CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.critical_poly
+#print axioms CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.advance_poly
+#print axioms CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.advance_bits
+#print axioms CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.sweep_poly
+#print axioms CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.finish_poly
+#print axioms CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.Controls.neutral_offers_are_removed_from_the_check
+#print axioms CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.Controls.the_old_check_is_stopped_by_neutral_anchors
+#print axioms CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.Controls.restoring_the_edge_keeps_the_four_offer_obstruction
+#print axioms CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.Controls.the_refined_check_accepts_the_padded_projection
+#print axioms CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.Controls.the_sweep_eliminates_the_wide_row_first
+#print axioms CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.Controls.the_projected_fixture_is_accepted
+#print axioms CanonicalResidual.ProjectionWidth.ChoicePair.TernaryDenial.JointClosure.Absorption.Factored.CriticalEntry.follow_exact
+#print axioms CanonicalResidual.ProjectionWidth.ChoicePair.TernaryDenial.JointClosure.Absorption.Factored.CriticalEntry.run_exact
+#print axioms CanonicalResidual.ProjectionWidth.ChoicePair.TernaryDenial.JointClosure.Absorption.Factored.CriticalEntry.after_prepare_poly
+#print axioms CanonicalResidual.ProjectionWidth.ChoicePair.TernaryDenial.JointClosure.Absorption.Factored.CriticalEntry.follow_poly
+#print axioms CanonicalResidual.ProjectionWidth.ChoicePair.TernaryDenial.JointClosure.Absorption.Factored.CriticalEntry.run_poly
+#print axioms CanonicalResidual.BinaryBankHull.LearnedFrame.ScopedDenial.Affine.Exchange.DemandRadius.TernaryDenialCritical.probe_exact
+#print axioms CanonicalResidual.BinaryBankHull.LearnedFrame.ScopedDenial.Affine.Exchange.DemandRadius.TernaryDenialCritical.probe_poly

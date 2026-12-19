@@ -1,0 +1,22 @@
+import ResidualWidePairIndexedProbingNative
+import ResidualWidePairIndexedProbingReplay
+
+#print axioms CanonicalResidual.WidePairSupport.IndexedProbing.catalogue_size
+#print axioms CanonicalResidual.WidePairSupport.IndexedProbing.report_from_batch
+#print axioms CanonicalResidual.WidePairSupport.IndexedProbing.report_exact
+#print axioms CanonicalResidual.WidePairSupport.IndexedProbing.positive_sound
+#print axioms CanonicalResidual.WidePairSupport.IndexedProbing.unit_sound
+#print axioms CanonicalResidual.WidePairSupport.IndexedProbing.learned_units
+#print axioms CanonicalResidual.WidePairSupport.IndexedProbing.with_units_eval
+#print axioms CanonicalResidual.WidePairSupport.IndexedProbing.tryBatch_exact
+#print axioms CanonicalResidual.WidePairSupport.IndexedProbing.tryBatch_accepts
+#print axioms CanonicalResidual.WidePairSupport.IndexedProbing.tryBatch_rejects_of_opposite_units
+#print axioms CanonicalResidual.WidePairSupport.IndexedProbing.decideCNF_exact
+#print axioms CanonicalResidual.WidePairSupport.IndexedProbing.decideCNF_retains
+#print axioms CanonicalResidual.WidePairSupport.IndexedProbing.catalogue_poly
+#print axioms CanonicalResidual.WidePairSupport.IndexedProbing.report_poly
+#print axioms CanonicalResidual.WidePairSupport.IndexedProbing.afterReport_poly
+#print axioms CanonicalResidual.WidePairSupport.IndexedProbing.tryBatch_poly
+#print axioms CanonicalResidual.WidePairSupport.IndexedProbing.decideCNF_poly
+#print axioms CanonicalResidual.WidePairSupport.IndexedProbing.Replay.cube_unsat
+#print axioms CanonicalResidual.WidePairSupport.IndexedProbing.Replay.positive_raw_sat

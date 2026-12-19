@@ -1,0 +1,18 @@
+import ReplayParityMajorityCover1679
+
+#print axioms CanonicalResidual.ParityMajorityCover.part_card_le
+#print axioms CanonicalResidual.ParityMajorityCover.cover_size
+#print axioms CanonicalResidual.ParityMajorityCover.tally_option
+#print axioms CanonicalResidual.ParityMajorityCover.sliceEquiv
+#print axioms CanonicalResidual.ParityMajorityCover.slice_card
+#print axioms CanonicalResidual.ParityMajorityCover.parity_cover_lower
+#print axioms CanonicalResidual.ParityMajorityCover.parity_bit_depth_lower
+#print axioms CanonicalResidual.ParityMajorityCover.Readout.project_majority
+#print axioms CanonicalResidual.ParityMajorityCover.Readout.observe_tally
+#print axioms CanonicalResidual.ParityMajorityCover.Readout.observe_complete
+#print axioms CanonicalResidual.ParityMajorityCover.Readout.readout_cover_lower
+#print axioms CanonicalResidual.ParityMajorityCover.Readout.readout_binary_cover_lower
+#print axioms CanonicalResidual.ParityMajorityCover.Readout.readout_bit_depth_lower
+#print axioms CanonicalResidual.ParityMajorityCover.parity_paired_cover
+#print axioms CanonicalResidual.ParityMajorityCover.Replay.five_needs_four_parts
+#print axioms CanonicalResidual.ParityMajorityCover.Replay.five_paired_cover

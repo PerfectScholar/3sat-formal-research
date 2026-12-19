@@ -1,0 +1,949 @@
+depth	milestone	previous	proof reference if new	new declaration	provider module	consumer module
+0	164					
+1	165	164				
+2	166	165				
+3	167	166				
+4	168	167				
+5	169	168				
+6	170	169				
+7	171	170				
+8	172	171				
+9	173	172				
+10	174	173				
+11	175	174				
+12	176	175				
+13	177	176				
+14	183	177				
+15	184	183				
+16	185	184				
+17	186	185				
+18	187	186				
+19	188	187				
+20	189	188				
+21	190	189				
+22	191	190				
+23	192	191				
+24	193	192				
+25	194	193				
+26	195	194				
+27	196	195				
+28	197	196				
+29	198	197				
+30	199	198				
+31	200	199				
+32	201	200				
+33	202	201				
+34	203	202				
+35	204	203				
+36	205	204				
+37	206	205				
+38	207	206				
+39	208	207				
+40	209	208				
+41	210	209				
+42	211	210				
+43	212	211				
+44	213	212				
+45	214	213				
+46	216	214				
+47	217	216				
+48	220	217				
+49	221	220				
+50	222	221				
+51	223	222				
+52	224	223				
+53	226	224				
+54	229	226				
+55	230	229				
+56	231	230				
+57	232	231				
+58	233	232				
+59	234	233				
+60	235	234				
+61	236	235				
+62	237	236				
+63	239	237				
+64	241	239				
+65	242	241				
+66	243	242				
+67	244	243				
+68	245	244				
+69	246	245				
+70	247	246				
+71	248	247				
+72	249	248				
+73	254	249				
+74	255	254				
+75	258	255				
+76	259	258				
+77	260	259				
+78	261	260				
+79	262	261				
+80	263	262				
+81	264	263				
+82	265	264				
+83	266	265				
+84	267	266				
+85	268	267				
+86	269	268				
+87	270	269				
+88	271	270				
+89	274	271				
+90	275	274				
+91	276	275				
+92	277	276				
+93	278	277				
+94	279	278				
+95	280	279				
+96	283	280				
+97	284	283				
+98	285	284				
+99	286	285				
+100	287	286				
+101	288	287				
+102	289	288				
+103	290	289				
+104	291	290				
+105	292	291				
+106	293	292				
+107	294	293				
+108	295	294				
+109	296	295				
+110	297	296				
+111	298	297				
+112	299	298				
+113	300	299				
+114	301	300				
+115	305	301				
+116	306	305				
+117	307	306				
+118	308	307				
+119	309	308				
+120	310	309				
+121	312	310				
+122	313	312				
+123	314	313				
+124	315	314				
+125	316	315				
+126	317	316				
+127	318	317				
+128	319	318				
+129	320	319				
+130	321	320				
+131	322	321				
+132	323	322				
+133	324	323				
+134	325	324				
+135	326	325				
+136	327	326				
+137	328	327				
+138	329	328				
+139	331	329				
+140	332	331				
+141	334	332				
+142	335	334				
+143	336	335				
+144	337	336				
+145	338	337				
+146	339	338				
+147	340	339				
+148	341	340				
+149	342	341				
+150	343	342				
+151	344	343				
+152	345	344				
+153	346	345				
+154	348	346				
+155	349	348				
+156	350	349				
+157	351	350				
+158	352	351				
+159	353	352				
+160	354	353				
+161	355	354				
+162	356	355				
+163	357	356				
+164	358	357				
+165	359	358				
+166	360	359				
+167	361	360				
+168	362	361				
+169	363	362				
+170	364	363				
+171	365	364				
+172	366	365				
+173	367	366				
+174	368	367				
+175	369	368				
+176	371	369				
+177	372	371				
+178	373	372				
+179	374	373				
+180	375	374				
+181	376	375				
+182	377	376				
+183	378	377				
+184	381	378				
+185	382	381				
+186	383	382				
+187	384	383				
+188	385	384				
+189	386	385				
+190	387	386				
+191	388	387				
+192	389	388				
+193	390	389				
+194	391	390				
+195	392	391				
+196	393	392				
+197	394	393				
+198	395	394				
+199	397	395				
+200	398	397				
+201	399	398				
+202	400	399				
+203	401	400				
+204	402	401				
+205	403	402				
+206	404	403				
+207	405	404				
+208	406	405				
+209	407	406				
+210	408	407				
+211	409	408				
+212	410	409				
+213	411	410				
+214	413	411				
+215	414	413				
+216	416	414				
+217	417	416				
+218	418	417				
+219	421	418				
+220	423	421				
+221	424	423				
+222	425	424				
+223	426	425				
+224	428	426				
+225	430	428				
+226	431	430				
+227	432	431				
+228	434	432				
+229	435	434				
+230	437	435				
+231	438	437				
+232	440	438				
+233	441	440				
+234	442	441				
+235	443	442				
+236	444	443				
+237	445	444				
+238	446	445				
+239	447	446				
+240	448	447				
+241	450	448				
+242	451	450				
+243	452	451				
+244	454	452				
+245	455	454				
+246	456	455				
+247	457	456				
+248	458	457				
+249	461	458				
+250	462	461				
+251	463	462				
+252	464	463				
+253	465	464				
+254	466	465				
+255	467	466				
+256	468	467				
+257	469	468				
+258	470	469				
+259	471	470				
+260	472	471				
+261	473	472				
+262	474	473				
+263	475	474				
+264	476	475				
+265	477	476				
+266	478	477				
+267	479	478				
+268	480	479				
+269	481	480				
+270	482	481				
+271	483	482				
+272	485	483				
+273	486	485				
+274	487	486				
+275	488	487				
+276	489	488				
+277	490	489				
+278	491	490				
+279	492	491				
+280	524	492				
+281	525	524				
+282	526	525				
+283	527	526				
+284	528	527				
+285	530	528				
+286	531	530				
+287	532	531				
+288	533	532				
+289	534	533				
+290	535	534				
+291	536	535				
+292	537	536				
+293	538	537				
+294	539	538				
+295	540	539				
+296	541	540				
+297	542	541				
+298	543	542				
+299	544	543				
+300	545	544				
+301	546	545				
+302	547	546				
+303	548	547				
+304	549	548				
+305	551	549				
+306	552	551				
+307	553	552				
+308	554	553				
+309	555	554				
+310	556	555				
+311	557	556				
+312	558	557				
+313	559	558				
+314	560	559				
+315	561	560				
+316	562	561				
+317	563	562				
+318	564	563				
+319	565	564				
+320	566	565				
+321	567	566				
+322	568	567				
+323	570	568				
+324	571	570				
+325	572	571				
+326	573	572				
+327	574	573				
+328	575	574				
+329	576	575				
+330	577	576				
+331	578	577				
+332	579	578				
+333	580	579				
+334	581	580				
+335	582	581				
+336	583	582				
+337	584	583				
+338	585	584				
+339	586	585				
+340	587	586				
+341	588	587				
+342	589	588				
+343	590	589				
+344	591	590				
+345	592	591				
+346	593	592				
+347	594	593				
+348	595	594				
+349	596	595				
+350	597	596				
+351	598	597				
+352	599	598				
+353	600	599				
+354	605	600				
+355	606	605				
+356	609	606				
+357	610	609				
+358	611	610				
+359	612	611				
+360	613	612				
+361	614	613				
+362	615	614				
+363	616	615				
+364	617	616				
+365	618	617				
+366	619	618				
+367	620	619				
+368	621	620				
+369	622	621				
+370	623	622				
+371	624	623				
+372	625	624				
+373	626	625				
+374	627	626				
+375	628	627				
+376	645	628				
+377	652	645				
+378	653	652				
+379	670	653				
+380	671	670				
+381	672	671				
+382	673	672				
+383	674	673				
+384	675	674				
+385	676	675				
+386	677	676				
+387	678	677				
+388	679	678				
+389	680	679				
+390	684	680				
+391	686	684				
+392	687	686				
+393	688	687				
+394	693	688				
+395	699	693				
+396	700	699				
+397	701	700				
+398	702	701				
+399	705	702				
+400	706	705				
+401	708	706				
+402	709	708				
+403	710	709				
+404	711	710	CanonicalResidual.ProjectionWidth.ChoicePair.FrontierTables.Majority.ValueSplit.TerminalCut.Options.Frontier.LayerCut.BinaryTrim.RelPivot.Projected.SignedQuotient.FactoredPhase.Regions.DenseObstruction.AutarkyEntry.LocalRelations.AffineFeedback.ShortResolution.FourReturn.solve_sound	CanonicalResidual.ProjectionWidth.ChoicePair.FrontierTables.Majority.ValueSplit.TerminalCut.Options.Frontier.LayerCut.BinaryTrim.RelPivot.Projected.SignedQuotient.FactoredPhase.Regions.DenseObstruction.AutarkyEntry.LocalRelations.AffineFeedback.ShortResolution.FourReturn.PairedPivot.solve_sound	ResidualFourLiteralReturnEntry	ResidualFourLiteralCollapseEntry
+405	712	711	CanonicalResidual.FourLiteralCollapse.pick	CanonicalResidual.FourLiteralCollapse.Padding.fixed_hard	ResidualFourLiteralCollapse	ResidualFourLiteralCollapsePaddingNative
+406	714	712	CanonicalResidual.TwoPivotScope.step	CanonicalResidual.FourLiteralCollapse.TemplatePadding.pad_pair_wide	ResidualTwoPivotScope	ResidualFourLiteralCollapseTemplatePadding
+407	715	714	CanonicalResidual.FourLiteralCollapse.TemplatePadding.gadget	CanonicalResidual.OneTerminalBatch.BalancedRecovery.at_least_twelve_per_source	ResidualFourLiteralCollapseTemplatePadding	ResidualOneTerminalBatchBalanced
+408	716	715	CanonicalResidual.OneTerminalBatch.selected	CanonicalResidual.OneTerminalBatch.TwoBoundaryNeutral.connected_fixed	ResidualOneTerminalBatch	ResidualTwoBoundaryNeutralTable
+409	717	716	CanonicalResidual.OneTerminalBatch.TwoBoundaryPadding.one_boundary_fixed	CanonicalResidual.OneTerminalBatch.TwoBoundaryPadding.same_capacity_comparison	ResidualTwoBoundaryNeutralGeometry	ResidualTwoBoundaryNeutralRecovery
+410	718	717	CanonicalResidual.TwoTerminal.FreeBatch.run	CanonicalResidual.TwoTerminal.ThreeBoundaryPadding.four_stages_fixed	ResidualTwoTerminalFreeBatch	ResidualThreeBoundaryNeutralPaddingNative
+411	719	718	CanonicalResidual.TwoTerminal.ThreeBoundaryPadding.tags	CanonicalResidual.TwoTerminal.ThreeBoundaryPadding.footprint_exact	ResidualThreeBoundaryNeutralPadding	ResidualThreeBoundaryNeighborhoodRecovery
+412	720	719	CanonicalResidual.TwoTerminal.NeighborhoodBatch.selected	CanonicalResidual.TwoTerminal.NeighborhoodBatch.neighborhood_fixed_all_widths	ResidualNeighborhoodFreeBatch	ResidualNeighborhoodSingletonBarrier
+413	721	720	CanonicalResidual.TwoTerminal.NeighborhoodBatch.neighborhood_fixed_all_widths	CanonicalResidual.TwoTerminal.IncidencePadding.neighborhood_fixed	ResidualNeighborhoodSingletonBarrier	ResidualIncidenceNeighborhoodFixed
+414	722	721	CanonicalResidual.TwoTerminal.IncidencePadding.neighborhood_fixed	CanonicalResidual.TwoTerminal.IncidencePadding.unbounded_parameter_comparison	ResidualIncidenceNeighborhoodFixed	ResidualIncidenceMatchingRecovery
+415	723	722	CanonicalResidual.TwoTerminal.SignedIncidence.matching_of_internal_model	CanonicalResidual.TwoTerminal.SignedIncidence.Component.project_exact	ResidualSignedIncidenceMatching	ResidualSignedIncidenceComponent
+416	724	723	CanonicalResidual.TwoTerminal.SignedIncidence.Component.project_poly	CanonicalResidual.TwoTerminal.SignedIncidence.Components.pieces_poly	ResidualSignedIncidenceComponent	ResidualSignedIncidenceProjectionNative
+417	725	724	CanonicalResidual.TwoTerminal.SignedIncidence.Components.compile_exact	CanonicalResidual.TwoTerminal.SignedIncidence.Components.rounds_exact	ResidualSignedIncidenceProjection	ResidualSignedIncidenceSaturation
+418	726	725	CanonicalResidual.TwoTerminal.SignedIncidence.Components.idle_rounds	CanonicalResidual.TwoTerminal.SignedIncidence.Components.duplicateFreePad_fixed	ResidualSignedIncidenceSaturation	ResidualSignedIncidenceCoreHardness
+419	728	726	CanonicalResidual.TwoTerminal.SignedIncidence.Components.retained_count	CanonicalResidual.SignedChoice.core_budget_exact	ResidualSignedIncidenceCoreHardness	ResidualSignedChoiceCoreCapacity
+420	730	728	CanonicalResidual.SignedChoice.reservation_good_model	CanonicalResidual.SignedChoice.FixedRows.same_formula_other_rows	ResidualSignedChoiceCoreReservationExample	ResidualSignedChoiceFixedRowsBoundary
+421	733	730	CanonicalResidual.SignedChoice.FixedRows.occurrenceRows	CanonicalResidual.SignedChoice.HallCuts.full_cuts_exact	ResidualSignedChoiceFixedRowsBoundary	ResidualSignedChoiceHallCuts
+422	734	733	CanonicalResidual.SignedChoice.HallCuts.deficient_exact	CanonicalResidual.SignedChoice.HallCuts.first_possible_full_cut	ResidualSignedChoiceHallCuts	ResidualSignedChoiceHallGirth
+423	735	734	CanonicalResidual.SignedChoice.HallCuts.sharp_both_twice	CanonicalResidual.SignedChoice.HallCuts.RowComponents.sharp_component_rejects	ResidualSignedChoiceHallGirthExample	ResidualSignedChoiceHallComponentScanNative
+424	736	735	CanonicalResidual.SignedChoice.HallCuts.RowComponents.touch	CanonicalResidual.SignedChoice.HallCuts.RowComponents.Quotient.block_record_exact	ResidualSignedChoiceHallRowComponents	ResidualSignedChoiceHallQuotientScan
+425	737	736	CanonicalResidual.SignedChoice.HallCuts.RowComponents.Quotient.coverage_exact	CanonicalResidual.SignedChoice.HallCuts.RowComponents.Quotient.joint_completion_iff_mandatory	ResidualSignedChoiceHallComponentQuotient	ResidualSignedChoiceHallMandatorySlots
+426	738	737	CanonicalResidual.SignedChoice.HallCuts.RowComponents.Quotient.matchesRequired	CanonicalResidual.SignedChoice.HallCuts.RowComponents.Quotient.pairs_suffice	ResidualSignedChoiceHallMandatorySlots	ResidualSignedChoiceHallPairedDemand
+427	739	738	CanonicalResidual.SignedChoice.HallCuts.RowComponents.Quotient.Feasible	CanonicalResidual.SignedChoice.HallCuts.RowComponents.Quotient.PairSaturation.solve_exact	ResidualSignedChoiceHallPairedDemand	ResidualSignedChoiceHallPairSaturationScan
+428	740	739	CanonicalResidual.SignedChoice.HallCuts.RowComponents.Quotient.PairSaturation.solve_exact	CanonicalResidual.SignedChoice.HallCuts.RowComponents.Quotient.PairSaturation.solveOne_exact	ResidualSignedChoiceHallPairSaturationScan	ResidualSignedChoiceHallPairDeficitScan
+429	741	740	CanonicalResidual.SignedChoice.HallCuts.RowComponents.Quotient.PairSaturation.decideOne_exact	CanonicalResidual.SignedChoice.HallCuts.RowComponents.Quotient.DeficitComponents.localSolve_exact	ResidualSignedChoiceHallPairDeficitScan	ResidualSignedChoiceHallDeficitComponentScan
+430	745	741	CanonicalResidual.SignedChoice.HallCuts.RowComponents.Quotient.DeficitComponents.run_exact	CanonicalResidual.SignedChoice.HallCuts.RowComponents.Quotient.OptionalSeparator.decideBranch_exact	ResidualSignedChoiceHallDeficitComponentScan	ResidualSignedChoiceHallOptionalSeparatorScan
+431	747	745	CanonicalResidual.SignedChoice.HallCuts.RowComponents.Quotient.OptionalSeparator.run_exact	CanonicalResidual.SignedChoice.HallCuts.RowComponents.Quotient.TightClosure.run_exact	ResidualSignedChoiceHallOptionalSeparatorScan	ResidualSignedChoiceHallTightClosureScan
+432	748	747	CanonicalResidual.SignedChoice.HallCuts.RowComponents.Quotient.TightClosure.reserved_exact	CanonicalResidual.SignedChoice.HallCuts.RowComponents.Quotient.TightClosure.raw_occurrence_no_tight	ResidualSignedChoiceHallTightClosureScan	ResidualSignedChoiceHallTightOccurrence
+433	749	748	CanonicalResidual.SignedChoice.HallCuts.RowComponents.Quotient.TightClosure.raw_occurrence_unchanged	CanonicalResidual.SignedChoice.HallCuts.RowComponents.Quotient.OccurrenceComponentCount.image_fixed	ResidualSignedChoiceHallTightOccurrence	ResidualSignedChoiceHallOccurrenceComponentBarrier
+434	750	749	CanonicalResidual.SignedChoice.HallCuts.RowComponents.Quotient.OccurrenceComponentCount.image_fixed	CanonicalResidual.SignedChoice.HallCuts.RowComponents.Quotient.CoverageAnchors.quotient_comparison	ResidualSignedChoiceHallOccurrenceComponentBarrier	ResidualSignedChoiceHallCoverageAnchorNative
+435	751	750	CanonicalResidual.SignedChoice.HallCuts.RowComponents.Quotient.CoverageAnchors.table	CanonicalResidual.SignedChoice.HallCuts.RowComponents.Quotient.CoverageAnchors.anchor_keys_exact	ResidualSignedChoiceHallCoverageAnchorScan	ResidualSignedChoiceHallCoverageAnchorOccurrence
+436	753	751	CanonicalResidual.SignedChoice.HallCuts.RowComponents.Quotient.CoverageAnchors.parent	CanonicalResidual.SignedChoice.HallCuts.RowComponents.Quotient.CoverageAnchors.source_of_quotient_row	ResidualSignedChoiceHallCoverageAnchorOccurrence	ResidualSignedChoiceHallCoverageAnchorTransfer
+437	754	753	CanonicalResidual.SignedChoice.HallCuts.RowComponents.Quotient.CoverageAnchors.HasHub	CanonicalResidual.SignedChoice.HallCuts.RowComponents.Quotient.CoverageAnchors.PureCleanup.coupled_image_fixed	ResidualSignedChoiceHallCoverageAnchorTransfer	ResidualSignedChoiceHallCoverageAnchorPureBarrier
+438	759	754	CanonicalResidual.SignedChoice.HallCuts.RowComponents.Quotient.CoverageAnchors.PureCleanup.coupled_reduce_fixed	CanonicalResidual.SignedChoice.HallCuts.RowComponents.Quotient.CoverageAnchors.SharedPhases.coupled_refinement_fixed	ResidualSignedChoiceHallCoverageAnchorPureBarrier	ResidualSignedChoiceHallCoverageAnchorSharedBarrier
+439	760	759	CanonicalResidual.SignedChoice.HallCuts.RowComponents.Quotient.CoverageAnchors.SharedPhases.restrict_keeps_two	CanonicalResidual.SignedChoice.HallCuts.RowComponents.Quotient.CoverageAnchors.SharedPhases.restrict_two_no_seed	ResidualSignedChoiceHallCoverageAnchorSharedBarrier	ResidualSignedChoiceHallCoverageAnchorSeedPairs
+440	761	760	CanonicalResidual.SignedChoice.HallCuts.RowComponents.Quotient.CoverageAnchors.SharedPhases.seeds	CanonicalResidual.SignedChoice.HallCuts.RowComponents.Quotient.CoverageAnchors.SharedPhases.DoublePhases.learned_sound	ResidualSignedChoiceHallCoverageAnchorSeedPairs	ResidualSignedChoiceHallCoverageAnchorDoublePhases
+441	762	761	CanonicalResidual.SignedChoice.HallCuts.RowComponents.Quotient.CoverageAnchors.SharedPhases.DoublePhases.reduce	CanonicalResidual.SignedChoice.HallCuts.RowComponents.Quotient.CoverageAnchors.SharedPhases.DoublePhases.wide_rows_reduce	ResidualSignedChoiceHallCoverageAnchorDoublePhases	ResidualSignedChoiceHallCoverageAnchorDoubleSaturation
+442	763	762	CanonicalResidual.SignedChoice.HallCuts.RowComponents.Quotient.CoverageAnchors.SharedPhases.DoublePhases.Stabilized.run	CanonicalResidual.SignedChoice.HallCuts.RowComponents.Quotient.CoverageAnchors.SharedPhases.DoublePhases.linear_stabilized_run	ResidualSignedChoiceHallCoverageAnchorDoubleSaturationNative	ResidualSignedChoiceHallCoverageAnchorDoubleLinearBarrier
+443	764	763	CanonicalResidual.SignedChoice.HallCuts.RowComponents.Quotient.CoverageAnchors.SharedPhases.DoublePhases.linear_phase_no_conflict	CanonicalResidual.SignedChoice.HallCuts.RowComponents.Quotient.CoverageAnchors.SharedPhases.DoublePhases.BinaryConflict.guard_projection_adds_refutation	ResidualSignedChoiceHallCoverageAnchorDoubleRefute	ResidualSignedChoiceHallCoverageAnchorBinaryConflictExample
+444	765	764	CanonicalResidual.SignedChoice.HallCuts.RowComponents.Quotient.CoverageAnchors.SharedPhases.DoublePhases.BinaryConflict.upgradedLearned	CanonicalResidual.SignedChoice.HallCuts.RowComponents.Quotient.CoverageAnchors.SharedPhases.DoublePhases.BatchSaturation.decide_after_exact	ResidualSignedChoiceHallCoverageAnchorBinaryConflict	ResidualSignedChoiceHallCoverageAnchorBinarySaturationNative
+445	766	765	CanonicalResidual.SignedChoice.HallCuts.RowComponents.Quotient.CoverageAnchors.SharedPhases.DoublePhases.BatchSaturation.decideCore	CanonicalResidual.SignedChoice.HallCuts.RowComponents.Quotient.CoverageAnchors.SharedPhases.DoublePhases.BatchSaturation.TriangleBarrier.triangle_core_stalled	ResidualSignedChoiceHallCoverageAnchorBinarySaturationNative	ResidualSignedChoiceHallCoverageAnchorBinaryTriangleBarrier
+446	767	766	CanonicalResidual.SignedChoice.HallCuts.RowComponents.Quotient.CoverageAnchors.SharedPhases.DoublePhases.BatchSaturation.TriangleBarrier.triangle_core_stalled	CanonicalResidual.SignedChoice.HallCuts.RowComponents.Quotient.CoverageAnchors.SharedPhases.DoublePhases.BatchSaturation.TriangleBarrier.triangle_covering_stalled	ResidualSignedChoiceHallCoverageAnchorBinaryTriangleBarrier	ResidualSignedChoiceHallCoverageAnchorBinaryTriangleTransport
+447	768	767	CanonicalResidual.SignedChoice.HallCuts.RowComponents.Quotient.CoverageAnchors.SharedPhases.DoublePhases.BatchSaturation.TriangleBarrier.balanced_triangle_covering_stalled	CanonicalResidual.SignedChoice.HallCuts.RowComponents.Quotient.CoverageAnchors.SharedPhases.DoublePhases.BatchSaturation.ClosedComponents.anchor_covering_comparison	ResidualSignedChoiceHallCoverageAnchorBinaryTriangleTransport	ResidualClosedComponentSqueezeExample
+448	769	768	CanonicalResidual.ClosedComponentSqueeze.normalize_poly	CanonicalResidual.PinSummary.ExteriorScope.GuardMiddleCut.StarConsequences.PooledUnits.TriangleFree.Encoding.DetachImage.stripped_reduction_poly	ResidualClosedComponentSqueeze	ResidualClosedComponentSqueezeTriangleImage
+449	770	769	CanonicalResidual.ClosedComponentSqueeze.normalize_removes_forced_pocket	CanonicalResidual.ClosedComponentSqueeze.Saturation.settled_no_forced_port	ResidualClosedComponentSqueezePort	ResidualClosedComponentSaturation
+450	771	770	CanonicalResidual.ClosedComponentSqueeze.Saturation.result_exact	CanonicalResidual.SignedChoice.HallCuts.RowComponents.Quotient.CoverageAnchors.SharedPhases.DoublePhases.BatchSaturation.ClosedComponents.Repeated.after_single_exact	ResidualClosedComponentSaturation	ResidualClosedComponentSaturationEntry
+451	776	771	CanonicalResidual.SignedChoice.HallCuts.RowComponents.Quotient.CoverageAnchors.SharedPhases.DoublePhases.BatchSaturation.ClosedComponents.Repeated.run	CanonicalResidual.SignedChoice.HallCuts.RowComponents.Quotient.CoverageAnchors.SharedPhases.DoublePhases.BatchSaturation.ClosedComponents.Witnesses.retains_run	ResidualClosedComponentSaturationEntry	ResidualPositiveWitnessCoveringEntry
+452	779	776	CanonicalResidual.SignedChoice.HallCuts.RowComponents.Quotient.CoverageAnchors.SharedPhases.DoublePhases.BatchSaturation.ClosedComponents.Witnesses.decide_core_projects_fixed	CanonicalResidual.PinSummary.ExteriorScope.GuardMiddleCut.StarConsequences.PooledUnits.TriangleFree.Encoding.DetachImage.ActualCoverage.covering_attempt_uses_residual	ResidualPositiveWitnessCoveringEntry	ResidualPositiveWitnessActualCoverageShape
+453	780	779	CanonicalResidual.PinSummary.ExteriorScope.GuardMiddleCut.StarConsequences.PooledUnits.TriangleFree.Encoding.DetachImage.ActualCoverage.hard_residual_exact	CanonicalResidual.PinSummary.ExteriorScope.GuardMiddleCut.StarConsequences.PooledUnits.TriangleFree.Encoding.DetachImage.ActualCoverage.projected_hard_exact	ResidualPositiveWitnessActualCoverageShape	ResidualPositiveWitnessActualCoverageProjection
+454	781	780	CanonicalResidual.PinSummary.ExteriorScope.GuardMiddleCut.StarConsequences.PooledUnits.TriangleFree.Encoding.DetachImage.ActualCoverage.projected_hard_width	CanonicalResidual.PinSummary.ExteriorScope.GuardMiddleCut.StarConsequences.PooledUnits.TriangleFree.Encoding.DetachImage.ActualCoverage.unresolved_terminal_shape	ResidualPositiveWitnessActualCoverageProjection	ResidualPositiveWitnessActualUnresolved
+455	782	781	CanonicalResidual.PinSummary.ExteriorScope.GuardMiddleCut.StarConsequences.PooledUnits.TriangleFree.Encoding.DetachImage.ActualCoverage.unresolved_terminal_shape	CanonicalResidual.PinSummary.ExteriorScope.GuardMiddleCut.StarConsequences.PooledUnits.TriangleFree.Encoding.DetachImage.ActualCoverage.unresolved_table_strict	ResidualPositiveWitnessActualUnresolved	ResidualPositiveWitnessActualDirectStars
+456	793	782	CanonicalResidual.PinSummary.ExteriorScope.GuardMiddleCut.StarConsequences.PooledUnits.TriangleFree.Encoding.DetachImage.ActualCoverage.hard_table_exact	CanonicalResidual.PinSummary.ExteriorScope.GuardMiddleCut.StarConsequences.PooledUnits.TriangleFree.Encoding.DetachImage.ActualCoverage.phase_cover_sound	ResidualPositiveWitnessActualDirectStars	ResidualBinaryTorsoActualCoveringPhases
+457	794	793	CanonicalResidual.SignedChoice.HallCuts.RowComponents.Quotient.CoverageAnchors.SharedPhases.DoublePhases.SharedTorso.SeedOverlay.CoveringPhases.Hits	CanonicalResidual.SignedChoice.HallCuts.RowComponents.Quotient.CoverageAnchors.SharedPhases.DoublePhases.SharedTorso.SeedOverlay.CoveringPhases.PairSearch.search_sound	ResidualBinaryTorsoActualCoveringPhases	ResidualBinaryTorsoPairSearch
+458	795	794	CanonicalResidual.SignedChoice.HallCuts.RowComponents.Quotient.CoverageAnchors.SharedPhases.DoublePhases.SharedTorso.SeedOverlay.CoveringPhases.PairSearch.attempt_sound	CanonicalResidual.SignedChoice.HallCuts.RowComponents.Quotient.CoverageAnchors.SharedPhases.DoublePhases.SharedTorso.SeedOverlay.CoveringPhases.PairSearch.ComponentSearch.solve_sound	ResidualBinaryTorsoPairSearch	ResidualBinaryTorsoPairSearchActual
+459	796	795	CanonicalResidual.SignedChoice.HallCuts.RowComponents.Quotient.CoverageAnchors.SharedPhases.DoublePhases.SharedTorso.SeedOverlay.CoveringPhases.PairSearch.ComponentSearch.solve_sound	CanonicalResidual.SignedChoice.HallCuts.RowComponents.Quotient.CoverageAnchors.SharedPhases.DoublePhases.SharedTorso.SeedOverlay.CoveringPhases.PairSearch.PathBarrier.four_edge_gain	ResidualBinaryTorsoPairSearchActual	ResidualBinaryTorsoPathBarrier
+460	797	796	CanonicalResidual.SignedChoice.HallCuts.RowComponents.Quotient.CoverageAnchors.SharedPhases.DoublePhases.SharedTorso.SeedOverlay.CoveringPhases.PairSearch.PathBarrier.row	CanonicalResidual.BinaryTorsoPath.path_length	ResidualBinaryTorsoPathBarrier	ResidualBinaryTorsoPathIndexed
+461	798	797	CanonicalResidual.BinaryTorsoPath.solve_exact	CanonicalResidual.BinaryTorsoPath.Discovery.attempt_exact	ResidualBinaryTorsoPathRelationsNative	ResidualBinaryTorsoPathDiscovery
+462	800	798	CanonicalResidual.BinaryTorsoPath.Discovery.propose_complete	CanonicalResidual.BinaryTorsoPath.Cycle.plan_covered	ResidualBinaryTorsoPathDiscovery	ResidualBinaryTorsoPathCycle
+463	801	800	CanonicalResidual.BinaryTorsoPath.Cycle.attempt_exact	CanonicalResidual.BinaryTorsoPath.Cycle.MixedCover.solve_exact	ResidualBinaryTorsoPathCycle	ResidualBinaryTorsoPathCycleActual
+464	802	801	CanonicalResidual.BinaryTorsoPath.Cycle.MixedCover.solve_exact	CanonicalResidual.BinaryTorsoPath.Articulation.localProfile_exact	ResidualBinaryTorsoPathCycleActual	ResidualBinaryTorsoArticulation
+465	803	802	CanonicalResidual.BinaryTorsoPath.Articulation.regions_agree	CanonicalResidual.BinaryTorsoPath.Articulation.Contraction.replace_exact	ResidualBinaryTorsoArticulation	ResidualBinaryTorsoArticulationContraction
+466	804	803	CanonicalResidual.BinaryTorsoPath.Articulation.Contraction.contract_exact	CanonicalResidual.BinaryTorsoPath.Articulation.Contraction.Sweep.step_exact	ResidualBinaryTorsoArticulationContraction	ResidualBinaryTorsoArticulationSweep
+467	805	804	CanonicalResidual.BinaryTorsoPath.Articulation.Contraction.Sweep.run_sat	CanonicalResidual.BinaryTorsoPath.Articulation.Contraction.Sweep.solve_of_reduced	ResidualBinaryTorsoArticulationSweep	ResidualBinaryTorsoArticulationSweepActual
+468	806	805	CanonicalResidual.BinaryTorsoPath.Articulation.Contraction.Sweep.solve_exact	CanonicalResidual.BinaryTorsoPath.TwoCut.localProfile_exact	ResidualBinaryTorsoArticulationSweepActual	ResidualBinaryTorsoTwoCut
+469	807	806	CanonicalResidual.BinaryTorsoPath.TwoCut.attempt_exact	CanonicalResidual.BinaryTorsoPath.TwoCut.onFixed_exact	ResidualBinaryTorsoTwoCut	ResidualBinaryTorsoTwoCutActual
+470	809	807	CanonicalResidual.BinaryTorsoPath.TwoCut.solve_exact	CanonicalResidual.BinaryTorsoPath.TwoCut.Early.solve_exact	ResidualBinaryTorsoTwoCutActual	ResidualBinaryTorsoTwoCutEarlyNative
+471	810	809	CanonicalResidual.BinaryTorsoPath.TwoCut.Early.onFixed	CanonicalResidual.BinaryTorsoPath.TwoCut.Symmetric.solve_retains	ResidualBinaryTorsoTwoCutEarlyNative	ResidualBinaryTorsoTwoCutSymmetricNative
+472	811	810	CanonicalResidual.BinaryTorsoPath.TwoCut.Symmetric.closed	CanonicalResidual.BinaryTorsoPath.TwoCut.ScopedFlips.full_control	ResidualBinaryTorsoTwoCutSymmetric	ResidualBinaryTorsoScopedFlipsCoverage
+473	812	811	CanonicalResidual.ProjectionWidth.ChoicePair.FrontierTables.Majority.ValueSplit.TerminalCut.IncidentEquality.LinearImage.SingleScope.opposite_orbit_exact	CanonicalResidual.ProjectionWidth.ChoicePair.FrontierTables.Majority.ValueSplit.TerminalCut.IncidentEquality.LinearImage.SingleScope.different_guard_sat	ResidualBinaryTorsoScopedFlipsSingleScope	ResidualBinaryTorsoTwoCutGuardsHard
+474	813	812	CanonicalResidual.ProjectionWidth.ChoicePair.FrontierTables.Majority.ValueSplit.TerminalCut.IncidentEquality.LinearImage.SingleScope.different_guard_sat	CanonicalResidual.ProjectionWidth.ChoicePair.FrontierTables.Majority.ValueSplit.TerminalCut.IncidentEquality.LinearImage.SingleScope.opposite_reinforced_exact	ResidualBinaryTorsoTwoCutGuardsHard	ResidualBinaryTorsoTwinCentersNative
+475	814	813	CanonicalResidual.BinaryTorsoPath.TwoCut.TwinCenters.wires	CanonicalResidual.BinaryTorsoPath.TwoCut.PairedCenters.eval_exact	ResidualBinaryTorsoTwinCenters	ResidualBinaryTorsoPairedCenters
+476	815	814	CanonicalResidual.ProjectionWidth.ChoicePair.FrontierTables.Majority.ValueSplit.TerminalCut.IncidentEquality.LinearImage.SingleScope.pairedGuardQuery	CanonicalResidual.ProjectionWidth.ChoicePair.FrontierTables.Majority.ValueSplit.TerminalCut.IncidentEquality.LinearImage.SingleScope.raw_profile_replays_once	ResidualBinaryTorsoPairedCentersNative	ResidualBinaryTorsoCenterContractionCoverage
+477	816	815	CanonicalResidual.BinaryTorsoPath.TwoCut.CenterContraction.hasGuard	CanonicalResidual.BinaryTorsoPath.TwoCut.CenterSelector.recovered_exact	ResidualBinaryTorsoCenterContraction	ResidualBinaryTorsoCenterSelectorCoverage
+478	817	816	CanonicalResidual.BinaryTorsoPath.TwoCut.CenterSelector.eligible_exact	CanonicalResidual.BinaryTorsoPath.TwoCut.CenterSelector.BinaryGuard.selected_exact	ResidualBinaryTorsoCenterSelector	ResidualBinaryTorsoCenterBinaryGuard
+479	818	817	CanonicalResidual.BinaryTorsoPath.TwoCut.CenterSelector.BinaryGuard.solve_exact	CanonicalResidual.BinaryTorsoPath.TwoCut.CenterSelector.Saturation.solve_exact	ResidualBinaryTorsoCenterBinaryGuard	ResidualBinaryTorsoCenterSaturation
+480	819	818	CanonicalResidual.BinaryTorsoPath.TwoCut.CenterSelector.Saturation.ternary_run_fixed	CanonicalResidual.BinaryTorsoPath.TwoCut.CenterSelector.Saturation.Subsuming.padded_old_fixed	ResidualBinaryTorsoCenterSaturationCoverage	ResidualBinaryTorsoCenterSubsumingCoverage
+481	821	819	CanonicalResidual.BinaryTorsoPath.TwoCut.CenterSelector.Saturation.Subsuming.solve_exact	CanonicalResidual.Probe.SupportClosure.LinearSeeds.solve_exact	ResidualBinaryTorsoCenterSubsuming	ResidualProbeLinearSeedScheduleNative
+482	823	821	CanonicalResidual.Probe.SupportClosure.LinearSeeds.schedule	CanonicalResidual.Probe.SupportClosure.LinearSeeds.UnboundedCore.target_fresh	ResidualProbeLinearSeedSchedule	ResidualProbeLinearSeedUnboundedCore
+483	824	823	CanonicalResidual.Probe.SupportClosure.LinearSeeds.UnboundedCore.terminal_mem	CanonicalResidual.Probe.SharedSeedConsequences.Coverage.window_refutes	ResidualProbeLinearSeedUnboundedCore	ResidualProbeSharedSeedTableCoverage
+484	825	824	CanonicalResidual.Probe.SharedSeedConsequences.batch_exact	CanonicalResidual.Probe.SharedSeedConsequences.ListTable.batch_exact	ResidualProbeSharedSeedTable	ResidualProbeSharedSeedListsNative
+485	826	825	CanonicalResidual.Probe.SharedSeedConsequences.ListTable.start_poly	CanonicalResidual.Probe.SharedSeedConsequences.Minimum.Lists.reduce_poly	ResidualProbeSharedSeedListsNative	ResidualProbeSharedSeedMinimumNative
+486	827	826	CanonicalResidual.Probe.SharedSeedConsequences.Minimum.Lists.Coverage.signed_consequence_true	CanonicalResidual.Probe.SharedSeedConsequences.Grouped.derives_exact	ResidualProbeSharedSeedMinimumCoverage	ResidualProbeSharedSeedGrouped
+487	828	827	CanonicalResidual.Probe.SharedSeedConsequences.Grouped.check_external_iff	CanonicalResidual.Probe.SharedSeedConsequences.Search.grouped_query_exact	ResidualProbeSharedSeedGroupedNative	ResidualProbeSharedSeedSearch
+488	829	828	CanonicalResidual.Probe.SharedSeedConsequences.Search.grouped_iff	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.within_exact	ResidualProbeSharedSeedSearch	ResidualProbeSharedSeedPairBipartite
+489	830	829	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.vertices_iff	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.Pivot.force_exact	ResidualProbeSharedSeedPairReduction	ResidualProbeSharedSeedPairPivot
+490	831	830	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.Pivot.Exact	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.Edge.Coverage.bridge_penalty_exact	ResidualProbeSharedSeedPairPivot	ResidualProbeSharedSeedPairEdgeCoverage
+491	832	831	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.Edge.check_part_exact	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.Star.test_part_exact	ResidualProbeSharedSeedPairEdgeEligibility	ResidualProbeSharedSeedPairStarEligibility
+492	833	832	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.Star.within_exact	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.Leaves.within_exact	ResidualProbeSharedSeedPairStar	ResidualProbeSharedSeedPairLeaves
+493	834	833	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.Leaves.within_exact	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.Leaves.Closure.within_exact	ResidualProbeSharedSeedPairLeaves	ResidualProbeSharedSeedPairLeafClosure
+494	835	834	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.Leaves.Closure.within_exact	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.Leaves.Closure.Folding.within_exact	ResidualProbeSharedSeedPairLeafClosure	ResidualProbeSharedSeedPairDegreeTwoClosure
+495	836	835	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.Leaves.Closure.Folding.within_exact	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.Leaves.Closure.Joint.within_exact	ResidualProbeSharedSeedPairDegreeTwoClosure	ResidualProbeSharedSeedPairJointClosure
+496	837	836	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.Leaves.Closure.Joint.within_exact	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.Leaves.Closure.Joint.Neighborhood.within_exact	ResidualProbeSharedSeedPairJointClosure	ResidualProbeSharedSeedPairNeighborhoodClosure
+497	838	837	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.Leaves.Closure.Joint.Neighborhood.within_exact	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.Leaves.Closure.Joint.Neighborhood.Crown.within_exact	ResidualProbeSharedSeedPairNeighborhoodClosure	ResidualProbeSharedSeedPairCrownClosure
+498	839	838	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.Leaves.Closure.Joint.Neighborhood.Crown.simplify_poly	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.DoubleCover.simplify_poly	ResidualProbeSharedSeedPairCrownNative	ResidualProbeSharedSeedPairDoubleCoverNative
+499	840	839	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.MatchingCover.recover	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.DoubleCover.Tie.stalled_lifted_exact	ResidualProbeSharedSeedPairMatchingCover	ResidualProbeSharedSeedPairDoubleCoverTie
+500	841	840	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.DoubleCover.Tie.simplify	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.DoubleCover.Tie.FixedPoint.pad_fixed	ResidualProbeSharedSeedPairDoubleCoverTie	ResidualProbeSharedSeedPairFixedPointStability
+501	842	841	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.DoubleCover.Tie.FixedPoint.within	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.Pendant.compact_exact	ResidualProbeSharedSeedPairFixedPointNative	ResidualProbeSharedSeedPairPendantReduction
+502	843	842	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.Pendant.compact_exact	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.TwoBoundary.preprocess_exact	ResidualProbeSharedSeedPairPendantReduction	ResidualProbeSharedSeedPairTwoBoundarySearch
+503	844	843	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.TwoBoundary.region_poly	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.TwoBoundary.Saturation.catalog_poly	ResidualProbeSharedSeedPairTwoBoundaryNative	ResidualProbeSharedSeedPairTwoBoundarySaturationNative
+504	845	844	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.TwoBoundary.Saturation.simplify	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SaturationClones.vertex_cover_to_fixed	ResidualProbeSharedSeedPairTwoBoundarySaturation	ResidualProbeSharedSeedPairSaturationCloneHardNative
+505	846	845	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SaturationClones.Coverage.matched_fixed_answers	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.TwinQuotient.matched_compression	ResidualProbeSharedSeedPairSaturationCloneCoverage	ResidualProbeSharedSeedPairTwinQuotientCoverage
+506	847	846	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.TwinQuotient.compress_exact	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.WeightedTwins.fromUnweighted_exact	ResidualProbeSharedSeedPairTwinQuotient	ResidualProbeSharedSeedPairWeightedTwinsClosure
+507	848	847	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.WeightedTwins.close	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.CoverPlateau.Coverage.same_size_fixed_points	ResidualProbeSharedSeedPairWeightedTwinsClosure	ResidualProbeSharedSeedPairCoverPlateauSearch
+508	849	848	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.CoverPlateau.offer	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.CoverFrontier.Coverage.old_failure_now_contracts	ResidualProbeSharedSeedPairCoverPlateauProbe	ResidualProbeSharedSeedPairCoverFrontierCoverage
+509	850	849	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.CoverFrontier.Saves	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.CoverAdditive.matching_table_lower	ResidualProbeSharedSeedPairCoverFrontier	ResidualProbeSharedSeedPairCoverAdditiveLower
+510	851	850	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.CoverAdditive.replay_exact	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.CoverSeparator.replay_exact	ResidualProbeSharedSeedPairCoverAdditiveFactors	ResidualProbeSharedSeedPairCoverSeparatorPlan
+511	852	851	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.CoverSeparator.Checked	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SeparatorWitness.boundedSolve_exact	ResidualProbeSharedSeedPairCoverSeparatorPlan	ResidualProbeSharedSeedPairCoverSeparatorUniform
+512	853	852	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SeparatorWitness.guardedWhole_exact	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SeparatorWitness.Packing.run_exact	ResidualProbeSharedSeedPairCoverSeparatorUniform	ResidualProbeSharedSeedPairCoverSeparatorPackingReplay
+513	854	853	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SeparatorWitness.Packing.run	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.CoverEliminate.Examples.path_control	ResidualProbeSharedSeedPairCoverSeparatorPackingReplay	ResidualProbeSharedSeedPairCoverEliminateCoverage
+514	855	854	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.CoverEliminate.decideWithin_exact	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.CoverEliminate.SharedDemand.run_exact	ResidualProbeSharedSeedPairCoverEliminate	ResidualProbeSharedSeedPairCoverSharedDemandPlan
+515	856	855	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.CoverEliminate.SharedDemand.tables_exact	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.CoverEliminate.SharedDemand.Intersection.decidePlan_exact	ResidualProbeSharedSeedPairCoverSharedDemandPlan	ResidualProbeSharedSeedPairCoverDemandIntersectionPlan
+516	857	856	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.CoverEliminate.SharedDemand.Intersection.decidePlan_exact	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.CoverEliminate.SharedDemand.Intersection.Screen.preserves_previous	ResidualProbeSharedSeedPairCoverDemandIntersectionPlan	ResidualProbeSharedSeedPairCoverDemandIntersectionScreen
+517	858	857	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.CoverEliminate.SharedDemand.Intersection.Screen.decidePlan_exact	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.CoverEliminate.SharedDemand.Intersection.Scheduled.preserves_previous	ResidualProbeSharedSeedPairCoverDemandIntersectionScreen	ResidualProbeSharedSeedPairCoverDemandIntersectionScheduled
+518	859	858	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.CoverEliminate.Order.answer_exact	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.CoverEliminate.Order.Blocks.solve_exact	ResidualProbeSharedSeedPairCoverEliminateOrder	ResidualProbeSharedSeedPairCoverEliminateBlockPartition
+519	860	859	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.CoverEliminate.SharedDemand.Intersection.Scheduled.BlockPortfolio.decidePlan_exact	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.CoverEliminate.SharedDemand.Intersection.Scheduled.HeldPortfolio.preserves_block	ResidualProbeSharedSeedPairCoverDemandIntersectionBlockPortfolio	ResidualProbeSharedSeedPairCoverDemandIntersectionHeldPortfolio
+520	861	860	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.CoverEliminate.SharedDemand.Intersection.Scheduled.HeldPortfolio.decidePlan_exact	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.CoverEliminate.SharedDemand.Intersection.Scheduled.InterfacePortfolio.preserves_held	ResidualProbeSharedSeedPairCoverDemandIntersectionHeldPortfolio	ResidualProbeSharedSeedPairCoverDemandIntersectionInterfacePortfolio
+521	862	861	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.CoverEliminate.SharedDemand.Intersection.Scheduled.InterfacePortfolio.run_exact	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.CliqueRungs.portfolio_preserves	ResidualProbeSharedSeedPairCoverDemandIntersectionInterfacePortfolio	ResidualProbeSharedSeedPairCoverCliqueRungEntry
+522	863	862	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.CliqueRungs.portfolio_exact	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.RookLayout.portfolioWith_preserves	ResidualProbeSharedSeedPairCoverCliqueRungEntry	ResidualProbeSharedSeedPairCoverRookEntry
+523	864	863	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.RookLayout.conflict_iff	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.RookRecovery.closed_exact	ResidualProbeSharedSeedPairCoverRookLayout	ResidualProbeSharedSeedPairCoverRookStarGeometry
+524	865	864	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.RookRecovery.portfolio_exact	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.RookCliqueCut.portfolio_preserves	ResidualProbeSharedSeedPairCoverRookRecoverNative	ResidualProbeSharedSeedPairCoverRookCliqueCutNative
+525	866	865	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.RookCliqueCut.portfolio_exact	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.RookComponentPrice.portfolio_preserves	ResidualProbeSharedSeedPairCoverRookCliqueCutNative	ResidualProbeSharedSeedPairCoverRookComponentPriceNative
+526	867	866	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.RookComponentPrice.portfolio_exact	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.RookNestedCut.portfolio_preserves	ResidualProbeSharedSeedPairCoverRookComponentPriceNative	ResidualProbeSharedSeedPairCoverRookNestedCutNative
+527	868	867	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.RookNestedCut.portfolio_exact	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.RookDemandShared.portfolio_exact	ResidualProbeSharedSeedPairCoverRookNestedCutNative	ResidualProbeSharedSeedPairCoverRookDemandSharedNative
+528	869	868	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.RookDemandShared.portfolio_exact	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.LeafCredit.portfolio_preserves	ResidualProbeSharedSeedPairCoverRookDemandSharedNative	ResidualProbeSharedSeedPairCoverLeafCreditNative
+529	870	869	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.LeafCredit.portfolio_exact	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.PendantCredit.portfolio_preserves	ResidualProbeSharedSeedPairCoverLeafCreditNative	ResidualProbeSharedSeedPairCoverPendantCreditNative
+530	871	870	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.PendantCredit.portfolio_exact	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.TwoPortPrices.portfolio_preserves	ResidualProbeSharedSeedPairCoverPendantCreditNative	ResidualProbeSharedSeedPairCoverTwoPortNative
+531	872	871	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.TwoPortPrices.portfolio_exact	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.TwoPortPrices.Closure.portfolio_preserves	ResidualProbeSharedSeedPairCoverTwoPortNative	ResidualProbeSharedSeedPairCoverTwoPortClosureNative
+532	873	872	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.TwoPortPrices.Closure.portfolio_exact	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.DemandUnions.portfolio_preserves	ResidualProbeSharedSeedPairCoverTwoPortClosureNative	ResidualProbeSharedSeedPairCoverDemandUnionsNative
+533	874	873	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.DemandUnions.portfolio_exact	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.ConstantProfile.portfolio_preserves	ResidualProbeSharedSeedPairCoverDemandUnionsNative	ResidualProbeSharedSeedPairCoverConstantProfileNative
+534	875	874	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.ConstantProfile.portfolio_exact	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.FreeProjection.portfolio_preserves	ResidualProbeSharedSeedPairCoverConstantProfileNative	ResidualProbeSharedSeedPairCoverFreeProjectionNative
+535	876	875	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.FreeProjection.portfolio_exact	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.ProfitDemand.portfolio_preserves	ResidualProbeSharedSeedPairCoverFreeProjectionNative	ResidualProbeSharedSeedPairCoverProfitDemandNative
+536	877	876	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.ProfitDemand.prepare	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.FactoredRewrite.compile_sound	ResidualProbeSharedSeedPairCoverProfitDemandEntry	ResidualProbeSharedSeedPairCoverFactoredRewriteEntry
+537	878	877	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.FactoredRewrite.annotate_sound	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.FactoredRewrite.Partial.compile_sound	ResidualProbeSharedSeedPairCoverFactoredRewriteEntry	ResidualProbeSharedSeedPairCoverFactoredPartial
+538	879	878	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.FactoredRewrite.Partial.discover_refines	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.FactoredRewrite.Partial.Closure.step_exact	ResidualProbeSharedSeedPairCoverFactoredPartial	ResidualProbeSharedSeedPairCoverFactoredClosure
+539	880	879	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.FactoredRewrite.Partial.Closure.solve	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.FactoredRewrite.Partial.Closure.FixedPadding.solve_declines	ResidualProbeSharedSeedPairCoverFactoredClosureNative	ResidualProbeSharedSeedPairCoverFactoredFixedPaddingNative
+540	881	880	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.FactoredRewrite.Partial.Closure.FixedPadding.peel_exact	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.FactoredRewrite.Partial.Closure.Threshold.step_exact	ResidualProbeSharedSeedPairCoverFactoredFixedPadding	ResidualProbeSharedSeedPairCoverThresholdClosure
+541	882	881	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.FactoredRewrite.Partial.Closure.Threshold.portfolio_exact	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.FactoredRewrite.Partial.Closure.AvoidingEdge.portfolio_preserves	ResidualProbeSharedSeedPairCoverThresholdClosureNative	ResidualProbeSharedSeedPairCoverAvoidingEdgeNative
+542	883	882	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.FactoredRewrite.Partial.Closure.AvoidingEdge.portfolio_exact	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.FactoredRewrite.Partial.Closure.AvoidingTriangle.portfolio_preserves	ResidualProbeSharedSeedPairCoverAvoidingEdgeNative	ResidualProbeSharedSeedPairCoverAvoidingTriangleNative
+543	884	883	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.FactoredRewrite.Partial.Closure.AvoidingTriangle.excluded_iff	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.FactoredRewrite.Partial.Closure.TriangleFreeHard.pad_fixed	ResidualProbeSharedSeedPairCoverAvoidingTriangle	ResidualProbeSharedSeedPairCoverTriangleFreeHardNative
+544	885	884	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.FactoredRewrite.Partial.Closure.TriangleFreeHard.unit_exact	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.FactoredRewrite.Partial.Closure.UnitGuardStall.pad_exact	ResidualProbeSharedSeedPairCoverTriangleFreeHardNative	ResidualProbeSharedSeedPairCoverUnitGuardStall
+545	886	885	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.FactoredRewrite.Partial.Closure.UnitGuardStall.portfolio_declines	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.FactoredRewrite.Partial.Closure.IndependentJoin.full_portfolio_controls	ResidualProbeSharedSeedPairCoverUnitGuardStallNative	ResidualProbeSharedSeedPairCoverIndependentJoinExamples
+546	887	886	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.FactoredRewrite.Partial.Closure.IndependentJoin.portfolio_exact	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.FactoredRewrite.Partial.Closure.ComplementJoin.portfolio_preserves	ResidualProbeSharedSeedPairCoverIndependentJoinNative	ResidualProbeSharedSeedPairCoverComplementJoinNative
+547	888	887	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.FactoredRewrite.Partial.Closure.ComplementJoin.portfolio_exact	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.FactoredRewrite.Partial.Closure.ComplementBridge.portfolio_preserves	ResidualProbeSharedSeedPairCoverComplementJoinNative	ResidualProbeSharedSeedPairCoverComplementBridgeNative
+548	889	888	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.FactoredRewrite.Partial.Closure.ComplementBridge.portfolio_exact	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.FactoredRewrite.Partial.Closure.ComplementSeparator.portfolio_preserves	ResidualProbeSharedSeedPairCoverComplementBridgeNative	ResidualProbeSharedSeedPairCoverComplementSeparatorNative
+549	911	889	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.FactoredRewrite.Partial.Closure.ComplementSeparator.mem_cuts	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.Pins.candidates_exact	ResidualProbeSharedSeedPairCoverComplementSeparator	ResidualProbeSharedSeedPairCoverSignedInteractionPins
+550	912	911	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.Pins.solve_cover_exact	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.Factor.solve_cover_preserves	ResidualProbeSharedSeedPairCoverSignedInteractionPinsCover	ResidualProbeSharedSeedPairCoverSignedInteractionFactorNative
+551	913	912	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.Factor.solve_cover_exact	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.Bridge.solve_cover_preserves	ResidualProbeSharedSeedPairCoverSignedInteractionFactorNative	ResidualProbeSharedSeedPairCoverSignedInteractionBridgeNative
+552	914	913	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.Bridge.from_sat_exact	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.Boundary.from_sat_preserves	ResidualProbeSharedSeedPairCoverSignedInteractionBridgeNative	ResidualProbeSharedSeedPairCoverSignedInteractionBoundaryNative
+553	915	914	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.Boundary.from_sat_exact	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceHit.preserves_answer	ResidualProbeSharedSeedPairCoverSignedInteractionBoundaryNative	ResidualProbeSharedSeedPairCoverSignedInteractionSourceHit
+554	916	915	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceHit.from_sat_exact	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceBackdoor.preserves_answer	ResidualProbeSharedSeedPairCoverSignedInteractionSourceHit	ResidualProbeSharedSeedPairCoverSignedInteractionSourceBackdoorSolve
+555	917	916	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceBackdoor.narrow_iff	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceTorso.compile_exact	ResidualProbeSharedSeedPairCoverSignedInteractionSourceBackdoorSolve	ResidualProbeSharedSeedPairCoverSignedInteractionSourceTorso
+556	918	917	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceTorso.from_sat_exact	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceTorso.Context.preserves_answer	ResidualProbeSharedSeedPairCoverSignedInteractionSourceTorso	ResidualProbeSharedSeedPairCoverSignedInteractionSourceTorsoContext
+557	919	918	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceTorso.Context.read_positive_iff	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceTorso.Context.Horn.inspect_exact	ResidualProbeSharedSeedPairCoverSignedInteractionSourceTorsoContext	ResidualProbeSharedSeedPairCoverSignedInteractionSourceTorsoContextHorn
+558	920	919	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceTorso.Context.Horn.from_sat_exact	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceTorso.Context.Affine.from_sat_exact	ResidualProbeSharedSeedPairCoverSignedInteractionSourceTorsoContextHorn	ResidualProbeSharedSeedPairCoverSignedInteractionSourceTorsoContextAffine
+559	921	920	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceTorso.Context.Affine.compile_exact	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceTorso.Context.Affine.LocalRank.solve_cnf_exact	ResidualProbeSharedSeedPairCoverSignedInteractionSourceTorsoContextAffine	ResidualProbeSharedSeedPairCoverSignedInteractionSourceTorsoContextAffineLocalRank
+560	922	921	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceTorso.Context.Affine.LocalRank.positives_iff	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceTorso.Context.Affine.LocalRank.Tables.observe_exact	ResidualProbeSharedSeedPairCoverSignedInteractionSourceTorsoContextAffineLocalPhases	ResidualProbeSharedSeedPairCoverSignedInteractionSourceTorsoContextAffineLocalRankTables
+561	923	922	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceTorso.Context.Affine.LocalRank.Tables.decide_exact	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceTorso.Context.Affine.LocalRank.Tables.Consensus.decide_exact	ResidualProbeSharedSeedPairCoverSignedInteractionSourceTorsoContextAffineLocalRankNetwork	ResidualProbeSharedSeedPairCoverSignedInteractionSourceTorsoContextAffineLocalRankConsensus
+562	924	923	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceTorso.Context.Affine.LocalRank.Tables.Consensus.solveMixed	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceTorso.Context.Affine.LocalRank.Tables.Consensus.Closure.preserves_answer	ResidualProbeSharedSeedPairCoverSignedInteractionSourceTorsoContextAffineLocalRankConsensus	ResidualProbeSharedSeedPairCoverSignedInteractionSourceTorsoContextAffineLocalRankConsensusClosure
+563	925	924	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceTorso.Context.Affine.LocalRank.Tables.Consensus.Closure.decide	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceTorso.Context.Affine.LocalRank.Tables.Consensus.Alias.signed_merge_rescues_unary_fixed_point	ResidualProbeSharedSeedPairCoverSignedInteractionSourceTorsoContextAffineLocalRankConsensusClosure	ResidualProbeSharedSeedPairCoverSignedInteractionSourceTorsoContextAffineLocalRankConsensusAliasControls
+564	926	925	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceTorso.Context.Affine.LocalRank.Tables.Consensus.Alias.merge_exact	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceTorso.Context.Affine.LocalRank.Tables.Consensus.Alias.Saturation.with_aliases_exact	ResidualProbeSharedSeedPairCoverSignedInteractionSourceTorsoContextAffineLocalRankConsensusAlias	ResidualProbeSharedSeedPairCoverSignedInteractionSourceTorsoContextAffineLocalRankConsensusAliasSaturation
+565	928	926	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceTorso.Context.Affine.LocalRank.Tables.Consensus.Alias.Saturation.mid_ready	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceTorso.Context.Affine.LocalRank.Tables.Consensus.Alias.Saturation.gated_counterphase_removed	ResidualProbeSharedSeedPairCoverSignedInteractionSourceTorsoContextAffineLocalRankConsensusAliasSaturationMergeChecks	ResidualProbeSharedSeedPairCoverSignedInteractionSourceTorsoContextAffineLocalRankConsensusAliasSaturationUnanimousControls
+566	929	928	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceTorso.Context.Affine.LocalRank.Tables.Consensus.Alias.Saturation.wakes_exactly_when_no_counterphase_survives	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceTorso.Context.Affine.LocalRank.Tables.Consensus.Alias.Saturation.SourceControl.source_bridge_learns	ResidualProbeSharedSeedPairCoverSignedInteractionSourceTorsoContextAffineLocalRankConsensusAliasSaturationUnanimous	ResidualProbeSharedSeedPairCoverSignedInteractionSourceTorsoContextAffineLocalRankConsensusAliasSaturationSourceAlias
+567	930	929	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceTorso.Context.Affine.LocalRank.Tables.Consensus.Alias.Saturation.SourceControl.exterior	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceTorso.Context.Affine.LocalRank.Tables.Consensus.Alias.Saturation.Raw.padded_layout	ResidualProbeSharedSeedPairCoverSignedInteractionSourceTorsoContextAffineLocalRankConsensusAliasSaturationSourceFixture	ResidualProbeSharedSeedPairCoverSignedInteractionSourceTorsoContextAffineLocalRankConsensusAliasSaturationRawFixture
+568	931	930	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceTorso.Context.Affine.LocalRank.Tables.Consensus.Alias.Saturation.Raw.padded_layout	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceTorso.Context.Affine.LocalRank.Tables.Consensus.Alias.Saturation.Raw.raw_collect_eq	ResidualProbeSharedSeedPairCoverSignedInteractionSourceTorsoContextAffineLocalRankConsensusAliasSaturationRawFixture	ResidualProbeSharedSeedPairCoverSignedInteractionSourceTorsoContextAffineLocalRankConsensusAliasSaturationRawTransport
+569	932	931	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceTorso.Context.Affine.LocalRank.Tables.observe_accepts_filter	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceTorso.Context.Affine.LocalRank.Tables.observe_rows_of_extension	ResidualProbeSharedSeedPairCoverSignedInteractionSourceTorsoContextAffineLocalRankTablesObserveCongruence	ResidualProbeSharedSeedPairCoverSignedInteractionSourceTorsoContextAffineLocalRankTablesFullProjection
+570	934	932	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceTorso.Context.Affine.LocalRank.Tables.full_projection	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceTorso.Context.Affine.LocalRank.Tables.Consensus.Alias.Saturation.Raw.PhaseBarrier.one_site_has_full_projection	ResidualProbeSharedSeedPairCoverSignedInteractionSourceTorsoContextAffineLocalRankTablesFullProjection	ResidualProbeSharedSeedPairCoverSignedInteractionSourceTorsoContextAffineLocalRankConsensusAliasSaturationRawPhaseBarrier
+571	936	934	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceTorso.Context.Affine.LocalRank.Tables.Consensus.Alias.Saturation.Raw.PhaseBarrier.scaffold	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceTorso.Context.Affine.LocalRank.Tables.Consensus.Alias.Saturation.Raw.BeforePhases.pinned_width	ResidualProbeSharedSeedPairCoverSignedInteractionSourceTorsoContextAffineLocalRankConsensusAliasSaturationRawPhaseBarrier	ResidualProbeSharedSeedPairCoverSignedInteractionSourceTorsoContextAffineLocalRankConsensusAliasSaturationBeforePhasesFamily
+572	937	936	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceTorso.Context.Affine.LocalRank.Tables.Consensus.Alias.Saturation.Raw.BeforePhases.solve_cnf_exact	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceTorso.Context.Affine.LocalRank.Tables.Consensus.Alias.Saturation.Raw.ComponentBinary.solve_cnf_retains	ResidualProbeSharedSeedPairCoverSignedInteractionSourceTorsoContextAffineLocalRankConsensusAliasSaturationBeforePhases	ResidualProbeSharedSeedPairCoverSignedInteractionSourceTorsoContextAffineLocalRankConsensusAliasSaturationComponentBinary
+573	938	937	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceTorso.Context.Affine.LocalRank.Tables.Consensus.Alias.Saturation.Raw.ComponentBinary.solve_decoded_exact	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceTorso.Context.Affine.LocalRank.Tables.Consensus.Alias.Saturation.Raw.ContextComponent.solve_decoded_exact	ResidualProbeSharedSeedPairCoverSignedInteractionSourceTorsoContextAffineLocalRankConsensusAliasSaturationComponentBinary	ResidualProbeSharedSeedPairCoverSignedInteractionSourceTorsoContextAffineLocalRankConsensusAliasSaturationContextComponent
+574	940	938	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceTorso.Context.Affine.LocalRank.Tables.Consensus.Alias.Saturation.Raw.ContextComponent.solve_cnf_exact	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceTorso.Context.Affine.LocalRank.Tables.Consensus.Alias.Saturation.Raw.ContextGround.solve_cnf_exact	ResidualProbeSharedSeedPairCoverSignedInteractionSourceTorsoContextAffineLocalRankConsensusAliasSaturationContextComponent	ResidualProbeSharedSeedPairCoverSignedInteractionSourceTorsoContextAffineLocalRankConsensusAliasSaturationContextGround
+575	941	940	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceTorso.Context.Affine.LocalRank.Tables.Consensus.Alias.Saturation.Raw.ContextGround.solve_cnf_exact	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceTorso.Context.Affine.LocalRank.Tables.Consensus.Alias.Saturation.Raw.ContextGround.Fixed.solve_cnf_exact	ResidualProbeSharedSeedPairCoverSignedInteractionSourceTorsoContextAffineLocalRankConsensusAliasSaturationContextGround	ResidualProbeSharedSeedPairCoverSignedInteractionSourceTorsoContextAffineLocalRankConsensusAliasSaturationContextGroundFixed
+576	942	941	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceTorso.Context.Affine.LocalRank.Tables.Consensus.Alias.Saturation.Raw.ContextGround.Fixed.close_exact	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceTorso.Context.Affine.LocalRank.Tables.Consensus.Alias.Saturation.Raw.ContextGround.Fixed.Split.conditioned_exact	ResidualProbeSharedSeedPairCoverSignedInteractionSourceTorsoContextAffineLocalRankConsensusAliasSaturationContextGroundFixed	ResidualProbeSharedSeedPairCoverSignedInteractionSourceTorsoContextAffineLocalRankConsensusAliasSaturationContextGroundFixedSplit
+577	943	942	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceTorso.Context.Affine.LocalRank.Tables.Consensus.Alias.Saturation.Raw.ContextGround.Fixed.Split.solve_cnf_exact	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceTorso.Context.Affine.LocalRank.Tables.Consensus.Alias.Saturation.Raw.ContextGround.Fixed.Factor.solve_cnf_exact	ResidualProbeSharedSeedPairCoverSignedInteractionSourceTorsoContextAffineLocalRankConsensusAliasSaturationContextGroundFixedSplit	ResidualProbeSharedSeedPairCoverSignedInteractionSourceTorsoContextAffineLocalRankConsensusAliasSaturationContextGroundFixedFactor
+578	944	943	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceTorso.Context.Affine.LocalRank.Tables.Consensus.Alias.Saturation.Raw.ContextGround.Fixed.Factor.ground_exact	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceTorso.Context.Affine.LocalRank.Tables.Consensus.Alias.Saturation.Raw.ContextGround.Fixed.Factor.Separator.side_pieces_exact	ResidualProbeSharedSeedPairCoverSignedInteractionSourceTorsoContextAffineLocalRankConsensusAliasSaturationContextGroundFixedFactor	ResidualContextGroundFixedFactorSeparator
+579	945	944	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceTorso.Context.Affine.LocalRank.Tables.Consensus.Alias.Saturation.Raw.ContextGround.Fixed.Factor.Separator.attempt_mixed_exact	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceTorso.Context.Affine.LocalRank.Tables.Consensus.Alias.Saturation.Raw.ContextGround.Fixed.Factor.Separator.Feedback.try_at_exact	ResidualContextGroundFixedFactorSeparator	ResidualContextGroundSeparatorFeedback
+580	946	945	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceTorso.Context.Affine.LocalRank.Tables.Consensus.Alias.Saturation.Raw.ContextGround.Fixed.Factor.Separator.Feedback.solve_decoded_exact	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceTorso.Context.Affine.LocalRank.Tables.Consensus.Alias.Saturation.Raw.ContextGround.Fixed.Factor.Separator.Feedback.Closure.solve_decoded_exact	ResidualContextGroundSeparatorFeedback	ResidualContextGroundSeparatorClosure
+581	947	946	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceTorso.Context.Affine.LocalRank.Tables.Consensus.Alias.Saturation.Raw.ContextGround.Fixed.Factor.Separator.Feedback.Closure.solve_decoded_exact	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceTorso.Context.Affine.LocalRank.Tables.Consensus.Alias.Saturation.Raw.ContextGround.Fixed.Factor.Separator.Feedback.Units.attempt_exact	ResidualContextGroundSeparatorClosure	ResidualContextGroundSeparatorUnits
+582	948	947	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceTorso.Context.Affine.LocalRank.Tables.Consensus.Alias.Saturation.Raw.ContextGround.Fixed.Factor.Separator.Feedback.Units.solve_cnf_exact	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceTorso.Context.Affine.LocalRank.Tables.Consensus.Alias.Saturation.Raw.ContextGround.Fixed.Factor.Separator.Pair.solve_cnf_exact	ResidualContextGroundSeparatorUnits	ResidualContextGroundSeparatorPair
+583	949	948	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceTorso.Context.Affine.LocalRank.Tables.Consensus.Alias.Saturation.Raw.ContextGround.Fixed.Factor.Separator.Pair.solve_cnf_exact	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceTorso.Context.Affine.LocalRank.Tables.Consensus.Alias.Saturation.Raw.ContextGround.Fixed.Factor.Separator.Pair.Quotient.solve_cnf_exact	ResidualContextGroundSeparatorPair	ResidualContextGroundSeparatorPairQuotient
+584	950	949	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceTorso.Context.Affine.LocalRank.Tables.Consensus.Alias.Saturation.Raw.ContextGround.Fixed.Factor.Separator.Pair.Quotient.solve_cnf_exact	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceTorso.Context.Affine.LocalRank.Tables.Consensus.Alias.Saturation.Raw.ContextGround.Fixed.Factor.Separator.Pair.Quotient.Closure.solve_cnf_exact	ResidualContextGroundSeparatorPairQuotient	ResidualContextGroundSeparatorPairQuotientClosure
+585	951	950	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceTorso.Context.Affine.LocalRank.Tables.Consensus.Alias.Saturation.Raw.ContextGround.Fixed.Factor.Separator.Pair.Quotient.Closure.solve_cnf_exact	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceTorso.Context.Affine.LocalRank.Tables.Consensus.Alias.Saturation.Raw.ContextGround.Fixed.Factor.Separator.Pair.Relaxation.solve_cnf_exact	ResidualContextGroundSeparatorPairQuotientClosure	ResidualContextGroundSeparatorPairRelaxation
+586	952	951	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceTorso.Context.Affine.LocalRank.Tables.Consensus.Alias.Saturation.Raw.ContextGround.Fixed.Factor.Separator.Pair.Relaxation.solve_cnf_exact	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceTorso.Context.Affine.LocalRank.Tables.Consensus.Alias.Saturation.Raw.ContextGround.Fixed.Factor.Separator.Pair.Relaxation.Prune.solve_cnf_exact	ResidualContextGroundSeparatorPairRelaxation	ResidualContextGroundSharedPruning
+587	953	952	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceTorso.Context.Affine.LocalRank.Tables.Consensus.Alias.Saturation.Raw.ContextGround.Fixed.Factor.Separator.Pair.Relaxation.Prune.solve_cnf_exact	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceTorso.Context.Affine.LocalRank.Tables.Consensus.Alias.Saturation.Raw.ContextGround.Fixed.Factor.Separator.Pair.Relaxation.Prune.Conditioned.solve_cnf_exact	ResidualContextGroundSharedPruning	ResidualContextGroundConditionedBinary
+588	954	953	CanonicalResidual.SharedAffineDenialReplay.survives_exact	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceTorso.Context.Affine.LocalRank.Tables.Consensus.Alias.Saturation.Raw.ContextGround.Fixed.Factor.Separator.Pair.Relaxation.Prune.Conditioned.Feedback.affine_extension_exact	ResidualSharedAffineDenialReplay	ResidualContextGroundDenialFeedback
+589	955	954	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceTorso.Context.Affine.LocalRank.Tables.Consensus.Alias.Saturation.Raw.ContextGround.Fixed.Factor.Separator.Pair.Relaxation.Prune.Conditioned.Feedback.learned_exact	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceTorso.Context.Affine.LocalRank.Tables.Consensus.Alias.Saturation.Raw.ContextGround.Fixed.Factor.Separator.Pair.Relaxation.Prune.Conditioned.Feedback.PairDenial.Controls.unary_fixed_empty	ResidualContextGroundDenialFeedback	ResidualContextGroundPairDenialControls
+590	956	955	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceTorso.Context.Affine.LocalRank.Tables.Consensus.Alias.Saturation.Raw.ContextGround.Fixed.Factor.Separator.Pair.Relaxation.Prune.Conditioned.Feedback.PairDenial.solve_cnf_exact	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceTorso.Context.Affine.LocalRank.Tables.Consensus.Alias.Saturation.Raw.ContextGround.Fixed.Factor.Separator.Pair.Relaxation.Prune.Conditioned.Feedback.PairDenial.FixedPoint.solve_cnf_exact	ResidualContextGroundPairDenial	ResidualContextGroundPairSaturation
+591	957	956	CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceTorso.Context.Affine.LocalRank.Tables.Consensus.Alias.Saturation.Raw.ContextGround.Fixed.Factor.Separator.Pair.Relaxation.Prune.Conditioned.Feedback.PairDenial.FixedPoint.solve_cnf_exact	CanonicalResidual.AffineHallDemands.solve_cnf_exact	ResidualContextGroundPairSaturation	ResidualAffineHallDemands
+592	958	957	CanonicalResidual.AffineHallDemands.table_sound	CanonicalResidual.AffineHallDemands.PairFeedback.refutes_with_sound	ResidualAffineHallDemands	ResidualAffineHallPairFeedback
+593	959	958	CanonicalResidual.AffineHallDemands.PairFeedback.solve_cnf_exact	CanonicalResidual.AffineHallDemands.DemandGrounding.solve_cnf_exact	ResidualAffineHallPairFeedback	ResidualAffineDemandGrounding
+594	960	959	CanonicalResidual.AffineHallDemands.DemandGrounding.solve_cnf_exact	CanonicalResidual.ColourApexFold.solve_cnf_exact	ResidualAffineDemandGrounding	ResidualColourApexFoldRaw
+595	961	960	CanonicalResidual.ColourApexFold.solve_cnf_exact	CanonicalResidual.ColourApexFold.ApexLift.solve_cnf_exact	ResidualColourApexFoldRaw	ResidualColourApexLift
+596	962	961	CanonicalResidual.ColourApexFold.ApexLift.solve_cnf_exact	CanonicalResidual.ColourApexFold.PairQuotient.solve_cnf_exact	ResidualColourApexLift	ResidualColourPairQuotient
+597	963	962	CanonicalResidual.ColourApexFold.PairQuotient.solve_cnf_exact	CanonicalResidual.ColourApexFold.LayerWinding.solve_cnf_exact	ResidualColourPairQuotient	ResidualColourLayerWinding
+598	964	963	CanonicalResidual.ColourApexFold.LayerWinding.solve_cnf_exact	CanonicalResidual.ColourApexFold.SquareParity.solve_cnf_exact	ResidualColourLayerWinding	ResidualColourSquareParity
+599	966	964	CanonicalResidual.ColourApexFold.SquareParity.rejects	CanonicalResidual.ColourApexFold.SquareParityPadding.reduction	ResidualColourSquareParity	ResidualColourSquareParityPaddingNative
+600	967	966	CanonicalResidual.ColourApexFold.SquareParityPadding.fromStandard_exact	CanonicalResidual.ColourApexFold.OrientationFeedback.compact_standard_exact	ResidualColourSquareParityPaddingNative	ResidualColourOrientationFeedback
+601	968	967	CanonicalResidual.ColourApexFold.OrientationFeedback.selected_sound	CanonicalResidual.ColourApexFold.OrientationFeedback.fixed_without_faces	ResidualColourOrientationFeedback	ResidualColourOrientationFeedbackNoFaces
+602	969	968	CanonicalResidual.ColourApexFold.OrientationFeedback.fixed_without_faces	CanonicalResidual.ColourApexFold.LargeGirthPadding.normalized_fixed	ResidualColourOrientationFeedbackNoFaces	ResidualColourLargeGirthPaddingFaces
+603	970	969	CanonicalResidual.ColourApexFold.LargeGirthPadding.normalized_fixed	CanonicalResidual.ColourApexFold.TwoPortProjection.single_tile_normalized_fixed	ResidualColourLargeGirthPaddingFaces	ResidualColourTwoPortExamples
+604	971	970	CanonicalResidual.ColourApexFold.TwoPortProjection.project_exact	CanonicalResidual.ColourApexFold.TwoPortProjection.Discovery.step_exact	ResidualColourTwoPortBounded	ResidualColourTwoPortDiscoveryRun
+605	972	971	CanonicalResidual.ColourApexFold.TwoPortProjection.Discovery.degree_forces_fixed	CanonicalResidual.ColourApexFold.DegreePaddingTemplate.projection_fixed	ResidualColourTwoPortDiscoveryDegree	ResidualColourDegreePaddingTemplate
+606	973	972	CanonicalResidual.ColourApexFold.ShortCycleFree.normalized_fixed	CanonicalResidual.ColourApexFold.DegreeAttachment.normalized_joint_fixed	ResidualColourDegreePaddingGirth	ResidualColourDegreeAttachmentGirth
+607	974	973	CanonicalResidual.ColourApexFold.DegreeAttachment.base_exact	CanonicalResidual.ColourApexFold.OnePortPeel.joint_fixed_attachments_peeled	ResidualColourDegreeAttachmentHardness	ResidualColourOnePortPeelAttachment
+608	975	974	CanonicalResidual.ColourApexFold.OnePortPeel.run_exact	CanonicalResidual.ColourApexFold.SequentialPeel.run_exact	ResidualColourOnePortPeelRun	ResidualColourSequentialPeel
+609	978	975	CanonicalResidual.ColourApexFold.SequentialPeel.classify_exact	CanonicalResidual.ColourApexFold.TileScan.solve_cnf_exact	ResidualColourSequentialPeelNative	ResidualColourTileScanRun
+610	979	978	CanonicalResidual.ColourApexFold.TileScan.run_exact	CanonicalResidual.ColourApexFold.TilePartialScan.reduce_cnf_exact	ResidualColourTileScanRun	ResidualColourTilePartialEntry
+611	980	979	CanonicalResidual.ColourApexFold.AnchoredRefinement.refine	CanonicalResidual.ColourApexFold.SignedPairs.Controls.matched_ranks	ResidualColourAnchoredRefinement	ResidualColourSignedPairRankControls
+612	981	980	CanonicalResidual.ColourApexFold.SignedPairs.projection_exact	CanonicalResidual.ColourApexFold.SignedPairs.PaletteFlags.affine_exact	ResidualColourSignedPairProjection	ResidualColourPaletteFlags
+613	982	981	CanonicalResidual.ColourApexFold.SignedPairs.PaletteWheel.wheel	CanonicalResidual.ColourApexFold.DominatedPorts.Controls.all_odd_wheels_rejected	ResidualColourPaletteWheel	ResidualColourDominatedControls
+614	983	982	CanonicalResidual.ColourApexFold.DominatedPorts.reduce_cnf_exact	CanonicalResidual.ColourApexFold.ColourDomain.after_peel_exact	ResidualColourDominatedSearchNative	ResidualColourDomainNative
+615	984	983	CanonicalResidual.ColourApexFold.ColourDomain.seeded_exact	CanonicalResidual.ColourApexFold.ColourDomain.HallPeel.phase_exact	ResidualColourDomainPairs	ResidualColourHallSolve
+616	985	984	CanonicalResidual.ColourApexFold.ColourDomain.HallPeel.solve_graph_exact	CanonicalResidual.ColourApexFold.CutFactor.solve_pieces_exact	ResidualColourHallSolve	ResidualColourCutFactorNative
+617	986	985	CanonicalResidual.ColourApexFold.CutFactor.prepare_exact	CanonicalResidual.ColourApexFold.EdgeCutFactor.factor_exact	ResidualColourCutFactorRun	ResidualColourEdgeCutFactorRun
+618	987	986	CanonicalResidual.ColourApexFold.EdgeCutFactor.solve_graph_exact	CanonicalResidual.ColourApexFold.PortPhaseForce.solve_graph_exact	ResidualColourEdgeCutFactorNative	ResidualColourPortPhaseForceNative
+619	988	987	CanonicalResidual.ColourApexFold.PortPhaseForce.run_exact	CanonicalResidual.ColourApexFold.PortPhaseJoin.solve_graph_exact	ResidualColourPortPhaseForceRun	ResidualColourPortPhaseJoinNative
+620	989	988	CanonicalResidual.ColourApexFold.PortPhaseJoin.solve_graph_exact	CanonicalResidual.ColourApexFold.BalancedPort.baseline_exact	ResidualColourPortPhaseJoinNative	ResidualColourBalancedPortVisit
+621	990	989	CanonicalResidual.ColourApexFold.BalancedPort.solve_cnf_exact	CanonicalResidual.ColourApexFold.TerminalPadding.Erase.solve_cnf_preserves	ResidualColourBalancedPortVisit	ResidualColourTerminalPaddingEntry
+622	991	990	CanonicalResidual.ColourApexFold.TerminalPadding.Erase.solve_cnf_exact	CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.solve_cnf_preserves	ResidualColourTerminalPaddingEntry	ResidualColourPairBankNative
+623	992	991	CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.solve_cnf_exact	CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.solve_cnf_preserves	ResidualColourPairBankNative	ResidualColourPairChoiceNative
+624	993	992	CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.solve_cnf_exact	CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.Feedback.solve_cnf_preserves	ResidualColourPairChoiceNative	ResidualColourPairChoiceFeedbackNative
+625	994	993	CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.Feedback.solve_cnf_exact	CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.Feedback.Pair.solve_cnf_preserves	ResidualColourPairChoiceFeedbackNative	ResidualColourPairFeedbackPairsNative
+626	995	994	CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.Feedback.Pair.run_sound	CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.Realize.Layered.pair_feedback_survives	ResidualColourPairFeedbackPairs	ResidualColourPairSignedLayeredLower
+627	996	995	CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.Realize.node	CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.SignedTwin.Controls.split_forces_distinct	ResidualColourPairSignedRealize	ResidualColourSignedTwinsControls
+628	997	996	CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.SignedTwin.solve_cnf_exact	CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.SignedDominance.solve_cnf_preserves	ResidualColourSignedTwinsNative	ResidualColourSignedDominanceNative
+629	998	997	CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.SignedDominance.solve_cnf_exact	CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.LearnedSign.solve_cnf_preserves	ResidualColourSignedDominanceNative	ResidualColourPairLearnedSignNative
+630	999	998	CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.LearnedSign.solve_cnf_exact	CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.LearnedSign.SharedParity.solve_cnf_exact	ResidualColourPairLearnedSignNative	ResidualColourPairSharedParityNative
+631	1000	999	CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.LearnedSign.SharedParity.solve_cnf_exact	CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.PhaseComponents.solve_cnf_preserves	ResidualColourPairSharedParityNative	ResidualColourPairPhaseComponentsNative
+632	1001	1000	CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.PhaseComponents.solve_cnf_exact	CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.PhaseComponents.Forced.solve_cnf_preserves	ResidualColourPairPhaseComponentsNative	ResidualColourPairForcedComponentsNative
+633	1002	1001	CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.PhaseComponents.Forced.solve_cnf_exact	CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.PhaseComponents.Forced.Rigid.solve_cnf_preserves	ResidualColourPairForcedComponentsNative	ResidualColourPairRigidSeparatorNative
+634	1003	1002	CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.PhaseComponents.Forced.Rigid.solve_cnf_exact	CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.PhaseComponents.Forced.Rigid.Forest.solve_cnf_preserves	ResidualColourPairRigidSeparatorNative	ResidualColourPairRigidForestNative
+635	1004	1003	CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.PhaseComponents.Forced.Rigid.Forest.solve_cnf_exact	CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.PhaseComponents.Forced.Rigid.Forest.Affine.solve_cnf_preserves	ResidualColourPairRigidForestNative	ResidualColourPairRigidAffineNative
+636	1005	1004	CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.PhaseComponents.Forced.Rigid.Forest.coherent_board_exact	CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.PhaseComponents.Forced.Rigid.Forest.Affine.Contextual.solve_prepared_exact	ResidualColourPairRigidScopeGlue	ResidualColourPairRigidContextDecision
+637	1006	1005	CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.PhaseComponents.Forced.Rigid.Forest.Affine.Contextual.solve_cnf_exact	CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.PhaseComponents.Forced.Rigid.Forest.Affine.Contextual.RowValues.solve_cnf_preserves	ResidualColourPairRigidContextNative	ResidualColourPairRigidRowValuesNative
+638	1007	1006	CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.PhaseComponents.Forced.Rigid.Forest.Affine.Contextual.RowValues.solve_cnf_exact	CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.PhaseComponents.Forced.Rigid.Forest.Affine.Contextual.RowValues.Selectors.solve_cnf_preserves	ResidualColourPairRigidRowValuesNative	ResidualColourPairRigidRowSelectorsNative
+639	1008	1007	CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.PhaseComponents.Forced.Rigid.Forest.Affine.Contextual.RowValues.Selectors.solve_cnf_exact	CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.PhaseComponents.Forced.Rigid.Forest.Affine.Contextual.RowValues.Selectors.Ownership.solve_cnf_preserves	ResidualColourPairRigidRowSelectorsNative	ResidualColourPairRigidSelectorOwnershipNative
+640	1009	1008	CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.PhaseComponents.Forced.Rigid.Forest.Affine.Contextual.RowValues.Selectors.Ownership.solve_cnf_exact	CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.PhaseComponents.Forced.Rigid.Forest.Affine.Contextual.RowValues.Selectors.Ownership.Feedback.solve_cnf_preserves	ResidualColourPairRigidSelectorOwnershipNative	ResidualColourPairRigidSelectorFeedbackNative
+641	1010	1009	CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.PhaseComponents.Forced.Rigid.Forest.Affine.Contextual.RowValues.Selectors.Ownership.Feedback.solve_cnf_exact	CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.PhaseComponents.Forced.Rigid.Forest.Affine.Contextual.RowValues.Selectors.Ownership.Feedback.Saturation.solve_cnf_preserves	ResidualColourPairRigidSelectorFeedbackNative	ResidualColourPairRigidSelectorSaturationNative
+642	1011	1010	CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.PhaseComponents.Forced.Rigid.Forest.Affine.Contextual.RowValues.Selectors.Ownership.Feedback.Saturation.solve_cnf_exact	CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.PhaseComponents.Forced.Rigid.Forest.Affine.Contextual.RowValues.Selectors.Ownership.Feedback.Saturation.SharedScaffold.solve_cnf_exact	ResidualColourPairRigidSelectorSaturationNative	ResidualColourPairRigidSelectorSharedScaffold
+643	1012	1011	CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.PhaseComponents.Forced.Rigid.Forest.Affine.Contextual.RowValues.Selectors.Ownership.Feedback.Saturation.SharedScaffold.solve_cnf_exact	CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.PhaseComponents.Forced.Rigid.Forest.Affine.Contextual.RowValues.Selectors.Ownership.Feedback.Saturation.SharedScaffold.BinaryInterface.solve_cnf_preserves	ResidualColourPairRigidSelectorSharedScaffold	ResidualColourPairRigidSelectorBinaryInterface
+644	1013	1012	CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.PhaseComponents.Forced.Rigid.Forest.Affine.Contextual.RowValues.Selectors.Ownership.Feedback.Saturation.SharedScaffold.BinaryInterface.solve_state_exact	CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.PhaseComponents.Forced.Rigid.Forest.Affine.Contextual.RowValues.Selectors.Ownership.Feedback.Saturation.SharedScaffold.BinaryInterface.ProjectedHull.solve_state_preserves	ResidualColourPairRigidSelectorBinaryInterface	ResidualColourPairRigidSelectorProjectedHull
+645	1014	1013	CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.PhaseComponents.Forced.Rigid.Forest.Affine.Contextual.RowValues.Selectors.Ownership.Feedback.Saturation.SharedScaffold.BinaryInterface.ProjectedHull.solve_state_exact	CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.PhaseComponents.Forced.Rigid.Forest.Affine.Contextual.RowValues.Selectors.Ownership.Feedback.Saturation.SharedScaffold.BinaryInterface.ProjectedHull.Repair.solve_state_preserves	ResidualColourPairRigidSelectorProjectedHull	ResidualColourPairRigidSelectorClauseRepair
+646	1015	1014	CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.PhaseComponents.Forced.Rigid.Forest.Affine.Contextual.RowValues.Selectors.Ownership.Feedback.Saturation.SharedScaffold.BinaryInterface.ProjectedHull.Repair.solve_state_exact	CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.PhaseComponents.Forced.Rigid.Forest.Affine.Contextual.RowValues.Selectors.Ownership.Feedback.Saturation.SharedScaffold.BinaryInterface.ProjectedHull.Repair.PairEquation.solve_state_preserves	ResidualColourPairRigidSelectorClauseRepair	ResidualColourPairRigidSelectorPairEquation
+647	1016	1015	CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.PhaseComponents.Forced.Rigid.Forest.Affine.Contextual.RowValues.Selectors.Ownership.Feedback.Saturation.SharedScaffold.BinaryInterface.ProjectedHull.Repair.PairEquation.solve_state_exact	CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.PhaseComponents.Forced.Rigid.Forest.Affine.Contextual.RowValues.Selectors.Ownership.Feedback.Saturation.SharedScaffold.BinaryInterface.ProjectedHull.Repair.PairEquation.BlockRepair.solve_state_preserves	ResidualColourPairRigidSelectorPairEquation	ResidualColourPairRigidSelectorBlockRepair
+648	1017	1016	CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.PhaseComponents.Forced.Rigid.Forest.Affine.Contextual.RowValues.Selectors.Ownership.Feedback.Saturation.SharedScaffold.BinaryInterface.ProjectedHull.Repair.PairEquation.BlockRepair.solve_state_exact	CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.PhaseComponents.Forced.Rigid.Forest.Affine.Contextual.RowValues.Selectors.Ownership.Feedback.Saturation.SharedScaffold.BinaryInterface.ProjectedHull.Repair.PairEquation.BlockRepair.TwoDirections.solve_state_preserves	ResidualColourPairRigidSelectorBlockRepair	ResidualColourPairRigidSelectorTwoDirections
+649	1018	1017	CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.PhaseComponents.Forced.Rigid.Forest.Affine.Contextual.RowValues.Selectors.Ownership.Feedback.Saturation.SharedScaffold.BinaryInterface.ProjectedHull.Repair.PairEquation.BlockRepair.TwoDirections.solve_state_exact	CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.PhaseComponents.Forced.Rigid.Forest.Affine.Contextual.RowValues.Selectors.Ownership.Feedback.Saturation.SharedScaffold.BinaryInterface.ProjectedHull.Repair.PairEquation.BlockRepair.TwoDirections.BatchRepair.solve_state_preserves	ResidualColourPairRigidSelectorTwoDirections	ResidualColourPairRigidSelectorBatchRepair
+650	1019	1018	CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.PhaseComponents.Forced.Rigid.Forest.Affine.Contextual.RowValues.Selectors.Ownership.Feedback.Saturation.SharedScaffold.BinaryInterface.ProjectedHull.Repair.PairEquation.BlockRepair.TwoDirections.BatchRepair.solve_state_exact	CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.PhaseComponents.Forced.Rigid.Forest.Affine.Contextual.RowValues.Selectors.Ownership.Feedback.Saturation.SharedScaffold.BinaryInterface.ProjectedHull.Repair.PairEquation.BlockRepair.TwoDirections.BatchRepair.ParityInterface.solve_state_preserves	ResidualColourPairRigidSelectorBatchRepair	ResidualColourPairRigidSelectorParityInterface
+651	1020	1019	CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.PhaseComponents.Forced.Rigid.Forest.Affine.Contextual.RowValues.Selectors.Ownership.Feedback.Saturation.SharedScaffold.BinaryInterface.ProjectedHull.Repair.PairEquation.BlockRepair.TwoDirections.BatchRepair.ParityInterface.solve_state_exact	CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.PhaseComponents.Forced.Rigid.Forest.Affine.Contextual.RowValues.Selectors.Ownership.Feedback.Saturation.SharedScaffold.BinaryInterface.ProjectedHull.Repair.PairEquation.BlockRepair.TwoDirections.BatchRepair.ParityInterface.BoardProjection.solve_state_preserves	ResidualColourPairRigidSelectorParityInterface	ResidualColourPairRigidSelectorParityBoardProjection
+652	1021	1020	CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.PhaseComponents.Forced.Rigid.Forest.Affine.Contextual.RowValues.Selectors.Ownership.Feedback.Saturation.SharedScaffold.BinaryInterface.ProjectedHull.Repair.PairEquation.BlockRepair.TwoDirections.BatchRepair.ParityInterface.BoardProjection.solve_state_exact	CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.PhaseComponents.Forced.Rigid.Forest.Affine.Contextual.RowValues.Selectors.Ownership.Feedback.Saturation.SharedScaffold.BinaryInterface.ProjectedHull.Repair.PairEquation.BlockRepair.TwoDirections.BatchRepair.ParityInterface.BoardProjection.Iterative.solve_state_preserves	ResidualColourPairRigidSelectorParityBoardProjection	ResidualColourPairRigidSelectorParityFeedback
+653	1022	1021	CanonicalResidual.BinaryFrameMonomials.SharedProjection.JointHull.Peel.PairEquation.BlockRepair.TwoDirections.BatchRepair.ParityInterface.BoardProjection.Feedback.step_fixed_iff	CanonicalResidual.BinaryFrameMonomials.SharedProjection.JointHull.Peel.PairEquation.BlockRepair.TwoDirections.BatchRepair.ParityInterface.BoardProjection.Feedback.FixedPoint.reduce_stalls	ResidualAffineParityFeedback	ResidualAffineParityFixedPointRank
+654	1023	1022	CanonicalResidual.BinaryFrameMonomials.SharedProjection.JointHull.Peel.PairEquation.BlockRepair.TwoDirections.BatchRepair.ParityInterface.BoardProjection.Feedback.FixedPoint.build_exact	CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.PhaseComponents.Forced.Rigid.Forest.Affine.Contextual.RowValues.Selectors.Ownership.Feedback.Saturation.SharedScaffold.BinaryInterface.ProjectedHull.Repair.PairEquation.BlockRepair.TwoDirections.BatchRepair.ParityInterface.BoardProjection.BinaryPackets.Controls.matched_unsat	ResidualAffineParityFixedPoint	ResidualColourPairRigidSelectorBinaryPacketsControls
+655	1024	1023	CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.PhaseComponents.Forced.Rigid.Forest.Affine.Contextual.RowValues.Selectors.Ownership.Feedback.Saturation.SharedScaffold.BinaryInterface.ProjectedHull.Repair.PairEquation.BlockRepair.TwoDirections.BatchRepair.ParityInterface.BoardProjection.BinaryPackets.solve_state_exact	CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.PhaseComponents.Forced.Rigid.Forest.Affine.Contextual.RowValues.Selectors.Ownership.Feedback.Saturation.SharedScaffold.BinaryInterface.ProjectedHull.Repair.PairEquation.BlockRepair.TwoDirections.BatchRepair.ParityInterface.BoardProjection.BinaryPackets.JointComponents.solve_state_preserves	ResidualColourPairRigidSelectorBinaryPackets	ResidualColourPairRigidSelectorJointComponents
+656	1115	1024	CanonicalResidual.BinaryFrameMonomials.SharedProjection.JointHull.Peel.PairEquation.BlockRepair.TwoDirections.BatchRepair.ParityInterface.BoardProjection.BinaryPackets.JointComponents.localState	CanonicalResidual.AffineSignalProjection.Dependence.ExteriorPeel.summary_exact	ResidualJointParityComponents	ResidualAffineSignalExteriorPeel
+657	1116	1115	CanonicalResidual.AffineSignalProjection.Dependence.ExteriorPeel.finish_exact	CanonicalResidual.AffineSignalProjection.Dependence.ExteriorPeel.Relative.solve_exact	ResidualAffineSignalExteriorPeel	ResidualAffineSignalExteriorRelative
+658	1117	1116	CanonicalResidual.AffineSignalProjection.Dependence.ExteriorPeel.Relative.step	CanonicalResidual.AffineSignalProjection.Dependence.ExteriorPeel.Relative.MixedSummary.solve_exact	ResidualAffineSignalExteriorRelative	ResidualAffineSignalExteriorMixed
+659	1118	1117	CanonicalResidual.AffineSignalProjection.Dependence.ExteriorPeel.Relative.AffineHull.equations_exact	CanonicalResidual.AffineSignalProjection.Dependence.ExteriorPeel.Relative.MixedSummary.Small.candidates_exact_three	ResidualAffineSignalExteriorAffineHull	ResidualAffineSignalExteriorMixedSmall
+660	1119	1118	CanonicalResidual.AffineSignalProjection.Dependence.ExteriorPeel.Relative.MixedSummary.Small.summarize_three	CanonicalResidual.AffineSignalProjection.Dependence.ExteriorPeel.Relative.MixedSummary.ParityCut.summarizeWithParity_complete	ResidualAffineSignalExteriorMixedSmall	ResidualAffineSignalExteriorParityCutSummary
+661	1120	1119	CanonicalResidual.AffineSignalProjection.Dependence.ExteriorPeel.Relative.MixedSummary.ParityCut.inspect_isSome_iff	CanonicalResidual.AffineSignalProjection.Dependence.ExteriorPeel.Relative.MixedSummary.ParityCut.Closure.fixed_obstruction	ResidualAffineSignalExteriorParityCutAdvance	ResidualAffineSignalExteriorParityClosure
+662	1121	1120	CanonicalResidual.AffineSignalProjection.Dependence.ExteriorPeel.Relative.MixedSummary.ParityCut.Closure.Controls.wider_projection_remains_fixed	CanonicalResidual.AffineSignalProjection.Dependence.ExteriorPeel.Relative.MixedSummary.OneSignal.Controls.previous_six_profile_fixed_point_now_contracts	ResidualAffineSignalExteriorParityClosureControls	ResidualAffineSignalExteriorOneSignalControls
+663	1122	1121	CanonicalResidual.AffineSignalProjection.Dependence.ExteriorPeel.Relative.MixedSummary.OneSignal.solve_exact	CanonicalResidual.AffineSignalProjection.Dependence.ExteriorPeel.Relative.MixedSummary.SupportColour.WireEntry.solve_exact	ResidualAffineSignalExteriorOneSignalAdvance	ResidualAffineSignalExteriorSupportWireEntry
+664	1123	1122	CanonicalResidual.AffineSignalProjection.Dependence.ExteriorPeel.Relative.MixedSummary.SupportColour.Wires.contractFor_exact	CanonicalResidual.AffineSignalProjection.Dependence.ExteriorPeel.Relative.MixedSummary.SupportColour.Triangle.Wired.compile_exact	ResidualAffineSignalExteriorSupportWires	ResidualAffineSignalExteriorSupportTriangleWires
+665	1125	1123	CanonicalResidual.AffineSignalProjection.Dependence.ExteriorPeel.Relative.MixedSummary.SupportColour.Triangle.Edges	CanonicalResidual.AffineSignalProjection.Dependence.ExteriorPeel.Relative.MixedSummary.SupportColour.CliquePeel.step_preserves	ResidualAffineSignalExteriorSupportTriangle	ResidualAffineSignalExteriorSupportCliquePeelRun
+666	1126	1125	CanonicalResidual.AffineSignalProjection.Dependence.ExteriorPeel.Relative.MixedSummary.SupportColour.CliquePeel.solve_exact	CanonicalResidual.AffineSignalProjection.Dependence.ExteriorPeel.Relative.MixedSummary.SupportColour.CliquePeel.Core.solve_exact	ResidualAffineSignalExteriorSupportCliquePeelRun	ResidualAffineSignalExteriorSupportCliqueCore
+667	1127	1126	CanonicalResidual.AffineSignalProjection.Dependence.ExteriorPeel.Relative.MixedSummary.SupportColour.CliquePeel.Core.Lower.rail	CanonicalResidual.AffineSignalProjection.Dependence.ExteriorPeel.Relative.MixedSummary.SupportColour.CliquePeel.Core.Encoding.prepare_exact	ResidualAffineSignalExteriorSupportCliqueCoreLower	ResidualAffineSignalExteriorSupportCliqueCoreEncoding
+668	1128	1127	CanonicalResidual.AffineSignalProjection.Dependence.ExteriorPeel.Relative.MixedSummary.SupportColour.CliquePeel.Core.Encoding.board_exact	CanonicalResidual.AffineSignalProjection.Dependence.ExteriorPeel.Relative.MixedSummary.SupportColour.CliquePeel.Core.PolarQuotient.lifted_board	ResidualAffineSignalExteriorSupportCliqueCoreEncoding	ResidualAffineSignalExteriorSupportCliqueCorePolarQuotient
+669	1129	1128	CanonicalResidual.AffineSignalProjection.Dependence.ExteriorPeel.Relative.MixedSummary.SupportColour.CliquePeel.Core.PolarQuotient.compile_sat	CanonicalResidual.AffineSignalProjection.Dependence.ExteriorPeel.Relative.MixedSummary.SupportColour.CliquePeel.Core.SignedCount.run_exact	ResidualAffineSignalExteriorSupportCliqueCorePolarQuotient	ResidualAffineSignalExteriorSupportCliqueCoreSignedCount
+670	1130	1129	CanonicalResidual.AffineSignalProjection.Dependence.ExteriorPeel.Relative.MixedSummary.SupportColour.CliquePeel.Core.SignedCount.binary_exact	CanonicalResidual.AffineSignalProjection.Dependence.ExteriorPeel.Relative.MixedSummary.SupportColour.CliquePeel.Core.BinaryMinimum.reduced_exact	ResidualAffineSignalExteriorSupportCliqueCoreSignedCount	ResidualBinaryClauseMinimumEntry
+671	1131	1130	CanonicalResidual.BinaryClauseMinimum.discard_exact	CanonicalResidual.Twin.BinaryConsequences.minimum_fixed_of_pure	ResidualBinaryClauseMinimumScan	ResidualTwoRowBinaryTwinsBarrier
+672	1139	1131	CanonicalResidual.Twin.BinaryConsequences.nodup_of_full_card	CanonicalResidual.GuardedLayerCut.Bank.encode_shape	ResidualTwoRowBinaryTwins	ResidualGuardedLayerBankHardness
+673	1140	1139	CanonicalResidual.GuardedLayerCut.Bank.Horn.normalize_exact	CanonicalResidual.GuardedLayerCut.Bank.Horn.Branch.solve_exact	ResidualGuardedLayerBankHorn	ResidualGuardedLayerBankBranchSelection
+674	1141	1140	CanonicalResidual.GuardedLayerCut.Bank.Horn.Branch.search_exact	CanonicalResidual.GuardedLayerCut.Bank.Horn.Branch.Board.run_exact	ResidualGuardedLayerBankBranch	ResidualGuardedLayerBankBranchConflictSearch
+675	1142	1141	CanonicalResidual.GuardedLayerCut.Bank.Horn.Branch.Board.run_exact	CanonicalResidual.GuardedLayerCut.Bank.Horn.Branch.Board.Components.run_exact	ResidualGuardedLayerBankBranchConflictSearch	ResidualGuardedLayerBankBranchComponentSolve
+676	1143	1142	CanonicalResidual.GuardedLayerCut.Bank.Horn.Branch.Board.Components.run_exact	CanonicalResidual.GuardedLayerCut.Bank.Horn.Branch.Board.Components.Separator.run_exact	ResidualGuardedLayerBankBranchComponentSolve	ResidualGuardedLayerBankBranchSeparatorSolve
+677	1144	1143	CanonicalResidual.GuardedLayerCut.Bank.Horn.Branch.Board.Components.Separator.run_exact	CanonicalResidual.GuardedLayerCut.Bank.Horn.Branch.Board.Components.PortFactor.solve_exact	ResidualGuardedLayerBankBranchSeparatorSolve	ResidualGuardedLayerBankBranchPortSolve
+678	1145	1144	CanonicalResidual.GuardedLayerCut.Bank.Horn.Branch.Board.Components.PortFactor.probe_exact	CanonicalResidual.GuardedLayerCut.Bank.Horn.Branch.Board.Components.PortFactor.Ternary.factor_probe	ResidualGuardedLayerBankBranchPortTable	ResidualGuardedLayerBankBranchPortTernary
+679	1146	1145	CanonicalResidual.GuardedLayerCut.Bank.Horn.Branch.Board.Components.PortFactor.Ternary.vetoRows	CanonicalResidual.GuardedLayerCut.Bank.Horn.Branch.Board.Components.PortFactor.Ternary.VetoPair.combine_exact	ResidualGuardedLayerBankBranchPortTernaryBridge	ResidualGuardedLayerBankBranchPortVetoBatch
+680	1147	1146	CanonicalResidual.GuardedLayerCut.Bank.Horn.Branch.Board.Components.PortFactor.Ternary.VetoPair.short_exact	CanonicalResidual.GuardedLayerCut.Bank.Horn.Branch.Board.Components.PortFactor.Ternary.VetoPair.Paths.one_path_still_nonbinary	ResidualGuardedLayerBankBranchPortVetoPair	ResidualGuardedLayerBankBranchPortVetoPathSharp
+681	1148	1147	CanonicalResidual.GuardedLayerCut.Bank.Horn.Branch.Board.Components.PortFactor.Ternary.VetoPair.Paths.full_exact	CanonicalResidual.GuardedLayerCut.Bank.Horn.Branch.Board.Components.PortFactor.Ternary.VetoPair.Star.Relay.lock_forces	ResidualGuardedLayerBankBranchPortVetoPaths	ResidualGuardedLayerBankBranchPortVetoStarRelay
+682	1151	1148	CanonicalResidual.GuardedLayerCut.Bank.Horn.Branch.Board.Components.PortFactor.Ternary.VetoPair.Star.solve_exact	CanonicalResidual.LinearTwoPinMinimum.BinaryFrame.GuardedMatchings.solve_exact	ResidualGuardedLayerBankBranchPortVetoStarClosure	ResidualThreeGuardMatchingRecognition
+683	1152	1151	CanonicalResidual.LinearTwoPinMinimum.BinaryFrame.GuardedMatchings.project	CanonicalResidual.LinearTwoPinMinimum.BinaryFrame.GuardedMatchings.Automatic.replace_shape	ResidualThreeGuardMatchingRecognition	ResidualThreeGuardMatchingAutomatic
+684	1153	1152	CanonicalResidual.LinearTwoPinMinimum.BinaryFrame.GuardedMatchings.Automatic.closure_sat	CanonicalResidual.LinearTwoPinMinimum.BinaryFrame.GuardedMatchings.Automatic.Padding.previous_pair_preserves_answers	ResidualThreeGuardMatchingSchedule	ResidualThreeGuardMatchingBudgetHardness
+685	1154	1153	CanonicalResidual.LinearTwoPinMinimum.BinaryFrame.GuardedMatchings.Automatic.Padding.wires	CanonicalResidual.ReciprocalAutarky.PaddingRecovery.erase_padding	ResidualThreeGuardMatchingBudgetPadding	ResidualReciprocalAutarkyPadding
+686	1155	1154	CanonicalResidual.ReciprocalAutarky.erase_family_exact	CanonicalResidual.SeedAutarky.step_exact	ResidualReciprocalAutarkyErase	ResidualSeedAutarkyClosure
+687	1156	1155	CanonicalResidual.SeedAutarky.trigger_exact	CanonicalResidual.SeedAutarky.Consensus.ternary_balanced_fixed	ResidualSeedAutarkyClosure	ResidualAutarkyConsensusBarrier
+688	1157	1156	CanonicalResidual.SeedAutarky.Consensus.close_of_fixed	CanonicalResidual.SeedAutarky.OmissionGraph.consensus_unstarted	ResidualAutarkyConsensus	ResidualSignedStarOmissionControls
+689	1158	1157	CanonicalResidual.SeedAutarky.OmissionGraph.star_report_exact	CanonicalResidual.SeedAutarky.OmissionGraph.Regions.forcedByOppositeRows	ResidualSignedStarOmission	ResidualMandatorySupportRegionsMasked
+690	1159	1158	CanonicalResidual.SeedAutarky.OmissionGraph.Regions.admitted_exact	CanonicalResidual.SeedAutarky.OmissionGraph.Regions.Affine.admitted_sound	ResidualMandatorySupportRegionsErase	ResidualMandatoryAffineRegions
+691	1160	1159	CanonicalResidual.AffineClauseBatch.body_exact	CanonicalResidual.PhaseJoin.AffineClauseVolume.BoundedOverlap.decideCNF_exact	ResidualAffineClauseBatch	ResidualAffineBoundedOverlapNative
+692	1162	1160	CanonicalResidual.PhaseJoin.AffineClauseVolume.deny_exact	CanonicalResidual.PhaseJoin.AffineDenialFusion.PhaseCover.fixed_model	ResidualAffineDisjointCover	ResidualAffineDenialPhaseCover
+693	1163	1162	CanonicalResidual.PhaseJoin.AffineDenialFusion.PhaseCover.solve_exact	CanonicalResidual.PhaseJoin.AffineDenialFusion.PhaseCover.Adaptive.solve_exact	ResidualAffineDenialPhaseCoverNative	ResidualAffineDenialAdaptiveNative
+694	1164	1163	CanonicalResidual.PhaseJoin.AffineDenialFusion.PhaseCover.Adaptive.solve_exact	CanonicalResidual.PhaseJoin.AffineDenialFusion.PhaseCover.Adaptive.Orbit.retry_exact	ResidualAffineDenialAdaptiveNative	ResidualAffineAdaptiveOrbitNative
+695	1165	1164	CanonicalResidual.PhaseJoin.AffineDenialFusion.PhaseCover.Adaptive.Orbit.solve_exact	CanonicalResidual.PhaseJoin.AffineDenialFusion.PhaseCover.Adaptive.PhaseTransfer.solve_exact	ResidualAffineAdaptiveOrbitNative	ResidualAffinePhaseTransferNative
+696	1166	1165	CanonicalResidual.PhaseJoin.AffineDenialFusion.PhaseCover.Adaptive.PhaseTransfer.Probe	CanonicalResidual.PhaseJoin.AffineDenialFusion.PhaseCover.Adaptive.PhaseTransfer.Exact.Hardness.scope_mask_reduction	ResidualAffinePhaseTransfer	ResidualAffinePhaseTransferExactNative
+697	1167	1166	CanonicalResidual.PhaseJoin.AffineDenialFusion.PhaseCover.Adaptive.PhaseTransfer.Exact.compileMixed_exact	CanonicalResidual.PhaseJoin.AffineDenialFusion.PhaseCover.Adaptive.PhaseTransfer.Exact.Factors.tryMask_exact	ResidualAffinePhaseTransferExact	ResidualAffinePhaseMaskFactors
+698	1168	1167	CanonicalResidual.PhaseJoin.AffineDenialFusion.PhaseCover.Adaptive.PhaseTransfer.Exact.Factors.solve_exact	CanonicalResidual.PhaseJoin.AffineDenialFusion.PhaseCover.Adaptive.PhaseTransfer.Exact.Factors.Joint.solve_exact	ResidualAffinePhaseMaskFactors	ResidualAffinePhaseMaskJointFactors
+699	1169	1168	CanonicalResidual.PhaseJoin.AffineDenialFusion.PhaseCover.Adaptive.PhaseTransfer.Exact.Factors.Joint.solve_exact	CanonicalResidual.PhaseJoin.AffineDenialFusion.PhaseCover.Adaptive.PhaseTransfer.Exact.Factors.Separator.solve_exact	ResidualAffinePhaseMaskJointFactors	ResidualAffinePhaseMaskSeparatorSolver
+700	1171	1169	CanonicalResidual.PhaseJoin.AffineDenialFusion.PhaseCover.Adaptive.PhaseTransfer.Exact.Factors.Separator.solve_exact	CanonicalResidual.PhaseJoin.AffineDenialFusion.PhaseCover.Adaptive.PhaseTransfer.Exact.Factors.SeedBinary.solve_exact	ResidualAffinePhaseMaskSeparatorSolver	ResidualAffinePhaseMaskSeedBinary
+701	1173	1171	CanonicalResidual.PhaseJoin.AffineDenialFusion.PhaseCover.Adaptive.PhaseTransfer.Exact.Factors.SeedBinary.solve_exact	CanonicalResidual.PhaseJoin.AffineDenialFusion.PhaseCover.Adaptive.PhaseTransfer.Exact.Factors.PlaneWords.solve_exact	ResidualAffinePhaseMaskSeedBinary	ResidualAffinePhaseMaskPlaneSolver
+702	1174	1173	CanonicalResidual.PhaseJoin.AffineDenialFusion.PhaseCover.Adaptive.PhaseTransfer.Exact.Factors.PlaneWords.solve_exact	CanonicalResidual.PhaseJoin.AffineDenialFusion.PhaseCover.Adaptive.PhaseTransfer.Exact.Factors.RankOneClosure.solve_exact	ResidualAffinePhaseMaskPlaneSolver	ResidualAffinePhaseMaskRankOneClosure
+703	1175	1174	CanonicalResidual.PhaseJoin.AffineDenialFusion.PhaseCover.Adaptive.PhaseTransfer.Exact.Factors.RankOneClosure.solve_exact	CanonicalResidual.PhaseJoin.AffineDenialFusion.PhaseCover.Adaptive.PhaseTransfer.Exact.Factors.PairHalf.solve_exact	ResidualAffinePhaseMaskRankOneClosure	ResidualAffinePhaseMaskPairHalfSolver
+704	1176	1175	CanonicalResidual.PhaseJoin.AffineDenialFusion.PhaseCover.Adaptive.PhaseTransfer.Exact.Factors.PairHalf.fuse_exact	CanonicalResidual.PhaseJoin.AffineDenialFusion.PhaseCover.Adaptive.PhaseTransfer.Exact.Factors.PairHalf.Saturation.step_exact	ResidualAffinePhaseMaskPairHalfSolver	ResidualAffinePhaseMaskPairClosure
+705	1177	1176	CanonicalResidual.PhaseJoin.AffineDenialFusion.PhaseCover.Adaptive.PhaseTransfer.Exact.Factors.PairHalf.Saturation.Fixed	CanonicalResidual.PhaseJoin.AffineDenialFusion.PhaseCover.Adaptive.PhaseTransfer.Exact.Factors.ImplicationAbsorption.Controls.masks_pair_fixed	ResidualAffinePhaseMaskPairClosure	ResidualAffinePhaseMaskImplicationControls
+706	1178	1177	CanonicalResidual.PhaseJoin.AffineDenialFusion.PhaseCover.Adaptive.PhaseTransfer.Exact.Factors.ImplicationAbsorption.solve_exact	CanonicalResidual.PhaseJoin.AffineDenialFusion.PhaseCover.Adaptive.PhaseTransfer.Exact.Factors.MinimumClause.solve_exact	ResidualAffinePhaseMaskImplicationAbsorption	ResidualAffinePhaseMaskMinimumClause
+707	1179	1178	CanonicalResidual.PhaseJoin.AffineDenialFusion.PhaseCover.Adaptive.PhaseTransfer.Exact.Factors.MinimumClause.trim_none_iff	CanonicalResidual.PhaseJoin.AffineDenialFusion.PhaseCover.Adaptive.PhaseTransfer.Exact.Factors.Feedback.minimal_fixed	ResidualAffinePhaseMaskMinimumClause	ResidualAffinePhaseMaskFeedbackShape
+708	1180	1179	CanonicalResidual.PhaseJoin.AffineDenialFusion.PhaseCover.Adaptive.PhaseTransfer.Exact.Factors.Feedback.step_fixed	CanonicalResidual.PhaseJoin.AffineDenialFusion.PhaseCover.Adaptive.PhaseTransfer.Exact.Factors.Quartet.Triangle.prior_fixed	ResidualAffinePhaseMaskFeedback	ResidualAffinePhaseMaskQuartetTriangle
+709	1181	1180	CanonicalResidual.PhaseJoin.AffineDenialFusion.PhaseCover.Adaptive.PhaseTransfer.Exact.Factors.Quartet.solve_exact	CanonicalResidual.PhaseJoin.AffineDenialFusion.PhaseCover.Adaptive.PhaseTransfer.Exact.Factors.Pentad.solve_exact	ResidualAffinePhaseMaskQuartetScan	ResidualAffinePhaseMaskPentadScan
+710	1182	1181	CanonicalResidual.PhaseJoin.AffineDenialFusion.PhaseCover.Adaptive.PhaseTransfer.Exact.Factors.Pentad.solve_exact	CanonicalResidual.PhaseJoin.AffineDenialFusion.PhaseCover.Adaptive.PhaseTransfer.Exact.Factors.Crossing.solve_exact	ResidualAffinePhaseMaskPentadScan	ResidualAffinePhaseMaskCrossingScan
+711	1183	1182	CanonicalResidual.PhaseJoin.AffineDenialFusion.PhaseCover.Adaptive.PhaseTransfer.Exact.Factors.Crossing.solve_exact	CanonicalResidual.PhaseJoin.AffineDenialFusion.PhaseCover.Adaptive.PhaseTransfer.Exact.Factors.DenialAntichain.solve_exact	ResidualAffinePhaseMaskCrossingScan	ResidualAffinePhaseMaskDenialAntichainSolve
+712	1184	1183	CanonicalResidual.PhaseJoin.AffineDenialFusion.PhaseCover.Adaptive.PhaseTransfer.Exact.Factors.DenialAntichain.solve_exact	CanonicalResidual.PhaseJoin.AffineDenialFusion.PhaseCover.Adaptive.PhaseTransfer.Exact.Factors.CollectiveDenial.solve_exact	ResidualAffinePhaseMaskDenialAntichainSolve	ResidualAffinePhaseMaskCollectiveDenialSolve
+713	1185	1184	CanonicalResidual.PhaseJoin.AffineDenialFusion.PhaseCover.Adaptive.PhaseTransfer.Exact.Factors.CollectiveDenial.removable_exact	CanonicalResidual.PhaseJoin.AffineDenialFusion.PhaseCover.Adaptive.PhaseTransfer.Exact.Factors.ThreeDenial.removable_sound	ResidualAffinePhaseMaskCollectiveDenialSweep	ResidualAffinePhaseMaskThreeDenialSolve
+714	1186	1185	CanonicalResidual.PhaseJoin.AffineDenialFusion.PhaseCover.Adaptive.PhaseTransfer.Exact.Factors.ThreeDenial.solve_exact	CanonicalResidual.PhaseJoin.AffineDenialFusion.PhaseCover.Adaptive.PhaseTransfer.Exact.Factors.FourDenial.solve_exact	ResidualAffinePhaseMaskThreeDenialSolve	ResidualAffinePhaseMaskFourDenialSolve
+715	1187	1186	CanonicalResidual.PhaseJoin.AffineDenialFusion.PhaseCover.Adaptive.PhaseTransfer.Exact.Factors.FourDenial.solve_exact	CanonicalResidual.PhaseJoin.AffineDenialFusion.PhaseCover.Adaptive.PhaseTransfer.Exact.Factors.SharedCoverMass.solve_exact	ResidualAffinePhaseMaskFourDenialSolve	ResidualAffinePhaseMaskSharedCoverSolve
+716	1188	1187	CanonicalResidual.PhaseJoin.AffineDenialFusion.PhaseCover.Adaptive.PhaseTransfer.Exact.Factors.SharedCoverMass.solve_exact	CanonicalResidual.PhaseJoin.AffineDenialFusion.PhaseCover.Adaptive.PhaseTransfer.Exact.Factors.SignedCoverStream.solve_exact	ResidualAffinePhaseMaskSharedCoverSolve	ResidualAffinePhaseMaskSignedCoverNative
+717	1189	1188	CanonicalResidual.PhaseJoin.AffineDenialFusion.PhaseCover.Adaptive.PhaseTransfer.Exact.Factors.SignedCoverStream.solve_exact	CanonicalResidual.PhaseJoin.AffineDenialFusion.PhaseCover.Adaptive.PhaseTransfer.Exact.Factors.SignedCoverStream.Parallel.solve_exact	ResidualAffinePhaseMaskSignedCoverNative	ResidualAffinePhaseMaskSignedParallelNative
+718	1190	1189	CanonicalResidual.PhaseJoin.AffineDenialFusion.PhaseCover.Adaptive.PhaseTransfer.Exact.Factors.SignedCoverStream.Parallel.solve_exact	CanonicalResidual.PhaseJoin.AffineDenialFusion.PhaseCover.Adaptive.PhaseTransfer.Exact.Factors.SignedCoverStream.Gram.solve_exact	ResidualAffinePhaseMaskSignedParallelNative	ResidualAffinePhaseMaskSignedGramNative
+719	1191	1190	CanonicalResidual.PhaseJoin.AffineDenialFusion.PhaseCover.Adaptive.PhaseTransfer.Exact.Factors.SignedCoverStream.Gram.solve_exact	CanonicalResidual.PhaseJoin.AffineDenialFusion.PhaseCover.Adaptive.PhaseTransfer.Exact.Factors.SignedCoverStream.Gram.Support.solve_exact	ResidualAffinePhaseMaskSignedGramNative	ResidualAffinePhaseMaskGramHullRun
+720	1192	1191	CanonicalResidual.PhaseJoin.AffineDenialFusion.PhaseCover.Adaptive.PhaseTransfer.Exact.Factors.SignedCoverStream.Gram.Support.solve_exact	CanonicalResidual.PhaseJoin.AffineDenialFusion.PhaseCover.Adaptive.PhaseTransfer.Exact.Factors.SignedCoverStream.Gram.Difference.solve_exact	ResidualAffinePhaseMaskGramHullRun	ResidualAffinePhaseMaskGramDifferenceRun
+721	1193	1192	CanonicalResidual.PhaseJoin.AffineDenialFusion.PhaseCover.Adaptive.PhaseTransfer.Exact.Factors.SignedCoverStream.Gram.Difference.alternating_barrier	CanonicalResidual.PhaseJoin.AffineDenialFusion.PhaseCover.Adaptive.PhaseTransfer.Exact.Factors.SignedCoverStream.Gram.Difference.Alternation.equal_stalls	ResidualAffinePhaseMaskGramDifferenceBarrier	ResidualAffinePhaseMaskGramAlternation
+722	1194	1193	CanonicalResidual.PhaseJoin.AffineDenialFusion.PhaseCover.Adaptive.PhaseTransfer.Exact.Factors.SignedCoverStream.Gram.Difference.Alternation.recover_exact	CanonicalResidual.PhaseJoin.AffineDenialFusion.PhaseCover.Adaptive.PhaseTransfer.Exact.Factors.SignedCoverStream.Gram.Difference.Alternation.bounded_requires_prefixes	ResidualAffinePhaseMaskGramAlternationBound	ResidualAffinePhaseMaskGramAlternationRun
+723	1195	1194	CanonicalResidual.PhaseJoin.AffineDenialFusion.PhaseCover.Adaptive.PhaseTransfer.Exact.Factors.SignedCoverStream.Gram.Difference.Alternation.solve_exact	CanonicalResidual.PhaseJoin.AffineDenialFusion.PhaseCover.Adaptive.PhaseTransfer.Exact.Factors.SignedCoverStream.Gram.Difference.Alternation.Closure.solve_exact	ResidualAffinePhaseMaskGramAlternationRunNative	ResidualAffinePhaseMaskGramAlternationClosureNative
+724	1196	1195	CanonicalResidual.PhaseJoin.AffineDenialFusion.PhaseCover.Adaptive.PhaseTransfer.Exact.Factors.SignedCoverStream.Gram.Difference.Alternation.OrderBarrier.triangle_exact	CanonicalResidual.PhaseJoin.AffineDenialFusion.PhaseCover.Adaptive.PhaseTransfer.Exact.Factors.SignedCoverStream.Gram.Difference.Alternation.Implication.Controls.triangle_learned_exact	ResidualAffinePhaseMaskGramAlternationOrderBarrier	ResidualAffinePhaseMaskGramAlternationImplicationControls
+725	1197	1196	CanonicalResidual.PhaseJoin.AffineDenialFusion.PhaseCover.Adaptive.PhaseTransfer.Exact.Factors.SignedCoverStream.Gram.Difference.Alternation.Implication.solve_exact	CanonicalResidual.PhaseJoin.AffineDenialFusion.PhaseCover.Adaptive.PhaseTransfer.Exact.Factors.SignedCoverStream.Gram.Difference.Alternation.Guarded.solve_exact	ResidualAffinePhaseMaskGramAlternationImplicationNative	ResidualAffinePhaseMaskGramAlternationGuardedNative
+726	1198	1197	CanonicalResidual.PhaseJoin.AffineDenialFusion.PhaseCover.Adaptive.PhaseTransfer.Exact.Factors.SignedCoverStream.Gram.Difference.Alternation.Guarded.solve_exact	CanonicalResidual.PhaseJoin.AffineDenialFusion.PhaseCover.Adaptive.PhaseTransfer.Exact.Factors.SignedCoverStream.Gram.Difference.Alternation.Guarded.Envelope.solve_exact	ResidualAffinePhaseMaskGramAlternationGuardedNative	ResidualAffinePhaseMaskGramAlternationGuardedEnvelopeNative
+727	1199	1198	CanonicalResidual.PhaseJoin.AffineDenialFusion.PhaseCover.Adaptive.PhaseTransfer.Exact.Factors.SignedCoverStream.Gram.Difference.Alternation.Guarded.Envelope.solve_exact	CanonicalResidual.PhaseJoin.AffineDenialFusion.PhaseCover.Adaptive.PhaseTransfer.Exact.Factors.SignedCoverStream.Gram.Difference.Alternation.Guarded.PairEnvelope.solve_exact	ResidualAffinePhaseMaskGramAlternationGuardedEnvelopeNative	ResidualAffinePhaseMaskGramAlternationGuardedPairEnvelopeNative
+728	1200	1199	CanonicalResidual.PhaseJoin.AffineDenialFusion.PhaseCover.Adaptive.PhaseTransfer.Exact.Factors.SignedCoverStream.Gram.Difference.Alternation.Guarded.PairEnvelope.cell	CanonicalResidual.PhaseJoin.AffineDenialFusion.PhaseCover.Adaptive.PhaseTransfer.Exact.Factors.SignedCoverStream.Gram.Difference.Alternation.Guarded.Boundary.Paths.SwitchPaths.boundary_exact	ResidualAffinePhaseMaskGramAlternationGuardedPairEnvelope	ResidualAffinePhaseMaskGramAlternationGuardedBoundaryPaths
+729	1201	1200	CanonicalResidual.PhaseJoin.AffineDenialFusion.PhaseCover.Adaptive.PhaseTransfer.Exact.Factors.SignedCoverStream.Gram.Difference.Alternation.Guarded.Boundary.table	CanonicalResidual.PhaseJoin.AffineDenialFusion.PhaseCover.Adaptive.PhaseTransfer.Exact.Factors.SignedCoverStream.Gram.Difference.Alternation.Guarded.Boundary.Cover.envelope_poly	ResidualAffinePhaseMaskGramAlternationGuardedBoundary	ResidualAffineBoundaryCoverNative
+730	1202	1201	CanonicalResidual.PhaseJoin.AffineDenialFusion.PhaseCover.Adaptive.PhaseTransfer.Exact.Factors.SignedCoverStream.Gram.Difference.Alternation.Guarded.Boundary.Cover.check_exact	CanonicalResidual.PhaseJoin.AffineDenialFusion.PhaseCover.Adaptive.PhaseTransfer.Exact.Factors.SignedCoverStream.Gram.Difference.Alternation.Guarded.Boundary.Cover.Raw.summary_exact	ResidualAffineBoundaryCover	ResidualAffineBoundaryCoverRaw
+731	1203	1202	CanonicalResidual.PhaseJoin.AffineDenialFusion.PhaseCover.Adaptive.PhaseTransfer.Exact.Factors.SignedCoverStream.Gram.Difference.Alternation.Guarded.Boundary.Cover.Raw.summary_exact	CanonicalResidual.PhaseJoin.AffineDenialFusion.PhaseCover.Adaptive.PhaseTransfer.Exact.Factors.SignedCoverStream.Gram.Difference.Alternation.Guarded.Boundary.Cover.Raw.Discovery.Partial.collect_exact	ResidualAffineBoundaryCoverRaw	ResidualAffineBoundaryPartial
+732	1204	1203	CanonicalResidual.PhaseJoin.AffineDenialFusion.PhaseCover.Adaptive.PhaseTransfer.Exact.Factors.SignedCoverStream.Gram.Difference.Alternation.Guarded.Boundary.Cover.Raw.Discovery.Partial.finishOne_exact	CanonicalResidual.PhaseJoin.AffineDenialFusion.PhaseCover.Adaptive.PhaseTransfer.Exact.Factors.SignedCoverStream.Gram.Difference.Alternation.Guarded.Boundary.Cover.Raw.Discovery.Partial.Syndrome.checkLocal_exact	ResidualAffineBoundaryPartialSolver	ResidualAffineBoundarySyndromeRun
+733	1205	1204	CanonicalResidual.PhaseJoin.AffineDenialFusion.PhaseCover.Adaptive.PhaseTransfer.Exact.Factors.SignedCoverStream.Gram.Difference.Alternation.Guarded.Boundary.Cover.Raw.Discovery.Partial.Syndrome.inspect_exact	CanonicalResidual.PhaseJoin.AffineDenialFusion.PhaseCover.Adaptive.PhaseTransfer.Exact.Factors.SignedCoverStream.Gram.Difference.Alternation.Guarded.Boundary.Cover.Raw.Discovery.Partial.Syndrome.Repair.tryDirect_exact	ResidualAffineBoundarySyndromeRun	ResidualAffineBoundarySyndromeRepair
+734	1206	1205	CanonicalResidual.PhaseJoin.AffineDenialFusion.PhaseCover.Adaptive.PhaseTransfer.Exact.Factors.SignedCoverStream.Gram.Difference.Alternation.Guarded.Boundary.Cover.Raw.Discovery.Partial.Syndrome.Repair.solveCNF_exact	CanonicalResidual.PhaseJoin.AffineDenialFusion.PhaseCover.Adaptive.PhaseTransfer.Exact.Factors.SignedCoverStream.Gram.Difference.Alternation.Guarded.Boundary.Cover.Raw.Discovery.Partial.Syndrome.Repair.Charts.solveCNF_exact	ResidualAffineBoundarySyndromeRepairNative	ResidualAffineBoundarySyndromeChartsNative
+735	1207	1206	CanonicalResidual.PhaseJoin.AffineDenialFusion.PhaseCover.Adaptive.PhaseTransfer.Exact.Factors.SignedCoverStream.Gram.Difference.Alternation.Guarded.Boundary.Cover.Raw.Discovery.Partial.Syndrome.Repair.Charts.solveCNF_exact	CanonicalResidual.PhaseJoin.AffineDenialFusion.PhaseCover.Adaptive.PhaseTransfer.Exact.Factors.SignedCoverStream.Gram.Difference.Alternation.Guarded.Boundary.Cover.Raw.Discovery.Partial.Syndrome.Repair.Charts.Prune.solveCNF_exact	ResidualAffineBoundarySyndromeChartsNative	ResidualAffineBoundarySyndromeChartCoverNative
+736	1208	1207	CanonicalResidual.PhaseJoin.AffineDenialFusion.PhaseCover.Adaptive.PhaseTransfer.Exact.Factors.SignedCoverStream.Gram.Difference.Alternation.Guarded.Boundary.Cover.Raw.Discovery.Partial.Syndrome.Repair.Charts.Prune.solveCNF_exact	CanonicalResidual.PhaseJoin.AffineDenialFusion.PhaseCover.Adaptive.PhaseTransfer.Exact.Factors.SignedCoverStream.Gram.Difference.Alternation.Guarded.Boundary.Cover.Raw.Discovery.Partial.Syndrome.Repair.Charts.Prune.Normalize.solveCNF_exact	ResidualAffineBoundarySyndromeChartCoverNative	ResidualAffineBoundarySyndromeChartNormalizeNative
+737	1209	1208	CanonicalResidual.PhaseJoin.AffineDenialFusion.PhaseCover.Adaptive.PhaseTransfer.Exact.Factors.SignedCoverStream.Gram.Difference.Alternation.Guarded.Boundary.Cover.Raw.Discovery.Partial.Syndrome.Repair.Charts.Prune.Normalize.solveCNF_exact	CanonicalResidual.PhaseJoin.AffineDenialFusion.PhaseCover.Adaptive.PhaseTransfer.Exact.Factors.SignedCoverStream.Gram.Difference.Alternation.Guarded.Boundary.Cover.Raw.Discovery.Partial.Syndrome.Repair.Charts.Prune.Normalize.Fusion.solveCNF_exact	ResidualAffineBoundarySyndromeChartNormalizeNative	ResidualAffineBoundarySyndromeChartFusionBridge
+738	1211	1209	CanonicalResidual.PhaseJoin.AffineDenialFusion.PhaseCover.Adaptive.PhaseTransfer.Exact.Factors.SignedCoverStream.Gram.Difference.Alternation.Guarded.Boundary.Cover.Raw.Discovery.Partial.Syndrome.Repair.Charts.Prune.Normalize.Fusion.solveCNF_exact	CanonicalResidual.PhaseJoin.AffineDenialFusion.PhaseCover.Adaptive.PhaseTransfer.Exact.Factors.SignedCoverStream.Gram.Difference.Alternation.Guarded.Boundary.Cover.Raw.Discovery.Partial.Syndrome.Repair.Charts.Prune.Normalize.Fusion.GuardReach.solveCNF_retains	ResidualAffineBoundarySyndromeChartFusionBridge	ResidualAffineBoundarySyndromeGuardReachNative
+739	1212	1211	CanonicalResidual.PhaseJoin.AffineDenialFusion.PhaseCover.Adaptive.PhaseTransfer.Exact.Factors.SignedCoverStream.Gram.Difference.Alternation.Guarded.Boundary.Cover.Raw.Discovery.Partial.Syndrome.Repair.Charts.Prune.Normalize.Fusion.GuardReach.decode_exact	CanonicalResidual.PhaseJoin.GuardPathProjection.project_exact	ResidualAffineBoundarySyndromeGuardReachParser	ResidualAffineBoundarySyndromeGuardPathProjectionRun
+740	1213	1212	CanonicalResidual.PhaseJoin.GuardPathProjection.summarize_exact	CanonicalResidual.PhaseJoin.GuardPathProjection.Factors.blocks_sound	ResidualAffineBoundarySyndromeGuardPathProjectionRun	ResidualAffineBoundarySyndromeGuardPathFactorsRun
+741	1214	1213	CanonicalResidual.PhaseJoin.GuardPathProjection.Factors.solveCuts_exact	CanonicalResidual.PhaseJoin.GuardPathProjection.Propagation.reduced_exact	ResidualAffineBoundarySyndromeGuardPathFactorsRun	ResidualAffineBoundarySyndromeGuardPathPropagationRun
+742	1215	1214	CanonicalResidual.PhaseJoin.GuardPathProjection.Propagation.HasModel	CanonicalResidual.PhaseJoin.GuardPathProjection.BypassPairs.solveGraph_exact	ResidualAffineBoundarySyndromeGuardPathPropagationRun	ResidualAffineBoundarySyndromeGuardPathBypassPairsRun
+743	1216	1215	CanonicalResidual.PhaseJoin.GuardPathProjection.BypassPairs.solveReduced_exact	CanonicalResidual.PhaseJoin.GuardPathProjection.BypassRegions.solveGraph_exact	ResidualAffineBoundarySyndromeGuardPathBypassPairsRun	ResidualAffineBoundarySyndromeGuardPathBypassRegionsRun
+744	1217	1216	CanonicalResidual.PhaseJoin.GuardPathProjection.BypassRegions.solveCNF_exact	CanonicalResidual.PhaseJoin.GuardPathProjection.OneMiddle.solveCNF_exact	ResidualAffineBoundarySyndromeGuardPathBypassRegionsNative	ResidualAffineBoundarySyndromeGuardPathOneMiddleNative
+745	1218	1217	CanonicalResidual.PhaseJoin.GuardPathProjection.OneMiddle.partition_exact	CanonicalResidual.PhaseJoin.GuardPathProjection.ChoiceComponents.solveReduced_exact	ResidualAffineBoundarySyndromeGuardPathOneMiddleSolver	ResidualAffineBoundarySyndromeGuardPathChoiceComponentsSolver
+746	1219	1218	CanonicalResidual.PhaseJoin.GuardPathProjection.ChoiceComponents.run_exact	CanonicalResidual.PhaseJoin.GuardPathProjection.ChoiceDominance.run_exact	ResidualAffineBoundarySyndromeGuardPathChoiceComponentsRun	ResidualAffineBoundarySyndromeGuardPathChoiceDominance
+747	1220	1219	CanonicalResidual.PhaseJoin.GuardPathProjection.ChoiceDominance.solveCNF_exact	CanonicalResidual.PhaseJoin.GuardPathProjection.ChoiceFusion.solveCNF_exact	ResidualAffineBoundarySyndromeGuardPathChoiceDominanceNative	ResidualAffineBoundarySyndromeGuardPathChoiceFusionNative
+748	1221	1220	CanonicalResidual.PhaseJoin.GuardPathProjection.ChoiceFusion.solveCNF_exact	CanonicalResidual.PhaseJoin.GuardPathProjection.ChoicePairProjection.solveCNF_exact	ResidualAffineBoundarySyndromeGuardPathChoiceFusionNative	ResidualAffineBoundarySyndromeGuardPathChoicePairProjectionNative
+749	1222	1221	CanonicalResidual.PhaseJoin.GuardPathProjection.ChoicePairProjection.solveCNF_exact	CanonicalResidual.PhaseJoin.GuardPathProjection.ChoiceCoherent.solveCNF_exact	ResidualAffineBoundarySyndromeGuardPathChoicePairProjectionNative	ResidualAffineBoundarySyndromeGuardPathChoiceCoherentNative
+750	1223	1222	CanonicalResidual.PhaseJoin.GuardPathProjection.ChoiceCoherent.hunt_sound	CanonicalResidual.PhaseJoin.GuardPathProjection.ChoiceEndpointCover.hunt_exact_of_capacity	ResidualAffineBoundarySyndromeGuardPathChoiceCoherent	ResidualAffineBoundarySyndromeGuardPathChoiceEndpointCover
+751	1224	1223	CanonicalResidual.PhaseJoin.GuardPathProjection.ChoiceEndpointCover.hunt_four_exact	CanonicalResidual.PhaseJoin.GuardPathProjection.ChoiceColourFrame.pairs_refused	ResidualAffineBoundarySyndromeGuardPathChoiceEndpointCover	ResidualAffineBoundarySyndromeGuardPathChoiceColourFixed
+752	1225	1224	CanonicalResidual.PhaseJoin.GuardPathProjection.ChoiceColourFrame.vertex	CanonicalResidual.PhaseJoin.GuardPathProjection.ChoiceColourFrame.Interface.prepared_projection_exact	ResidualAffineBoundarySyndromeGuardPathChoiceColourFrame	ResidualAffineBoundarySyndromeGuardPathChoiceColourInterfaceArity
+753	1226	1225	CanonicalResidual.PhaseJoin.GuardPathProjection.ChoiceColourFrame.Interface.open_iff	CanonicalResidual.PhaseJoin.GuardPathProjection.ChoiceColourFrame.Interface.Path.Comb.path_masks_exact	ResidualAffineBoundarySyndromeGuardPathChoiceColourInterface	ResidualAffineBoundarySyndromeGuardPathChoiceColourPathArity
+754	1227	1226	CanonicalResidual.PhaseJoin.GuardPathProjection.ChoiceColourFrame.Interface.Path.run_append	CanonicalResidual.PhaseJoin.GuardPathProjection.ChoiceColourFrame.Interface.Path.Symbolic.paired_scan	ResidualAffineBoundarySyndromeGuardPathChoiceColourPath	ResidualAffineBoundarySyndromeGuardPathChoiceColourPathSymbolic
+755	1228	1227	CanonicalResidual.PhaseJoin.GuardPathProjection.ChoiceColourFrame.Interface.Path.Symbolic.attempt_exact	CanonicalResidual.PhaseJoin.GuardPathProjection.ChoiceColourFrame.Interface.Path.Symbolic.Realization.checked_exact	ResidualAffineBoundarySyndromeGuardPathChoiceColourPathSymbolicShared	ResidualAffineBoundarySyndromeGuardPathChoiceColourPathGraphRaw
+756	1229	1228	CanonicalResidual.PhaseJoin.GuardPathProjection.ChoiceColourFrame.Interface.Path.Symbolic.Realization.checked_exact	CanonicalResidual.PhaseJoin.GuardPathProjection.ChoiceColourFrame.Interface.Path.Symbolic.Realization.Recovery.attempt_exact	ResidualAffineBoundarySyndromeGuardPathChoiceColourPathGraphRaw	ResidualAffineBoundarySyndromeGuardPathChoiceColourPathRecoverTracks
+757	1230	1229	CanonicalResidual.PhaseJoin.GuardPathProjection.ChoiceColourFrame.Interface.Path.Symbolic.Realization.Recovery.decodeBank_exact	CanonicalResidual.PhaseJoin.GuardPathProjection.ChoiceColourFrame.Interface.Path.Symbolic.Realization.Recovery.Unordered.bankAt_exact	ResidualAffineBoundarySyndromeGuardPathChoiceColourPathRecoverTracks	ResidualAffineBoundarySyndromeGuardPathChoiceColourPathUnorderedRecover
+758	1231	1230	CanonicalResidual.PhaseJoin.GuardPathProjection.ChoiceColourFrame.Interface.Path.Symbolic.Realization.Recovery.Unordered.candidates	CanonicalResidual.PhaseJoin.GuardPathProjection.ChoiceColourFrame.Interface.Path.Symbolic.Witness.attemptRaw_exact	ResidualAffineBoundarySyndromeGuardPathChoiceColourPathUnorderedRecover	ResidualAffineBoundarySyndromeGuardPathChoiceColourPathWitnessControls
+759	1232	1231	CanonicalResidual.PhaseJoin.GuardPathProjection.ChoiceColourFrame.Interface.Path.Symbolic.Witness.verified_exact	CanonicalResidual.PhaseJoin.GuardPathProjection.ChoiceColourFrame.Interface.Path.Symbolic.Witness.Exchange.certificate_sound	ResidualAffineBoundarySyndromeGuardPathChoiceColourPathWitnessSearch	ResidualAffineBoundarySyndromeGuardPathChoiceColourPathWitnessExchangeSearch
+760	1233	1232	CanonicalResidual.PhaseJoin.GuardPathProjection.ChoiceColourFrame.Interface.Path.Symbolic.Witness.Exchange.step	CanonicalResidual.PhaseJoin.GuardPathProjection.ChoiceColourFrame.Interface.Path.Symbolic.Witness.Exchange.Shortest.follow	ResidualAffineBoundarySyndromeGuardPathChoiceColourPathWitnessExchangeSearch	ResidualAffineBoundarySyndromeGuardPathChoiceColourPathWitnessExchangeShortest
+761	1234	1233	CanonicalResidual.PhaseJoin.GuardPathProjection.ChoiceColourFrame.Interface.Path.Symbolic.Witness.Exchange.Selection	CanonicalResidual.PhaseJoin.GuardPathProjection.ChoiceColourFrame.Interface.Path.Symbolic.Witness.Exchange.extractResidual_preserves	ResidualAffineBoundarySyndromeGuardPathChoiceColourPathWitnessExchangeFold	ResidualAffineBoundarySyndromeGuardPathChoiceColourPathWitnessExchangeDeficitNative
+762	1235	1234	CanonicalResidual.PhaseJoin.GuardPathProjection.ChoiceColourFrame.Interface.Path.Symbolic.Witness.Exchange.restrictRows_exact	CanonicalResidual.PhaseJoin.GuardPathProjection.ChoiceColourFrame.Interface.Path.Symbolic.Witness.Exchange.reduceAll_exact	ResidualAffineBoundarySyndromeGuardPathChoiceColourPathWitnessExchangeDeficitNative	ResidualAffineBoundarySyndromeGuardPathChoiceColourPathWitnessExchangeWhole
+763	1236	1235	CanonicalResidual.PhaseJoin.GuardPathProjection.ChoiceColourFrame.Interface.Path.Symbolic.Witness.Exchange.sweep_poly	CanonicalResidual.PhaseJoin.GuardPathProjection.ChoiceColourFrame.Interface.Path.Symbolic.Witness.Exchange.reduceFocused_poly	ResidualAffineBoundarySyndromeGuardPathChoiceColourPathWitnessExchangeWholeNative	ResidualAffineBoundarySyndromeGuardPathChoiceColourPathWitnessExchangeFocusNative
+764	1237	1236	CanonicalResidual.PhaseJoin.GuardPathProjection.ChoiceColourFrame.Interface.Path.Symbolic.Witness.Exchange.reduceCNFFocused_poly	CanonicalResidual.PhaseJoin.GuardPathProjection.ChoiceColourFrame.Interface.Path.Symbolic.Witness.Exchange.Fixed.fixedFlags_poly	ResidualAffineBoundarySyndromeGuardPathChoiceColourPathWitnessExchangeFocusNative	ResidualAffineBoundarySyndromeGuardPathChoiceColourPathWitnessExchangeFixedHardness
+765	1238	1237	CanonicalResidual.PhaseJoin.GuardPathProjection.ChoiceColourFrame.Interface.Path.Symbolic.Witness.Exchange.Fixed.ports	CanonicalResidual.PairProjection.OneBoundary.padded_auxiliaries_removed	ResidualAffineBoundarySyndromeGuardPathChoiceColourPathWitnessExchangeFixedPadding	ResidualPairOneBoundaryPadding
+766	1239	1238	CanonicalResidual.PairProjection.OneBoundary.pairs	CanonicalResidual.PairProjection.TwoBoundary.step_exact	ResidualPairOneBoundarySweep	ResidualPairTwoBoundarySweep
+767	1240	1239	CanonicalResidual.PairProjection.TwoBoundary.summaryOn_poly	CanonicalResidual.PairProjection.ThreeBoundary.summaryOn_poly	ResidualPairTwoBoundaryNative	ResidualPairThreeBoundaryNative
+768	1241	1240	CanonicalResidual.PairProjection.ThreeBoundary.summaryOn_poly	CanonicalResidual.PairProjection.FourBoundary.summaryOn_poly	ResidualPairThreeBoundaryNative	ResidualPairFourBoundaryNative
+769	1242	1241	CanonicalResidual.PairProjection.FourBoundary.solve_exact	CanonicalResidual.LiteralSelector.NAEMotif.solve_exact	ResidualPairFourBoundaryEntry	ResidualNAESelectorMotifEntry
+770	1243	1242	CanonicalResidual.LiteralSelector.NAEMotif.solve_exact	CanonicalResidual.LiteralSelector.NAEGuardQuotient.solve_exact	ResidualNAESelectorMotifEntry	ResidualNAEGuardQuotientNative
+771	1244	1243	CanonicalResidual.LiteralSelector.NAEGuardQuotient.solve_exact	CanonicalResidual.LiteralSelector.NAEGuardQuotient.Closure.solve_exact	ResidualNAEGuardQuotientNative	ResidualNAEGuardClosureRun
+772	1246	1244	CanonicalResidual.LiteralSelector.NAEGuardQuotient.Closure.solve_exact	CanonicalResidual.FourLiteralReturn.BinaryReturn.solve_exact	ResidualNAEGuardClosureRun	ResidualQuarticBinaryReturn
+773	1247	1246	CanonicalResidual.FourLiteralReturn.BinaryReturn.solve_exact	CanonicalResidual.FourLiteralReturn.BinaryReturn.UnitSimulation.unitSolve_extends	ResidualQuarticBinaryReturn	ResidualQuarticUnitSimulationEntry
+774	1248	1247	CanonicalResidual.FourLiteralReturn.BinaryReturn.UnitSimulation.unitReject_iff	CanonicalResidual.FourLiteralReturn.BinaryReturn.UnitSimulation.Resolution.unit_reject_covered	ResidualQuarticUnitSimulationEntry	ResidualQuarticUnitResolutionFeedback
+775	1249	1248	CanonicalResidual.FourLiteralReturn.BinaryReturn.UnitSimulation.Resolution.Controls.pigeonhole_width	CanonicalResidual.UnitCutWidth.fixed_cap_obstruction	ResidualQuarticUnitResolutionControls	ResidualUnitCutWidthPigeonhole
+776	1250	1249	CanonicalResidual.UnitCutWidth.pigeonhole_cut_barrier	CanonicalResidual.ChainMatching.Controls.pigeonhole_comparison	ResidualUnitCutWidthPigeonhole	ResidualChainMatchingControls
+777	1251	1250	CanonicalResidual.ChainMatching.solve_exact	CanonicalResidual.ChainMatching.Resources.solve_exact	ResidualChainMatchingNative	ResidualChainResourceMatchingNative
+778	1252	1251	CanonicalResidual.ChainMatching.Resources.reject_sound	CanonicalResidual.ChainMatching.Resources.Lifting.inspect_exact	ResidualChainResourceMatching	ResidualChainResourceLiftingNative
+779	1253	1252	CanonicalResidual.ChainMatching.Resources.Lifting.checked_poly	CanonicalResidual.ChainMatching.Resources.Lifting.Hardness.language_complete	ResidualChainResourceLiftingNative	ResidualChainResourceHardnessNative
+780	1254	1253	CanonicalResidual.ChainMatching.Resources.Lifting.Hardness.width_encode	CanonicalResidual.ChainMatching.Resources.Lifting.DemandTrim.fixed_hard	ResidualChainResourceHardness	ResidualChainResourceDemandTrimBarrier
+781	1255	1254	CanonicalResidual.ChainMatching.Resources.Lifting.DemandTrim.solve_exact	CanonicalResidual.ChainMatching.Resources.Lifting.BinaryDemand.solve_exact	ResidualChainResourceDemandTrimNative	ResidualChainResourceBinaryDemandNative
+782	1256	1255	CanonicalResidual.ChainMatching.Resources.Lifting.BinaryDemand.solve_exact	CanonicalResidual.ChainMatching.Resources.Lifting.LiveDemand.solve_exact	ResidualChainResourceBinaryDemandNative	ResidualChainResourceLiveDemandNative
+783	1257	1256	CanonicalResidual.ChainMatching.Resources.Lifting.LiveDemand.trimmed	CanonicalResidual.ChainMatching.Resources.Lifting.LiveDemand.Split.shapeCheck_exact	ResidualChainResourceLiveDemandNative	ResidualChainResourceLiveDemandSplitNative
+784	1258	1257	CanonicalResidual.ChainMatching.Resources.Lifting.LiveDemand.Split.split_row_iff	CanonicalResidual.ChainMatching.Resources.Lifting.TicketQuotient.site_live	ResidualChainResourceLiveDemandSplit	ResidualChainResourceTicketQuotient
+785	1259	1258	CanonicalResidual.ChainMatching.Resources.Lifting.TicketQuotient.inspect	CanonicalResidual.ChainMatching.Resources.Lifting.TicketQuotient.Barrier.declineCheck_exact	ResidualChainResourceTicketQuotientNative	ResidualChainResourceTicketQuotientBarrierNative
+786	1260	1259	CanonicalResidual.ChainMatching.Resources.Lifting.TicketQuotient.Barrier.raw	CanonicalResidual.ChainMatching.Resources.Lifting.TicketQuotient.AutarkyRecovery.padded_small	ResidualChainResourceTicketQuotientBarrierNative	ResidualChainResourceTicketQuotientAutarkyNative
+787	1261	1260	CanonicalResidual.ChainMatching.Resources.Lifting.TicketQuotient.AutarkyRecovery.closure_recovers_payload	CanonicalResidual.ChainMatching.Resources.Lifting.TicketQuotient.ParityGuards.reduced_exact	ResidualChainResourceTicketQuotientAutarky	ResidualChainResourceTicketParityGuardNative
+788	1262	1261	CanonicalResidual.ChainMatching.Resources.Lifting.TicketQuotient.ParityGuards.guarded_exact	CanonicalResidual.ChainMatching.Resources.Lifting.TicketQuotient.PivotProjection.guarded_small	ResidualChainResourceTicketParityGuards	ResidualChainResourceTicketPivotProjectionNative
+789	1263	1262	CanonicalResidual.SilentPivot.taut_iff	CanonicalResidual.CoveredPivot.pair_exact	ResidualSilentPivot	ResidualCoveredPivot
+790	1264	1263	CanonicalResidual.CoveredPivot.closure	CanonicalResidual.CoveredPivot.Linear.closure_fixed	ResidualCoveredPivotClosure	ResidualCoveredPivotLinear
+791	1265	1264	CanonicalResidual.CoveredPivot.Linear.exact_three	CanonicalResidual.ChainMatching.Resources.Lifting.TicketQuotient.PairErase.Controls.actual_pair_support	ResidualCoveredPivotLinear	ResidualChainResourceTicketPairEraseControls
+792	1266	1265	CanonicalResidual.ChainMatching.Resources.Lifting.TicketQuotient.PairErase.solve_exact	CanonicalResidual.ChainMatching.Resources.Lifting.TicketQuotient.PairCovered.solve_exact	ResidualChainResourceTicketPairErase	ResidualChainResourceTicketPairCoveredErase
+793	1267	1266	CanonicalResidual.PairCoveredErase.safe_iff_four	CanonicalResidual.PairEraseSemantic.coverage_declines_raw	ResidualPairCoveredErase	ResidualPairEraseSemanticHardness
+794	1419	1267	CanonicalResidual.PairEraseSemantic.emptyCube_unsat	CanonicalResidual.SemanticSupport.SplitPath.BinaryAutarky.BoundaryNecessity.Controls.same_supplied_region_opposite_boundary	ResidualPairEraseSemanticHardnessNative	ResidualSplitPathSeedBoundaryNecessityControls
+795	1420	1419	CanonicalResidual.SemanticSupport.SplitPath.BinaryAutarky.BoundaryNecessity.Controls.guardedPairs	CanonicalResidual.SemanticSupport.SplitPath.BinaryAutarky.BinaryDomain.Controls.same_support_can_keep_target	ResidualSplitPathSeedBoundaryNecessityControls	ResidualSplitPathBinaryDomainControls
+796	1421	1420	CanonicalResidual.SemanticSupport.SplitPath.BinaryAutarky.BinaryDomain.attempt_sound	CanonicalResidual.SemanticSupport.SplitPath.BinaryAutarky.BinaryDomain.ImplicationCover.attempt_sound	ResidualSplitPathBinaryDomain	ResidualSeedDomainImplicationCoverEntry
+797	1422	1421	CanonicalResidual.SemanticSupport.SplitPath.BinaryAutarky.BinaryDomain.ImplicationCover.attempt_sound	CanonicalResidual.SemanticSupport.SplitPath.BinaryAutarky.BinaryDomain.ClauseMinimum.attempt_sound	ResidualSeedDomainImplicationCoverEntry	ResidualSeedDomainClauseClosure
+798	1423	1422	CanonicalResidual.SemanticSupport.SplitPath.BinaryAutarky.BinaryDomain.ClauseMinimum.narrow_exact	CanonicalResidual.SemanticSupport.SplitPath.BinaryAutarky.BinaryDomain.TwoClauseConsequences.replace_exact	ResidualSeedDomainClauseClosure	ResidualTwoClauseBinaryConsequencesExact
+799	1424	1423	CanonicalResidual.SemanticSupport.SplitPath.BinaryAutarky.BinaryDomain.TwoClauseConsequences.denial_exact	CanonicalResidual.LinearTwoPinMinimum.SevenProbe.refutes_entails	ResidualTwoClauseBinaryConsequences	ResidualLinearSevenLearning
+800	1425	1424	CanonicalResidual.LinearTwoPinMinimum.SevenProbe.refutes_sound	CanonicalResidual.LinearTwoPinMinimum.SevenBinary.Controls.original_pins_impossible	ResidualLinearSevenProbe	ResidualLinearSevenBinaryControls
+801	1426	1425	CanonicalResidual.LinearTwoPinMinimum.SevenBinary.Controls.pins	CanonicalResidual.LinearTwoPinMinimum.SevenBinary.Anchors.Controls.eight_row_separation	ResidualLinearSevenBinaryControls	ResidualLinearSevenAnchoredControls
+802	1427	1426	CanonicalResidual.LinearTwoPinMinimum.SevenBinary.Anchors.unit_of_source	CanonicalResidual.LinearTwoPinMinimum.SevenBinary.Anchors.PairProbe.learned_pair_iff	ResidualLinearSevenAnchorGeometry	ResidualLinearAnchoredPairLearning
+803	1428	1427	CanonicalResidual.LinearTwoPinMinimum.SevenBinary.Anchors.PairProbe.blocked_exact	CanonicalResidual.LinearTwoPinMinimum.AnchoredChain.pairs_miss	ResidualLinearAnchoredPairCore	ResidualAnchoredChainCompression
+804	1429	1428	CanonicalResidual.LinearTwoPinMinimum.AnchoredChain.projected	CanonicalResidual.LinearTwoPinMinimum.ExactChain.witness_exact	ResidualAnchoredChainMinimum	ResidualAnchoredExactChain
+805	1430	1429	CanonicalResidual.LinearTwoPinMinimum.ExactChain.hardInput	CanonicalResidual.LinearTwoPinMinimum.ExactChain.hard_input_decides	ResidualAnchoredExactChainNative	ResidualAnchoredExactChainPackets
+806	1431	1430	CanonicalResidual.SignedPacket.decideNarrow_exact	CanonicalResidual.SignedPacket.Closure.solve_exact	ResidualSignedPacketNative	ResidualSignedPacketClosureNative
+807	1433	1431	CanonicalResidual.SignedPacket.Closure.solve_exact	CanonicalResidual.SilentPivot.Compact.extends_packet_closure	ResidualSignedPacketClosureNative	ResidualSilentPivotCompactNative
+808	1434	1433	CanonicalResidual.SilentPivot.Compact.compile_exact	CanonicalResidual.BinaryCoverProfile.scanDemands_exact	ResidualSilentPivotCompact	ResidualBinaryCoverProfile
+809	1435	1434	CanonicalResidual.BinaryCoverProfile.summary	CanonicalResidual.NAE.PairedPivot.fixed_combined	ResidualBinaryCoverProfileNative	ResidualPairedNAEProjectionBarrier
+810	1436	1435	CanonicalResidual.NAE.PairedPivot.Paired.sound	CanonicalResidual.NAE.FanoIndex.recovered_support	ResidualPairedNAEProjectionBarrier	ResidualFanoPairIndexRun
+811	1437	1436	CanonicalResidual.NAE.FanoIndex.solve_exact	CanonicalResidual.NAE.FanoIndex.Projection.solve_exact	ResidualFanoPairIndexRun	ResidualFanoExteriorProjectionNative
+812	1438	1437	CanonicalResidual.NAE.FanoIndex.Projection.solve_exact	CanonicalResidual.NAE.FanoIndex.Overlap.solve_exact	ResidualFanoExteriorProjectionNative	ResidualFanoOverlapNative
+813	1439	1438	CanonicalResidual.NAE.FanoIndex.Overlap.split_exact	CanonicalResidual.NAE.FanoIndex.Overlap.Components.replaceAll_exact	ResidualFanoOverlapProjection	ResidualFanoOverlapComponentProjection
+814	1440	1439	CanonicalResidual.NAE.FanoIndex.Overlap.Components.located_sound	CanonicalResidual.NAE.FanoIndex.Overlap.Components.Capacity.matched_fragments_exact	ResidualFanoOverlapComponents	ResidualFanoOverlapCapacity
+815	1441	1440	CanonicalResidual.NAE.FanoIndex.Overlap.Components.Capacity.solve	CanonicalResidual.NAE.FanoIndex.Overlap.Components.Phase.solve_binary	ResidualFanoOverlapCapacityNative	ResidualFanoOverlapPhaseNative
+816	1442	1441	CanonicalResidual.NAE.FanoIndex.Overlap.Components.Phase.decideSubstituted_exact	CanonicalResidual.NAE.FanoIndex.Overlap.Components.Phase.Feedback.solve_exact	ResidualFanoOverlapPhaseNative	ResidualFanoOverlapPhaseFeedbackNative
+817	1443	1442	CanonicalResidual.NAE.FanoIndex.Overlap.Components.Phase.Feedback.resolve_exact	CanonicalResidual.NAE.FanoIndex.Overlap.Components.Phase.Feedback.Cofactor.resolve_exact	ResidualFanoOverlapPhaseFeedbackSound	ResidualFanoOverlapPhaseCofactor
+818	1444	1443	CanonicalResidual.NAE.FanoIndex.Overlap.Components.Phase.Feedback.Cofactor.tested_sound	CanonicalResidual.NAE.FanoIndex.Overlap.Components.Phase.Feedback.Cofactor.Saturation.discover_sound	ResidualFanoOverlapPhaseCofactor	ResidualFanoOverlapPhaseCofactorSaturationSound
+819	1445	1444	CanonicalResidual.NAE.FanoIndex.Overlap.Components.Phase.Feedback.Cofactor.Saturation.solve_exact	CanonicalResidual.NAE.FanoIndex.Overlap.Components.Phase.OppositePair.decidePrepared_exact	ResidualFanoOverlapPhaseCofactorSaturationSound	ResidualFanoOverlapOppositePair
+820	1446	1445	CanonicalResidual.NAE.FanoIndex.Overlap.Components.Phase.OppositePair.replacement_exact	CanonicalResidual.NAE.FanoIndex.Overlap.Components.Phase.OppositePair.Closure.compile_exact	ResidualFanoOverlapOppositePair	ResidualFanoOverlapOppositePairClosureSound
+821	1447	1446	CanonicalResidual.NAE.FanoIndex.Overlap.Components.Phase.OppositePair.Closure.solve_exact	CanonicalResidual.NAE.FanoIndex.Overlap.Components.Phase.ScopedBinary.decidePrepared_exact	ResidualFanoOverlapOppositePairClosureSound	ResidualFanoOverlapScopedBinary
+822	1448	1447	CanonicalResidual.NAE.FanoIndex.Overlap.Components.Phase.ScopedBinary.solve_exact	CanonicalResidual.NAE.FanoIndex.Overlap.Components.Phase.EqualPair.decidePrepared_exact	ResidualFanoOverlapScopedBinary	ResidualFanoOverlapEqualPair
+823	1449	1448	CanonicalResidual.NAE.FanoIndex.Overlap.Components.Phase.EqualPair.solve_poly	CanonicalResidual.NAE.FanoIndex.Overlap.Components.Phase.EqualPair.Recovery.raw_family_polynomial_decision	ResidualFanoOverlapEqualPairNative	ResidualFanoOverlapEqualPairRawFamily
+824	1452	1449	CanonicalResidual.NAE.FanoIndex.Overlap.Components.Phase.EqualPair.Recovery.recover_encoded	CanonicalResidual.NAE.FanoIndex.Overlap.Components.Rectangle.original_ports	ResidualFanoOverlapEqualPairRecovery	ResidualFanoRectangleRaw
+825	1453	1452	CanonicalResidual.NAE.FanoIndex.Overlap.Components.Rectangle.solve_exact	CanonicalResidual.NAE.FanoIndex.Overlap.Components.Rectangle.Auto.run_preserves_core	ResidualFanoRectangleDecision	ResidualFanoRectangleAuto
+826	1454	1453	CanonicalResidual.NAE.FanoIndex.Overlap.Components.Rectangle.Auto.run_exact	CanonicalResidual.NAE.FanoIndex.Overlap.Components.Rectangle.Compose.run_exact	ResidualFanoRectangleAuto	ResidualFanoRectangleCompose
+827	1456	1454	CanonicalResidual.NAE.FanoIndex.Overlap.Components.Rectangle.Compose.local_exact	CanonicalResidual.NAE.FanoIndex.Overlap.Components.Rectangle.TwoPort.summary_exact	ResidualFanoRectangleCompose	ResidualFanoRectangleTwoPortSummary
+828	1457	1456	CanonicalResidual.NAE.FanoIndex.Overlap.Components.Rectangle.TwoPort.withPins	CanonicalResidual.NAE.FanoIndex.Overlap.Components.Rectangle.BinaryWiring.BinaryHeader.task_decided	ResidualFanoRectangleTwoPortSummary	ResidualFanoRectangleBinaryHeaderTasks
+829	1459	1457	CanonicalResidual.NAE.FanoIndex.Overlap.Components.Rectangle.BinaryWiring.BinaryHeader.shifted_sat	CanonicalResidual.NAE.FanoIndex.Overlap.Components.Rectangle.BinaryWiring.PairForest.solveWith_shifted_exact	ResidualFanoRectangleBinaryHeaderNative	ResidualFanoRectanglePairForest
+830	1460	1459	CanonicalResidual.NAE.FanoIndex.Overlap.Components.Rectangle.BinaryWiring.PairForest.solve_exact	CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.SignedNAE.solve_exact	ResidualFanoRectanglePairForestRank	ResidualCNFParityEliminationSupportCyclesNative
+831	1461	1460	CanonicalResidual.ParityElimination.WidthTwo.SupportForest.shapeCheck_exact	CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Separators.run_exact	ResidualCNFParityEliminationSupportForestNative	ResidualCNFParityEliminationSupportSeparators
+832	1462	1461	CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Separators.run_exact	CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Fundamental.run_exact	ResidualCNFParityEliminationSupportSeparators	ResidualCNFParityEliminationFundamentalCyclesNative
+833	1463	1462	CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Fundamental.path	CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Fundamental.Blocks.Wiring.incidence_exact	ResidualCNFParityEliminationFundamentalCycles	ResidualCNFParityEliminationFundamentalBlocksRecognizer
+834	1464	1463	CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Fundamental.Blocks.Wiring.checkOne	CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Contraction.Controls.original_same_block	ResidualCNFParityEliminationFundamentalBlocksRecognizer	ResidualCNFParityEliminationContractionControls
+835	1465	1464	CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Contraction.run_exact	CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Contraction.Incident.run_exact	ResidualCNFParityEliminationContractionNative	ResidualCNFParityEliminationIncidentContractionNative
+836	1466	1465	CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Contraction.Incident.run_exact	CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.ConditionalHull.run_exact	ResidualCNFParityEliminationIncidentContractionNative	ResidualCNFParityEliminationConditionalHullNative
+837	1467	1466	CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.ConditionalHull.run_exact	CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.ConditionalHull.Pair.run_exact	ResidualCNFParityEliminationConditionalHullNative	ResidualCNFParityEliminationConditionalHullPairNative
+838	1468	1467	CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.ConditionalHull.Pair.withPair_exact	CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.ConditionalHull.Pair.Stability.binary_fixed	ResidualCNFParityEliminationConditionalHullPair	ResidualCNFParityEliminationConditionalHullPairStability
+839	1469	1468	CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.ConditionalHull.Pair.Stability.TrianglePacking.pair_entry_open	CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Matching.Controls.previous_unanswered	ResidualCNFParityEliminationConditionalHullTrianglePackingLimit	ResidualCNFParityEliminationMatchingControls
+840	1470	1469	CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Matching.positiveCheck_exact	CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Matching.Hardness.emitted_ready	ResidualCNFParityEliminationMatching	ResidualCNFParityEliminationMatchingHardnessTriangles
+841	1471	1470	CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Matching.Hardness.emit_exact	CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Matching.Hardness.Bounded.exact_distinct_control	ResidualCNFParityEliminationMatchingHardness	ResidualCNFParityEliminationMatchingBounded
+842	1473	1471	CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Matching.Hardness.Bounded.guarded_sat	CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Matching.Hardness.Bounded.pathControl_matching_refusal_can_be_unsat	ResidualCNFParityEliminationMatchingBoundedGuard	ResidualCNFParityEliminationMatchingComponentHallControls
+843	1474	1473	CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Matching.Hardness.Bounded.runWithComponents_exact	CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Matching.Hardness.Bounded.ComponentDeficit.runWithDeficit_exact	ResidualCNFParityEliminationMatchingComponentHallNative	ResidualCNFParityEliminationMatchingDeficitNative
+844	1475	1474	CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Matching.Hardness.Bounded.ComponentDeficit.boundedImage_deficit_complete	CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Matching.Hardness.Bounded.ComponentDeficit.boundedImage_deficit_eq_source_rows	ResidualCNFParityEliminationMatchingDeficitSolver	ResidualCNFParityEliminationMatchingOccurrenceRank
+845	1476	1475	CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Matching.Hardness.Bounded.ComponentDeficit.MenuIndex	CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Matching.Hardness.Bounded.ComponentDeficit.conflict_signs_exact	ResidualCNFParityEliminationMatchingOccurrenceRows	ResidualCNFParityEliminationMatchingOccurrenceSelections
+846	1477	1476	CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Matching.Hardness.Bounded.ComponentDeficit.menu_model_iff	CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Matching.Hardness.Bounded.ComponentDeficit.SignedQuotient.reduce_exact	ResidualCNFParityEliminationMatchingOccurrenceSelections	ResidualCNFParityEliminationMatchingSignedQuotient
+847	1479	1477	CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Matching.Hardness.Bounded.ComponentDeficit.SignedQuotient.reduce_exact	CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Matching.Hardness.Bounded.ComponentDeficit.SignedQuotient.probeLearnedFrame_exact	ResidualCNFParityEliminationMatchingSignedQuotient	ResidualBinaryBankLearnedFrameNative
+848	1480	1479	CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Matching.Hardness.Bounded.ComponentDeficit.SignedQuotient.probeLearnedFrame_exact	CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Matching.Hardness.Bounded.ComponentDeficit.SignedQuotient.probeSharedFrame_exact	ResidualBinaryBankLearnedFrameNative	ResidualBinaryBankTernaryCacheNative
+849	1481	1480	CanonicalResidual.BinaryBankHull.LearnedFrame.TernaryPairs.sharedSolve_same	CanonicalResidual.BinaryBankHull.LearnedFrame.TernaryTriples.solve_sound	ResidualBinaryBankTernaryCacheDecision	ResidualBinaryBankTernaryTripleDecision
+850	1482	1481	CanonicalResidual.BinaryBankHull.LearnedFrame.TernaryTriples.solve_sound	CanonicalResidual.BinaryBankHull.LearnedFrame.ScopedDenial.solve_sound	ResidualBinaryBankTernaryTripleDecision	ResidualBinaryBankScopedDenialDecision
+851	1483	1482	CanonicalResidual.BinaryBankHull.LearnedFrame.ScopedDenial.solve_sound	CanonicalResidual.BinaryBankHull.LearnedFrame.ScopedDenial.Feedback.solve_sound	ResidualBinaryBankScopedDenialDecision	ResidualBinaryBankDenialFeedbackDecision
+852	1484	1483	CanonicalResidual.BinaryBankHull.LearnedFrame.ScopedDenial.Feedback.solve_sound	CanonicalResidual.BinaryBankHull.LearnedFrame.ScopedDenial.Affine.solve_sound	ResidualBinaryBankDenialFeedbackDecision	ResidualBinaryBankScopedAffineDecision
+853	1485	1484	CanonicalResidual.BinaryBankHull.LearnedFrame.ScopedDenial.Affine.solve_sound	CanonicalResidual.BinaryBankHull.LearnedFrame.ScopedDenial.Affine.Exchange.solve_sound	ResidualBinaryBankScopedAffineDecision	ResidualBinaryBankScopedExchangeFrame
+854	1486	1485	CanonicalResidual.BinaryBankHull.LearnedFrame.ScopedDenial.Affine.Exchange.solve_sound	CanonicalResidual.BinaryBankHull.LearnedFrame.ScopedDenial.Affine.Exchange.DemandRadius.solve_sound	ResidualBinaryBankScopedExchangeFrame	ResidualBinaryBankDemandRadiusFrame
+855	1487	1486	CanonicalResidual.BinaryBankHull.LearnedFrame.ScopedDenial.Affine.Exchange.DemandRadius.Job	CanonicalResidual.BinaryBankHull.LearnedFrame.ScopedDenial.Affine.Exchange.DemandRadius.Functional.probe_exact	ResidualBinaryBankDemandRadius	ResidualBinaryBankDemandRadiusFunctional
+856	1488	1487	CanonicalResidual.ProjectionWidth.ChoicePair.FunctionalContract.advance_exact	CanonicalResidual.ProjectionWidth.ChoicePair.TwoSupport.advance_exact	ResidualPhaseChoiceFunctionalContract	ResidualPhaseChoiceTwoSupport
+857	1489	1488	CanonicalResidual.ProjectionWidth.ChoicePair.TwoSupport.sweep_exact	CanonicalResidual.ProjectionWidth.ChoicePair.TripleExtension.follow_exact	ResidualPhaseChoiceTwoSupport	ResidualPhaseChoiceTripleExtension
+858	1490	1489	CanonicalResidual.ProjectionWidth.ChoicePair.TripleExtension.follow_exact	CanonicalResidual.ProjectionWidth.ChoicePair.MatchingPivot.follow_exact	ResidualPhaseChoiceTripleExtension	ResidualPhaseChoiceMatchingPivot
+859	1491	1490	CanonicalResidual.ProjectionWidth.ChoicePair.MatchingPivot.model_iff_pins	CanonicalResidual.ProjectionWidth.ChoicePair.MatchingComponents.separator_exact	ResidualPhaseChoiceMatchingPivot	ResidualPhaseChoiceMatchingComponents
+860	1492	1491	CanonicalResidual.ProjectionWidth.ChoicePair.MatchingComponents.follow_exact	CanonicalResidual.ProjectionWidth.ChoicePair.MatchingMessages.follow_exact	ResidualPhaseChoiceMatchingComponents	ResidualPhaseChoiceMatchingMessages
+861	1493	1492	CanonicalResidual.ProjectionWidth.ChoicePair.MatchingMessages.follow_exact	CanonicalResidual.ProjectionWidth.ChoicePair.MatchingFeedback.follow_exact	ResidualPhaseChoiceMatchingMessages	ResidualPhaseChoiceMatchingFeedback
+862	1494	1493	CanonicalResidual.ProjectionWidth.ChoicePair.MatchingFeedback.follow_exact	CanonicalResidual.ProjectionWidth.ChoicePair.MatchingPairFeedback.follow_exact	ResidualPhaseChoiceMatchingFeedback	ResidualPhaseChoiceMatchingPairFeedback
+863	1495	1494	CanonicalResidual.ProjectionWidth.ChoicePair.MatchingPairFeedback.follow_exact	CanonicalResidual.ProjectionWidth.ChoicePair.MatchingRelaxation.follow_exact	ResidualPhaseChoiceMatchingPairFeedback	ResidualPhaseChoiceMatchingRelaxation
+864	1496	1495	CanonicalResidual.ProjectionWidth.ChoicePair.MatchingRelaxation.refutes_sound	CanonicalResidual.ProjectionWidth.ChoicePair.MatchingRefutationStore.trial_sound	ResidualPhaseChoiceMatchingRelaxation	ResidualPhaseChoiceMatchingRefutationStore
+865	1497	1496	CanonicalResidual.ProjectionWidth.ChoicePair.MatchingRefutationStore.sweep_exact	CanonicalResidual.ProjectionWidth.ChoicePair.TernaryDenial.prepare_exact	ResidualPhaseChoiceMatchingRefutationStore	ResidualPhaseChoiceTernaryDenialDiscover
+866	1498	1497	CanonicalResidual.ProjectionWidth.ChoicePair.TernaryDenial.follow_exact	CanonicalResidual.ProjectionWidth.ChoicePair.TernaryDenial.Closure.follow_exact	ResidualPhaseChoiceTernaryDenialDiscover	ResidualPhaseChoiceTernaryDenialClosure
+867	1499	1498	CanonicalResidual.ProjectionWidth.ChoicePair.TernaryDenial.Closure.follow_exact	CanonicalResidual.ProjectionWidth.ChoicePair.TernaryDenial.JointClosure.follow_exact	ResidualPhaseChoiceTernaryDenialClosure	ResidualPhaseChoiceTernaryDenialJointClosure
+868	1500	1499	CanonicalResidual.ProjectionWidth.ChoicePair.TernaryDenial.JointClosure.follow_exact	CanonicalResidual.ProjectionWidth.ChoicePair.TernaryDenial.JointClosure.Absorption.follow_exact	ResidualPhaseChoiceTernaryDenialJointClosure	ResidualPhaseChoiceTernaryDenialPairAbsorption
+869	1501	1500	CanonicalResidual.ProjectionWidth.ChoicePair.TernaryDenial.JointClosure.Absorption.follow_exact	CanonicalResidual.ProjectionWidth.ChoicePair.TernaryDenial.JointClosure.Absorption.Factored.follow_exact	ResidualPhaseChoiceTernaryDenialPairAbsorption	ResidualPhaseChoiceTernaryDenialFactoredClosure
+870	1502	1501	CanonicalResidual.ProjectionWidth.ChoicePair.TernaryDenial.JointClosure.Absorption.Factored.run_exact	CanonicalResidual.ProjectionWidth.ChoicePair.TernaryDenial.JointClosure.Absorption.Factored.AnchoredEntry.run_exact	ResidualPhaseChoiceTernaryDenialFactoredClosure	ResidualBinaryBankDemandRadiusTernaryDenialAnchored
+871	1503	1502	CanonicalResidual.ProjectionWidth.ChoiceHelly.Anchored.finish_exact	CanonicalResidual.ProjectionWidth.ChoicePair.TernaryDenial.JointClosure.Absorption.Factored.CriticalEntry.follow_exact	ResidualPhaseChoiceHellyAnchored	ResidualBinaryBankDemandRadiusTernaryDenialCritical
+872	1504	1503	CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.finish_exact	CanonicalResidual.ProjectionWidth.ChoicePair.TernaryDenial.JointClosure.Absorption.Factored.ShortTailEntry.follow_exact	ResidualPhaseChoiceHellyCritical	ResidualBinaryBankDemandRadiusTernaryDenialShortTail
+873	1505	1504	CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.ShortTail.short_exact	CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.ShortTail.MaximalSupports.resolves_exact_when_small	ResidualPhaseChoiceHellyShortTail	ResidualPhaseChoiceHellyMaximalSupports
+874	1506	1505	CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.ShortTail.MaximalSupports.finish_exact	CanonicalResidual.BinaryBankHull.LearnedFrame.ScopedDenial.Affine.Exchange.DemandRadius.TernaryDenialNeighborhood.simplify_exact	ResidualPhaseChoiceHellyMaximalSupports	ResidualBinaryBankDemandRadiusTernaryDenialNeighborhood
+875	1507	1506	CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.ShortTail.Neighborhood.inspect_exact	CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.ShortTail.EdgeNeighborhood.inspect_wide_exact	ResidualPhaseChoiceHellyNeighborhood	ResidualPhaseChoiceHellyEdgeNeighborhood
+876	1508	1507	CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.ShortTail.EdgeNeighborhood.inspect_wide_exact	CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.ShortTail.ProductCoverage.inspect_wide_exact	ResidualPhaseChoiceHellyEdgeNeighborhood	ResidualPhaseChoiceHellyProduct
+877	1509	1508	CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.ShortTail.ProductCoverage.tagged	CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.ShortTail.ProductCoverage.Barrier.reduce_wide_bounds	ResidualPhaseChoiceHellyProduct	ResidualPhaseChoiceHellyProductWideBarrier
+878	1510	1509	CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.ShortTail.ProductCoverage.Barrier.reduce_wide_exact	CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.ShortTail.ProductCoverage.Barrier.Entry.entry_wide_exact	ResidualPhaseChoiceHellyProductWideBarrier	ResidualPhaseChoiceHellyProductEntryCoverage
+879	1511	1510	CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.ShortTail.ProductCoverage.Barrier.Entry.job_poly	CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.ShortTail.ProductCoverage.Barrier.DistinctEntry.job_poly	ResidualPhaseChoiceHellyProductEntryNative	ResidualPhaseChoiceHellyProductDistinctNative
+880	1516	1511	CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.ShortTail.ProductCoverage.Barrier.DistinctEntry.reduce_distinct_exact	CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.ShortTail.ProductCoverage.GlobalFailure.hard_image_exact	ResidualPhaseChoiceHellyProductDistinctCoverage	ResidualPhaseChoiceHellyProductGlobalFailure
+881	1517	1516	CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.ShortTail.ProductCoverage.GlobalFailure.witnesses	CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.ShortTail.ProductCoverage.GlobalFailure.Exterior.uncovered_exact	ResidualPhaseChoiceHellyProductGlobalFailure	ResidualPhaseChoiceHellyProductGlobalExterior
+882	1518	1517	CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.ShortTail.ProductCoverage.GlobalFailure.Exterior.variable_of_id	CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.ShortTail.ProductCoverage.GlobalFailure.Signed.blockers_old_sign	ResidualPhaseChoiceHellyProductGlobalExteriorImage	ResidualPhaseChoiceHellyProductGlobalSignedImage
+883	1519	1518	CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.ShortTail.ProductCoverage.GlobalFailure.Signed.distinct_signed_exact	CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.ShortTail.ProductCoverage.GlobalFailure.Signed.residual_exact	ResidualPhaseChoiceHellyProductGlobalSignedImage	ResidualPhaseChoiceHellyProductGlobalSignedPadding
+884	1520	1519	CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.ShortTail.ProductCoverage.GlobalFailure.Signed.residual_exact	CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.ShortTail.ProductCoverage.GlobalFailure.Signed.Trace.normalized_exact	ResidualPhaseChoiceHellyProductGlobalSignedPadding	ResidualPhaseChoiceHellyProductGlobalSignedTraceNative
+885	1521	1520	CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.ShortTail.ProductCoverage.GlobalFailure.Signed.Trace.origin_name_iff	CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.ShortTail.ProductCoverage.GlobalFailure.Signed.Trace.surviving_key	ResidualPhaseChoiceHellyProductGlobalSignedTrace	ResidualPhaseChoiceHellyProductGlobalSignedRoundtripScope
+886	1522	1521	CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.ShortTail.ProductCoverage.GlobalFailure.Signed.Trace.exact_three_roundtrip	CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.ShortTail.ProductCoverage.GlobalFailure.Signed.Trace.normalized_only_source	ResidualPhaseChoiceHellyProductGlobalSignedRoundtripExact	ResidualPhaseChoiceHellyProductGlobalSignedIncidenceTransfer
+887	1523	1522	CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.ShortTail.ProductCoverage.GlobalFailure.Signed.Trace.row_name	CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.ShortTail.ProductCoverage.GlobalFailure.Signed.Trace.linked_name	ResidualPhaseChoiceHellyProductGlobalSignedIncidenceTransfer	ResidualPhaseChoiceHellyProductGlobalSignedEarlyLink
+888	1524	1523	CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.ShortTail.ProductCoverage.GlobalFailure.Signed.Trace.early_residual_poly	CanonicalResidual.IncidenceSaturated.Ternary.source_step_poly	ResidualPhaseChoiceHellyProductGlobalSignedEarlyErase	ResidualIncidenceSaturatedTernary
+889	1525	1524	CanonicalResidual.FourCube.Ternary.summary_exact_on	CanonicalResidual.FourCube.Relative.relative_summary_exact	ResidualFourCubeTernary	ResidualFourCubeRelativeTernary
+890	1526	1525	CanonicalResidual.IncidenceSaturated.Relative.unpack	CanonicalResidual.IncidenceSaturated.Relative.Rounds.reduce_progress	ResidualIncidenceSaturatedRelative	ResidualIncidenceSaturatedRelativeScope
+891	1533	1526	CanonicalResidual.IncidenceSaturated.Relative.Rounds.source_sweep_poly	CanonicalResidual.WideAuxiliary.JointBoundary.UnateFour.PrivateSplits.source_step_poly	ResidualIncidenceSaturatedRelativeRoundsNative	ResidualJointBoundaryUnateFourPrivateNative
+892	1534	1533	CanonicalResidual.WideAuxiliary.JointBoundary.UnateFour.PrivateSplits.splice_exact	CanonicalResidual.WideAuxiliary.JointBoundary.UnateFour.PrivateSplits.PairScan.reduce_extend	ResidualJointBoundaryUnateFourPrivateEntry	ResidualJointBoundaryUnateFourPairScan
+893	1535	1534	CanonicalResidual.WideAuxiliary.JointBoundary.UnateFour.PrivateSplits.PairScan.Admissible	CanonicalResidual.WideAuxiliary.JointBoundary.UnateFour.PrivateSplits.PairScan.JointClosure.P_eq_NP_of_joint_fixed_core	ResidualJointBoundaryUnateFourPairCompleteness	ResidualJointBoundaryUnateFourJointClosureNative
+894	1536	1535	CanonicalResidual.WideAuxiliary.JointBoundary.UnateFour.PrivateSplits.PairScan.JointClosure.step	CanonicalResidual.WideAuxiliary.JointBoundary.UnateFour.PrivateSplits.PairScan.JointClosure.hard_image_joint_fixed	ResidualJointBoundaryUnateFourJointClosure	ResidualJointBoundaryUnateFourJointClosureHard
+895	1537	1536	CanonicalResidual.WideAuxiliary.JointBoundary.UnateFour.PrivateSplits.PairScan.JointClosure.dense_no_admissible	CanonicalResidual.ThreeAnchorCube.image_stalls_joint	ResidualJointBoundaryUnateFourJointClosureHard	ResidualThreeAnchorCubeBarrier
+896	1539	1537	CanonicalResidual.ThreeAnchorCube.image_size	CanonicalResidual.ThreeAnchorCube.recovers_all_attached_rows	ResidualThreeAnchorCubeBarrier	ResidualThreeAnchorCubePrivateWitness
+897	1540	1539	CanonicalResidual.SemanticSupport.PrivateWitness.attempt_exact	CanonicalResidual.SemanticSupport.PrivateWitness.Phases.attempt_exact	ResidualSemanticSupportPrivateWitnessNative	ResidualSemanticSupportPrivateWitnessPhaseEntryNative
+898	1541	1540	CanonicalResidual.SemanticSupport.PrivateWitness.Phases.attempt_exact	CanonicalResidual.SemanticSupport.PrivateWitness.Phases.Large.attempt_exact	ResidualSemanticSupportPrivateWitnessPhaseEntryNative	ResidualSemanticSupportPrivateWitnessLargeAttempt
+899	1542	1541	CanonicalResidual.SemanticSupport.PrivateWitness.Phases.Large.exact_writeBack_of_cache	CanonicalResidual.SemanticSupport.PrivateWitness.Phases.Factored.reduce_exact	ResidualSemanticSupportPrivateWitnessLargeExact	ResidualSemanticSupportPrivateWitnessFactoredEntry
+900	1543	1542	CanonicalResidual.SemanticSupport.PrivateWitness.Phases.Factored.attempt_exact	CanonicalResidual.SemanticSupport.PrivateWitness.Phases.Connector.attempt_exact	ResidualSemanticSupportPrivateWitnessFactoredEntry	ResidualSemanticSupportPrivateWitnessConnectorNative
+901	1544	1543	CanonicalResidual.SemanticSupport.PrivateWitness.Phases.Connector.attempt_exact	CanonicalResidual.SemanticSupport.PrivateWitness.Phases.Connector.Join.attempt_preserves	ResidualSemanticSupportPrivateWitnessConnectorNative	ResidualSemanticSupportPrivateWitnessConnectorJoinEntry
+902	1545	1544	CanonicalResidual.SemanticSupport.PrivateWitness.Phases.Connector.Join.from_cnf_exact	CanonicalResidual.SemanticSupport.PrivateWitness.Phases.Connector.Join.Sparse.raw_exact	ResidualSemanticSupportPrivateWitnessConnectorJoinEntry	ResidualSemanticSupportPrivateWitnessSparseFusionNative
+903	1546	1545	CanonicalResidual.SemanticSupport.PrivateWitness.Phases.Connector.Join.Sparse.attempt_exact	CanonicalResidual.SemanticSupport.PrivateWitness.Phases.Connector.Join.Sparse.Peak.attempt_preserves	ResidualSemanticSupportPrivateWitnessSparseFusionNative	ResidualSemanticSupportPrivateWitnessFusionPeakNative
+904	1547	1546	CanonicalResidual.SemanticSupport.PrivateWitness.Phases.Connector.Join.Sparse.Peak.attempt_exact	CanonicalResidual.SemanticSupport.PrivateWitness.Phases.Connector.Join.Sparse.Peak.Permutation.attempt_preserves	ResidualSemanticSupportPrivateWitnessFusionPeakNative	ResidualSemanticSupportPrivateWitnessFusionPermutationNative
+905	1549	1547	CanonicalResidual.SemanticSupport.PrivateWitness.Phases.Connector.Join.Sparse.Peak.Permutation.attempt_exact	CanonicalResidual.SemanticSupport.PrivateWitness.Phases.Connector.Join.Sparse.Peak.Tagged.solve_preserves	ResidualSemanticSupportPrivateWitnessFusionPermutationNative	ResidualSemanticSupportPrivateWitnessFusionTaggedEntry
+906	1550	1549	CanonicalResidual.SemanticSupport.PrivateWitness.Phases.Connector.Join.Sparse.Peak.Tagged.attempt_exact	CanonicalResidual.SemanticSupport.PrivateWitness.Phases.Connector.Join.Sparse.Peak.Tagged.Forecast.advance_exact	ResidualSemanticSupportPrivateWitnessFusionTaggedNative	ResidualSemanticSupportPrivateWitnessFusionForecastSelect
+907	1552	1550	CanonicalResidual.SemanticSupport.PrivateWitness.Phases.Connector.Join.Sparse.Peak.Tagged.Forecast.offers	CanonicalResidual.SemanticSupport.PrivateWitness.Phases.Connector.Join.Sparse.Peak.Tagged.History.matching_offer	ResidualSemanticSupportPrivateWitnessFusionForecastSelect	ResidualSemanticSupportPrivateWitnessFusionHistoryTransport
+908	1553	1552	CanonicalResidual.SemanticSupport.PrivateWitness.Phases.Connector.Join.Sparse.Peak.Tagged.History.partition_symm	CanonicalResidual.SemanticSupport.PrivateWitness.Phases.Connector.Join.Sparse.Peak.Tagged.History.Family.keys_preserved	ResidualSemanticSupportPrivateWitnessFusionHistoryQuotient	ResidualSemanticSupportPrivateWitnessFusionFamilyReach
+909	1554	1553	CanonicalResidual.SemanticSupport.PrivateWitness.Phases.Connector.Join.Sparse.Peak.Tagged.History.Family.selected_ready	CanonicalResidual.SemanticSupport.PrivateWitness.Phases.Connector.Join.Sparse.Peak.Tagged.History.Family.erase_planned_exact	ResidualSemanticSupportPrivateWitnessFusionFamilyReach	ResidualSemanticSupportPrivateWitnessFusionFamilyDefault
+910	1555	1554	CanonicalResidual.SemanticSupport.PrivateWitness.Phases.Connector.Join.Sparse.Peak.Tagged.History.Family.privateWire	CanonicalResidual.SemanticSupport.PrivateWitness.Phases.Connector.Join.Sparse.Peak.Tagged.History.Family.Signed.job_candidate	ResidualSemanticSupportPrivateWitnessFusionFamilyDefault	ResidualSemanticSupportPrivateWitnessFusionFamilySignedReach
+911	1556	1555	CanonicalResidual.SemanticSupport.PrivateWitness.Phases.Connector.Join.Sparse.Peak.Tagged.History.Family.Signed.sparse_run_fixed	CanonicalResidual.SemanticSupport.PrivateWitness.Phases.Connector.Join.Sparse.Peak.Tagged.History.Family.Signed.Doubled.source_fixed	ResidualSemanticSupportPrivateWitnessFusionFamilySignedFixed	ResidualSemanticSupportPrivateWitnessFusionFamilyDoubledInput
+912	1557	1556	CanonicalResidual.SemanticSupport.PrivateWitness.Phases.Connector.Join.Sparse.Peak.Tagged.History.Family.Signed.Doubled.pattern_on_input	CanonicalResidual.PinSummary.ExteriorScope.TwoNameComponentQuotient.DoubledApplication.doubled_renamed_decision	ResidualSemanticSupportPrivateWitnessFusionFamilyDoubledModel	ResidualTwoNameComponentQuotientCoverage
+913	1558	1557	CanonicalResidual.PinSummary.ExteriorScope.TwoNameComponentQuotient.local_pass_exact	CanonicalResidual.PinSummary.ExteriorScope.BinaryComponentInterface.projection_exact	ResidualTwoNameComponentQuotient	ResidualBinaryComponentInterface
+914	1559	1558	CanonicalResidual.PinSummary.ExteriorScope.BinaryComponentInterface.forbid_exact	CanonicalResidual.PinSummary.ExteriorScope.CheckedBinaryInterface.envelope_exact	ResidualBinaryComponentInterface	ResidualCheckedBinaryInterface
+915	1560	1559	CanonicalResidual.PinSummary.ExteriorScope.CheckedBinaryInterface.solve_with_exact	CanonicalResidual.PinSummary.ExteriorScope.PrivatePivotBinaryInterface.solve_with_exact	ResidualCheckedBinaryInterface	ResidualPrivatePivotBinaryInterface
+916	1561	1560	CanonicalResidual.PinSummary.ExteriorScope.PrivatePivotBinaryInterface.solve_with_exact	CanonicalResidual.PinSummary.ExteriorScope.CoveredPhaseInterface.solve_with_exact	ResidualPrivatePivotBinaryInterface	ResidualCoveredPhaseInterface
+917	1562	1561	CanonicalResidual.PinSummary.ExteriorScope.CoveredPhaseInterface.coveredBy_sound	CanonicalResidual.PinSummary.ExteriorScope.CoveredPairProjection.absorber_exact	ResidualCoveredPhaseInterface	ResidualCoveredPairProjection
+918	1563	1562	CanonicalResidual.PinSummary.ExteriorScope.CoveredPairProjection.absorber_exact	CanonicalResidual.PinSummary.ExteriorScope.AffinePairPackets.ordinary_exact	ResidualCoveredPairProjection	ResidualAffinePairPackets
+919	1564	1563	CanonicalResidual.PinSummary.ExteriorScope.AffinePairPackets.solve_with_exact	CanonicalResidual.PinSummary.ExteriorScope.AffineCoordinatePackets.solve_with_exact	ResidualAffinePairPackets	ResidualAffineCoordinatePackets
+920	1565	1564	CanonicalResidual.PinSummary.ExteriorScope.AffineCoordinatePackets.board_sound	CanonicalResidual.PinSummary.ExteriorScope.AffineConditionedPackets.Controls.exact_packet_report	ResidualAffineCoordinatePackets	ResidualAffineConditionedPacketsControls
+921	1566	1565	CanonicalResidual.PinSummary.ExteriorScope.AffineConditionedPackets.solve_with_exact	CanonicalResidual.PinSummary.ExteriorScope.AffinePairClosurePackets.solve_with_exact	ResidualAffineConditionedPackets	ResidualAffinePairClosurePackets
+922	1567	1566	CanonicalResidual.PinSummary.ExteriorScope.AffinePairClosurePackets.solve_with_exact	CanonicalResidual.PinSummary.ExteriorScope.AffineImplicationPackets.solve_with_exact	ResidualAffinePairClosurePackets	ResidualAffineImplicationPackets
+923	1568	1567	CanonicalResidual.PinSummary.ExteriorScope.AffineImplicationPackets.solve_with_exact	CanonicalResidual.PinSummary.ExteriorScope.RelativeBinaryClosurePackets.solve_with_exact	ResidualAffineImplicationPackets	ResidualRelativeBinaryClosurePackets
+924	1569	1568	CanonicalResidual.PinSummary.ExteriorScope.RelativeBinaryClosurePackets.solve_with_exact	CanonicalResidual.PinSummary.ExteriorScope.BinaryExactClosurePackets.solve_with_exact	ResidualRelativeBinaryClosurePackets	ResidualBinaryExactClosurePackets
+925	1570	1569	CanonicalResidual.PinSummary.ExteriorScope.BinaryExactClosurePackets.solve_with_exact	CanonicalResidual.PinSummary.ExteriorScope.BinaryPivotClosurePackets.solve_with_exact	ResidualBinaryExactClosurePackets	ResidualBinaryPivotClosurePackets
+926	1571	1570	CanonicalResidual.PinSummary.ExteriorScope.BinaryPivotClosurePackets.solve_with_exact	CanonicalResidual.PinSummary.ExteriorScope.ParallelBinaryPivotPackets.solve_with_exact	ResidualBinaryPivotClosurePackets	ResidualParallelBinaryPivotPackets
+927	1572	1571	CanonicalResidual.PinSummary.ExteriorScope.ParallelBinaryPivotPackets.solve_with_exact	CanonicalResidual.PinSummary.ExteriorScope.GuardedPrivateBinaryPackets.solve_with_exact	ResidualParallelBinaryPivotPackets	ResidualGuardedPrivateBinaryPackets
+928	1574	1572	CanonicalResidual.PinSummary.ExteriorScope.GuardedPrivateBinaryPackets.solve_with_exact	CanonicalResidual.GuardedLayerCut.QuotientRecovery.solve_with_exact	ResidualGuardedPrivateBinaryPackets	ResidualGuardedLayerQuotientRecovery
+929	1575	1574	CanonicalResidual.GuardedLayerCut.QuotientRecovery.solve_with_exact	CanonicalResidual.PinSummary.ExteriorScope.GuardedPrivateEnvelope.solve_with_exact	ResidualGuardedLayerQuotientRecovery	ResidualGuardedPrivateEnvelope
+930	1576	1575	CanonicalResidual.PinSummary.ExteriorScope.GuardedPrivateEnvelope.solve_with_exact	CanonicalResidual.PinSummary.ExteriorScope.DualGuardedEnvelope.solve_with_exact	ResidualGuardedPrivateEnvelope	ResidualDualGuardedEnvelope
+931	1577	1576	CanonicalResidual.PinSummary.ExteriorScope.DualGuardedEnvelope.solve_with_exact	CanonicalResidual.PinSummary.ExteriorScope.SharedBinaryProbeClosure.solve_with_exact	ResidualDualGuardedEnvelope	ResidualSharedBinaryProbeClosure
+932	1578	1577	CanonicalResidual.PinSummary.ExteriorScope.SharedBinaryProbeClosure.trim_sound	CanonicalResidual.PinSummary.ExteriorScope.SharedBinaryProbeClosure.Barrier.prepared_sat_iff_touched	ResidualSharedBinaryProbeClosure	ResidualSharedBinaryProbeClosureBarrier
+933	1579	1578	CanonicalResidual.PinSummary.ExteriorScope.SharedBinaryProbeClosure.Barrier.run_undecided	CanonicalResidual.PinSummary.ExteriorScope.SharedBinaryProbeClosure.AffineFeedback.Controls.fixture_binary_undecided	ResidualSharedBinaryProbeClosureBarrier	ResidualSharedAffineBinaryProbeControls
+934	1584	1579	CanonicalResidual.PinSummary.ExteriorScope.SharedBinaryProbeClosure.AffineFeedback.run_exact	CanonicalResidual.OrientedLinkBatch.Reduction.run_exact	ResidualSharedAffineBinaryProbe	ResidualOrientedLinkReduction
+935	1585	1584	CanonicalResidual.OrientedLinkBatch.Reduction.run_exact	CanonicalResidual.ChainMatching.Layout.run_exact	ResidualOrientedLinkReduction	ResidualChainMatchingLayout
+936	1586	1585	CanonicalResidual.ChainMatching.Layout.run_exact	CanonicalResidual.OrientedLinkBatch.Matching.run_exact	ResidualChainMatchingLayout	ResidualOrientedLinkMatching
+937	1587	1586	CanonicalResidual.OrientedLinkBatch.Matching.run_exact	CanonicalResidual.PrivateLinkComponents.Projection.run_exact	ResidualOrientedLinkMatching	ResidualPrivateLinkProjection
+938	1588	1587	CanonicalResidual.PrivateLinkComponents.Projection.run_exact	CanonicalResidual.PrivateLinkComponents.Projection.Saturation.run_exact	ResidualPrivateLinkProjection	ResidualPrivateLinkSaturation
+939	1589	1588	CanonicalResidual.PrivateLinkComponents.Projection.Saturation.reduce_fixed	CanonicalResidual.PrivateLinkComponents.Projection.Saturation.Core.buffered_component_self	ResidualPrivateLinkSaturation	ResidualPrivateLinkCoreRouting
+940	1592	1589	CanonicalResidual.PrivateLinkComponents.Projection.Saturation.Core.source_poly	CanonicalResidual.PrivateLinkComponents.Projection.Saturation.Core.Recovered.P_eq_NP_of_image_coverage	ResidualPrivateLinkCoreHardness	ResidualPrivateLinkCoreRecoveryNative
+941	1593	1592	CanonicalResidual.PrivateLinkComponents.Projection.Saturation.Core.Recovered.recover_sound	CanonicalResidual.PrivateLinkComponents.Projection.Saturation.Core.Recovered.Witness.runRecovered_exact	ResidualPrivateLinkCoreRecovery	ResidualPrivateLinkCoreWitness
+942	1594	1593	CanonicalResidual.PinSummary.ExteriorScope.SharedBinaryProbeClosure.Witness.finish_exact	CanonicalResidual.PinSummary.ExteriorScope.SharedBinaryProbeClosure.Witness.Repair.finish_exact	ResidualSharedBinaryProbeWitness	ResidualImplicationWitnessRepair
+943	1595	1594	CanonicalResidual.PinSummary.ExteriorScope.SharedBinaryProbeClosure.Witness.Repair.finish_exact	CanonicalResidual.PinSummary.ExteriorScope.SharedBinaryProbeClosure.Witness.Repair.Batch.runPair_exact	ResidualImplicationWitnessRepair	ResidualImplicationPairRepairEntry
+944	1596	1595	CanonicalResidual.PinSummary.ExteriorScope.SharedBinaryProbeClosure.Witness.Repair.Batch.runPair_exact	CanonicalResidual.PinSummary.ExteriorScope.SharedBinaryProbeClosure.Witness.Repair.Batch.Horn.runOrPair_exact	ResidualImplicationPairRepairEntry	ResidualRetainedPolarityHornRepair
+945	1598	1596	CanonicalResidual.PinSummary.ExteriorScope.SharedBinaryProbeClosure.Witness.Repair.Batch.Horn.runOrPair_exact	CanonicalResidual.LocalClauseRepair.run_exact	ResidualRetainedPolarityHornRepair	ResidualLocalClauseRepairNative
+946	1599	1598	CanonicalResidual.LocalClauseRepair.run_exact	CanonicalResidual.LocalClauseRepair.BinaryProjection.run_exact	ResidualLocalClauseRepairNative	ResidualLocalBinaryProjectionNative
+947	1600	1599	CanonicalResidual.LocalClauseRepair.BinaryProjection.run_exact	CanonicalResidual.LocalClauseRepair.HornProjection.run_exact	ResidualLocalBinaryProjectionNative	ResidualLocalHornProjectionNative

@@ -1,0 +1,16 @@
+import HallForest
+import K33RelayHall
+#check finSumFinEquiv
+#check finSumFinEquiv_apply_left
+#check finSumFinEquiv_apply_right
+#check Fin.castIso
+#check Equiv.optionCongr
+#check Fin.cases_zero
+#check Fin.cases_succ
+#check Fin.succ
+#check Finset.card_eq_zero
+#check Finset.card_congr
+#check Finset.card_le_univ
+#check Equiv.finCongr
+#check List.getElem_cons_succ
+#check List.getElem_cons_zero

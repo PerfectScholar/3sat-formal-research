@@ -1,0 +1,13 @@
+import ResidualThreeAnchorCubeRecoveryControls
+
+#print axioms CanonicalResidual.ThreeAnchorCube.recover_sat
+#print axioms CanonicalResidual.ThreeAnchorCube.recover_sublist
+#print axioms CanonicalResidual.ThreeAnchorCube.recover_image
+#print axioms CanonicalResidual.ThreeAnchorCube.recover_source_sublist
+#print axioms CanonicalResidual.ThreeAnchorCube.removed_rows
+#print axioms CanonicalResidual.ThreeAnchorCube.recover_poly
+#print axioms CanonicalResidual.ThreeAnchorCube.try_after_recovery_exact
+#print axioms CanonicalResidual.ThreeAnchorCube.try_after_recovery_poly
+#print axioms CanonicalResidual.ThreeAnchorCube.Controls.intact_and_peeled
+#print axioms CanonicalResidual.ThreeAnchorCube.Controls.paired_answers
+#print axioms CanonicalResidual.ThreeAnchorCube.recovered_image_npHard

@@ -1,0 +1,7 @@
+Registered milestone: 850
+Research ledger SHA-256: ec9f18a01974b3d06cea28ae0f0b5abdf22758aa61a0af9b117568a9f43a4d4f
+Concept depth: 509 edges in the audited concept graph, 510 nodes in the witness.
+Designated forward D: 27 edges. Maximum forward D: 50 edges in 211 bridge candidates.
+Reverse D: 6 edges in the audited sufficient-obligation graph. Unproved terminal obligation: a deterministic correct fixed-polynomial bit-time decider on the complete weighted-twin closure image.
+The concept and reverse catalogues provide evidence-based lower bounds for a project-wide semantic maximum.
+Older forward D values are observations from saved audits. Unavailable historical graphs are marked unknown.

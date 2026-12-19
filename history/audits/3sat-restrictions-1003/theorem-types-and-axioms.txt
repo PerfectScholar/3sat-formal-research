@@ -1,0 +1,694 @@
+PvsNPNativeBridge.P_eq_NP_of_threeSAT_decider (f : Cslib.Logic.PL.CNF ℕ → Bool)
+  (native : Turing.MultiTapeTM.ComputableInPolyTime f Cslib.Complexity.encCNF Turing.MultiTapeTM.encBool)
+  (correct : ∀ (a : Cslib.Logic.PL.CNF ℕ), f a = true ↔ a ∈ Cslib.Complexity.ThreeSAT) {Input : Type}
+  (enc : Input ↪ List Bool) : Cslib.Complexity.P enc = Cslib.Complexity.NP enc
+'PvsNPNativeBridge.P_eq_NP_of_threeSAT_decider' depends on axioms: [propext, Classical.choice, Quot.sound]
+CanonicalResidual.PhaseJoin.GuardedParityPath.Cut.Streams.Delayed.Factored.Syndrome.CNFBlock.decideThree_exact
+  (f : Cslib.Logic.PL.CNF ℕ) :
+  CanonicalResidual.PhaseJoin.GuardedParityPath.Cut.Streams.Delayed.Factored.Syndrome.CNFBlock.decideThree f = true ↔
+    f ∈ Cslib.Complexity.ThreeSAT
+'CanonicalResidual.PhaseJoin.GuardedParityPath.Cut.Streams.Delayed.Factored.Syndrome.CNFBlock.decideThree_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CanonicalResidual.PhaseJoin.GuardedParityPath.Cut.Streams.Delayed.Factored.Syndrome.CNFBlock.decideThree_poly_of_checker
+  (native :
+    Turing.MultiTapeTM.ComputableInPolyTime
+      (fun p =>
+        CanonicalResidual.PhaseJoin.GuardedParityPath.Cut.Streams.Delayed.Factored.Syndrome.acceptsComponentRows p.1
+          p.2)
+      CanonicalResidual.PhaseJoin.GuardedParityPath.Cut.Streams.Delayed.Factored.Syndrome.SignatureImage.encBlock
+      Turing.MultiTapeTM.encBool) :
+  Turing.MultiTapeTM.ComputableInPolyTime
+    CanonicalResidual.PhaseJoin.GuardedParityPath.Cut.Streams.Delayed.Factored.Syndrome.CNFBlock.decideThree
+    Cslib.Complexity.encCNF Turing.MultiTapeTM.encBool
+'CanonicalResidual.PhaseJoin.GuardedParityPath.Cut.Streams.Delayed.Factored.Syndrome.CNFBlock.decideThree_poly_of_checker' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CanonicalResidual.PhaseJoin.GuardedParityPath.Cut.Streams.Delayed.Factored.Syndrome.CNFBlock.block_sat_hard :
+  Cslib.Complexity.NPHard
+    CanonicalResidual.PhaseJoin.GuardedParityPath.Cut.Streams.Delayed.Factored.Syndrome.SignatureImage.encBlock
+    CanonicalResidual.PhaseJoin.GuardedParityPath.Cut.Streams.Delayed.Factored.Syndrome.CNFBlock.BlockSAT
+'CanonicalResidual.PhaseJoin.GuardedParityPath.Cut.Streams.Delayed.Factored.Syndrome.CNFBlock.block_sat_hard' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CanonicalResidual.PhaseJoin.GuardedParityPath.Cut.Streams.Delayed.Factored.Syndrome.CNFBlock.P_eq_NP_of_native_block_checker
+  (native :
+    Turing.MultiTapeTM.ComputableInPolyTime
+      (fun p =>
+        CanonicalResidual.PhaseJoin.GuardedParityPath.Cut.Streams.Delayed.Factored.Syndrome.acceptsComponentRows p.1
+          p.2)
+      CanonicalResidual.PhaseJoin.GuardedParityPath.Cut.Streams.Delayed.Factored.Syndrome.SignatureImage.encBlock
+      Turing.MultiTapeTM.encBool)
+  {Input : Type} (enc : Input ↪ List Bool) : Cslib.Complexity.P enc = Cslib.Complexity.NP enc
+'CanonicalResidual.PhaseJoin.GuardedParityPath.Cut.Streams.Delayed.Factored.Syndrome.CNFBlock.P_eq_NP_of_native_block_checker' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CanonicalResidual.ProjectionWidth.ChoiceBipartite.SideProjection.ternary_no_binary_projection (f : Cslib.Logic.PL.CNF ℕ)
+  (names : List ℕ) (width : ∀ r ∈ f, List.length r ≤ 2) :
+  ¬∀ (a : ℕ → Bool),
+      Cslib.Logic.PL.CNF.eval a
+            (CanonicalResidual.ProjectionWidth.ChoiceBipartite.SideProjection.project
+              CanonicalResidual.ProjectionWidth.ChoiceBipartite.SideProjection.ternary) =
+          true ↔
+        GuardedCoreProjection.Projects f names a
+'CanonicalResidual.ProjectionWidth.ChoiceBipartite.SideProjection.ternary_no_binary_projection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CanonicalResidual.PinSummary.odd_projected_decoder_lower {n : ℕ} {B : Type} [Fintype B]
+  (f : CanonicalResidual.PinSummary.Row n → B → Bool)
+  (read : Set (B → Bool) → CanonicalResidual.PinSummary.Row n → Prop)
+  (correct :
+    ∀ (g : Cslib.Logic.PL.CNF ℕ),
+      (∀ c ∈ g, List.length c ≤ 3) →
+        ∀ (a : CanonicalResidual.PinSummary.Row n),
+          read (CanonicalResidual.PinSummary.oddSummary f (CanonicalResidual.PinSummary.visible g)) a ↔
+            a ∈ CanonicalResidual.PinSummary.visible g) :
+  2 ^ n - 1 ≤ Fintype.card B
+'CanonicalResidual.PinSummary.odd_projected_decoder_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+CanonicalResidual.BinaryFrameMonomials.SharedProjection.Orientation.Selector.image_complete :
+  Cslib.Complexity.NPComplete CanonicalResidual.BinaryFrameMonomials.SharedProjection.Orientation.Selector.encImage
+    CanonicalResidual.BinaryFrameMonomials.SharedProjection.Orientation.Selector.imageSAT
+'CanonicalResidual.BinaryFrameMonomials.SharedProjection.Orientation.Selector.image_complete' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CanonicalResidual.BinaryFrameMonomials.SharedProjection.Orientation.Selector.P_eq_NP_of_quotient_solver
+  (ask : CanonicalResidual.BinaryFrameMonomials.SharedProjection.Orientation.Selector.Image → Bool)
+  (time :
+    Turing.MultiTapeTM.ComputableInPolyTime ask
+      CanonicalResidual.BinaryFrameMonomials.SharedProjection.Orientation.Selector.encImage Turing.MultiTapeTM.encBool)
+  (correct :
+    ∀ (f : CanonicalResidual.BinaryFrameMonomials.SharedProjection.Orientation.Selector.Image),
+      ask f = true ↔ (↑f).Satisfiable)
+  {Input : Type} (enc : Input ↪ List Bool) : Cslib.Complexity.P enc = Cslib.Complexity.NP enc
+'CanonicalResidual.BinaryFrameMonomials.SharedProjection.Orientation.Selector.P_eq_NP_of_quotient_solver' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CanonicalResidual.ProjectionWidth.ChoicePair.FrontierTables.Majority.ValueSplit.TerminalCut.IncidentEquality.LinearImage.P_eq_NP_of_fixedAt_solver_unconditional
+  {cap : ℕ}
+  (answer : CanonicalResidual.ProjectionWidth.ChoicePair.FrontierTables.Majority.ValueSplit.TerminalCut.Query → Bool)
+  (native :
+    Turing.MultiTapeTM.ComputableInPolyTime answer
+      CanonicalResidual.ProjectionWidth.ChoicePair.FrontierTables.Majority.ValueSplit.TerminalCut.IncidentEquality.LinearImage.Q✝
+      Turing.MultiTapeTM.encBool)
+  (exactOnClass :
+    ∀ (q : CanonicalResidual.ProjectionWidth.ChoicePair.FrontierTables.Majority.ValueSplit.TerminalCut.Query),
+      CanonicalResidual.ProjectionWidth.ChoicePair.FrontierTables.Majority.ValueSplit.TerminalCut.IncidentEquality.LinearImage.FixedAt
+          cap q →
+        (answer q = true ↔
+          CanonicalResidual.ProjectionWidth.ChoicePair.FrontierTables.Majority.ValueSplit.TerminalCut.Pinned q))
+  {α : Type} (enc : α ↪ List Bool) : Cslib.Complexity.P enc = Cslib.Complexity.NP enc
+'CanonicalResidual.ProjectionWidth.ChoicePair.FrontierTables.Majority.ValueSplit.TerminalCut.IncidentEquality.LinearImage.P_eq_NP_of_fixedAt_solver_unconditional' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CanonicalResidual.PinSummary.ExteriorScope.GuardMiddleCut.StarConsequences.PooledUnits.TriangleFree.Encoding.DetachImage.ActualCoverage.P_eq_NP_of_covered_two_cut
+  (g :
+    CanonicalResidual.PinSummary.ExteriorScope.GuardMiddleCut.StarConsequences.PooledUnits.TriangleFree.Padding.Gadget)
+  (cover :
+    ∀ (f : Cslib.Logic.PL.CNF ℕ),
+      CanonicalResidual.PinSummary.ExteriorScope.GuardMiddleCut.StarConsequences.PooledUnits.TriangleFree.Encoding.DetachImage.ActualCoverage.hardCoveringResult
+            g f =
+          none →
+        CanonicalResidual.BinaryTorsoPath.TwoCut.Coverage
+          (CanonicalResidual.PinSummary.ExteriorScope.GuardMiddleCut.StarConsequences.PooledUnits.TriangleFree.Encoding.DetachImage.ActualCoverage.directHardResidual
+            g f))
+  {X : Type} (enc : X ↪ List Bool) : Cslib.Complexity.P enc = Cslib.Complexity.NP enc
+'CanonicalResidual.PinSummary.ExteriorScope.GuardMiddleCut.StarConsequences.PooledUnits.TriangleFree.Encoding.DetachImage.ActualCoverage.P_eq_NP_of_covered_two_cut' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.RookRecovery.solve_recognizes
+  (q : CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.TwinQuotient.WeightedQuery) :
+  (CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.RookRecovery.solve q).isSome = true ↔
+    ∃ cs, CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.RookLayout.FitsLayout q.1.1 cs
+'CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.RookRecovery.solve_recognizes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.RookRecovery.solve_poly :
+  Turing.MultiTapeTM.ComputableInPolyTime
+    CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.RookRecovery.solve
+    CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.RookRecovery.W✝
+    (Turing.MultiTapeTM.encOption CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.RookRecovery.B✝)
+'CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.RookRecovery.solve_poly' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.FactoredRewrite.Partial.Closure.ComponentBands.SharedProbe.Stall.Hard.declined_cover_npHard
+  (cap width : ℕ) :
+  Cslib.Complexity.NPHard
+    CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.FactoredRewrite.Partial.Closure.ComponentBands.SharedProbe.Stall.Hard.W✝
+    (CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.FactoredRewrite.Partial.Closure.ComponentBands.SharedProbe.Stall.Hard.DeclinedCover
+      cap width)
+'CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.FactoredRewrite.Partial.Closure.ComponentBands.SharedProbe.Stall.Hard.declined_cover_npHard' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.FactoredRewrite.Partial.Closure.ComponentBands.SharedProbe.Stall.Hard.P_eq_NP_of_declined_solver
+  (cap width : ℕ)
+  (ask : CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.TwinQuotient.WeightedQuery → Bool)
+  (time :
+    Turing.MultiTapeTM.ComputableInPolyTime ask
+      CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.FactoredRewrite.Partial.Closure.ComponentBands.SharedProbe.Stall.Hard.W✝
+      CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.FactoredRewrite.Partial.Closure.ComponentBands.SharedProbe.Stall.Hard.B✝)
+  (correct :
+    ∀ (q : CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.TwinQuotient.WeightedQuery),
+      CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.FactoredRewrite.Partial.Closure.ComponentBands.SharedProbe.Stall.Hard.Declined
+          cap width q →
+        (ask q = true ↔ CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.TwinQuotient.weightedWithin q))
+  {α : Type} (enc : α ↪ List Bool) : Cslib.Complexity.P enc = Cslib.Complexity.NP enc
+'CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.FactoredRewrite.Partial.Closure.ComponentBands.SharedProbe.Stall.Hard.P_eq_NP_of_declined_solver' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.DoubleCover.Branch.SurplusFold.run_search_exact_bound
+  (fuel : ℕ)
+  (q : CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.DoubleCover.Branch.SurplusFold.SearchQuery)
+  (enough : CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.DoubleCover.Branch.slack q < fuel) :
+  ((CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.DoubleCover.Branch.SurplusFold.runSearch fuel q).1 =
+        true ↔
+      CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.DoubleCover.Tie.FixedPoint.within q) ∧
+    (CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.DoubleCover.Branch.SurplusFold.runSearch fuel
+            q).2 +
+        1 ≤
+      Nat.fib (CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.DoubleCover.Branch.slack q + 3)
+'CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.DoubleCover.Branch.SurplusFold.run_search_exact_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.DoubleCover.Branch.SurplusFold.solve_sat_exact
+  (f : Cslib.Logic.PL.CNF ℕ) :
+  CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.DoubleCover.Branch.SurplusFold.solveSAT f = true ↔
+    f.Satisfiable
+'CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.DoubleCover.Branch.SurplusFold.solve_sat_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.DoubleCover.Branch.SurplusFold.P_eq_NP_of_full_search_poly
+  (time :
+    Turing.MultiTapeTM.ComputableInPolyTime
+      CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.DoubleCover.Branch.SurplusFold.solveSAT
+      Cslib.Complexity.encCNF Turing.MultiTapeTM.encBool)
+  {α : Type} (enc : α ↪ List Bool) : Cslib.Complexity.P enc = Cslib.Complexity.NP enc
+'CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.DoubleCover.Branch.SurplusFold.P_eq_NP_of_full_search_poly' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.solve_poly :
+  Turing.MultiTapeTM.ComputableInPolyTime
+    CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.solve
+    CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.encQuery
+    (Turing.MultiTapeTM.encOption Turing.MultiTapeTM.encBool)
+'CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.solve_poly' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceBackdoor.attempt_total
+  {f : Cslib.Logic.PL.CNF ℕ} (width : ∀ r ∈ f, List.length r ≤ 3)
+  (has :
+    ∃ xs,
+      CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceBackdoor.Cover
+          (CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceBackdoor.supports f)
+          xs ∧
+        List.length xs ≤
+          CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceBackdoor.budget f) :
+  ∃ b,
+    CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceBackdoor.attempt f = some b
+'CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceBackdoor.attempt_total' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceBackdoor.chain_declines {m : ℕ}
+  (large : 3 ≤ m) :
+  CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceBackdoor.attempt
+      (CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceBackdoor.chain m) =
+    none
+'CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceBackdoor.chain_declines' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceTorso.Context.Affine.LocalRank.Tables.Consensus.Alias.Saturation.Raw.PhaseBarrier.raw_phase_cap_declines
+  {n cap : ℕ} (positive : 0 < n) (tooFew : cap < 2 ^ n) (rank held width : ℕ) :
+  CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceTorso.Context.Affine.LocalRank.Tables.Consensus.Alias.Saturation.Raw.attempt
+      rank cap held width
+      (CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceTorso.Context.Affine.LocalRank.Tables.Consensus.Alias.Saturation.Raw.PhaseBarrier.formula
+        n) =
+    none
+'CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceTorso.Context.Affine.LocalRank.Tables.Consensus.Alias.Saturation.Raw.PhaseBarrier.raw_phase_cap_declines' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceTorso.Context.Affine.LocalRank.Tables.Consensus.Alias.Saturation.Raw.BeforePhases.phase_family_strict_gain
+  {n cap : ℕ} (positive : 0 < n) (short : cap < 2 ^ n) (rank held width : ℕ) :
+  CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceTorso.Context.Affine.LocalRank.Tables.Consensus.Alias.Saturation.Raw.attempt
+        rank cap held width
+        (CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceTorso.Context.Affine.LocalRank.Tables.Consensus.Alias.Saturation.Raw.PhaseBarrier.formula
+          n) =
+      none ∧
+    CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceTorso.Context.Affine.LocalRank.Tables.Consensus.Alias.Saturation.Raw.BeforePhases.solveCNF
+        rank cap held width
+        (CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceTorso.Context.Affine.LocalRank.Tables.Consensus.Alias.Saturation.Raw.PhaseBarrier.formula
+          n) =
+      some true
+'CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceTorso.Context.Affine.LocalRank.Tables.Consensus.Alias.Saturation.Raw.BeforePhases.phase_family_strict_gain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceTorso.Context.Affine.LocalRank.Tables.Consensus.Alias.Saturation.Raw.ContextComponent.Star.plain_cap_declines
+  {n cap : ℕ} (live : 0 < n) (small : cap < 2 ^ (n + 1)) (rank held width : ℕ) :
+  CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceTorso.Context.Affine.LocalRank.Tables.Consensus.Alias.Saturation.Raw.ComponentBinary.attempt
+      rank cap held width
+      (CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceTorso.Context.Affine.LocalRank.Tables.Consensus.Alias.Saturation.Raw.ContextComponent.Star.formula
+        n) =
+    none
+'CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceTorso.Context.Affine.LocalRank.Tables.Consensus.Alias.Saturation.Raw.ContextComponent.Star.plain_cap_declines' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceTorso.Context.Affine.LocalRank.Tables.Consensus.Alias.Saturation.Raw.ContextComponent.Star.context_accepts
+  {n : ℕ} (live : 0 < n) (held width : ℕ) :
+  CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceTorso.Context.Affine.LocalRank.Tables.Consensus.Alias.Saturation.Raw.ContextComponent.attempt
+      0 4 held width
+      (CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceTorso.Context.Affine.LocalRank.Tables.Consensus.Alias.Saturation.Raw.ContextComponent.Star.formula
+        n) =
+    some true
+'CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceTorso.Context.Affine.LocalRank.Tables.Consensus.Alias.Saturation.Raw.ContextComponent.Star.context_accepts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceTorso.Context.Affine.LocalRank.Tables.Consensus.Alias.Saturation.Raw.ContextComponent.Star.fixed_time_family
+  (held width : ℕ) :
+  Turing.MultiTapeTM.ComputableInPolyTime
+      (CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceTorso.Context.Affine.LocalRank.Tables.Consensus.Alias.Saturation.Raw.ContextComponent.attempt
+        0 4 held width)
+      Cslib.Complexity.encCNF (Turing.MultiTapeTM.encOption Turing.MultiTapeTM.encBool) ∧
+    ∀ (n : ℕ),
+      0 < n →
+        CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceTorso.Context.Affine.LocalRank.Tables.Consensus.Alias.Saturation.Raw.ContextComponent.attempt
+            0 4 held width
+            (CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceTorso.Context.Affine.LocalRank.Tables.Consensus.Alias.Saturation.Raw.ContextComponent.Star.formula
+              n) =
+          some true
+'CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceTorso.Context.Affine.LocalRank.Tables.Consensus.Alias.Saturation.Raw.ContextComponent.Star.fixed_time_family' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceTorso.Context.Affine.LocalRank.Tables.Consensus.Alias.Saturation.Raw.ContextGround.Fixed.Factor.Separator.Pair.Relaxation.Prune.prune_exact
+  (s :
+    CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceTorso.Context.Affine.LocalRank.Mixed)
+  (a : ℕ → Bool) :
+  CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceTorso.Context.Affine.LocalRank.Tables.Consensus.Alias.Saturation.Raw.ContextGround.Fixed.Factor.Separator.Feedback.Units.Model
+      (CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceTorso.Context.Affine.LocalRank.Tables.Consensus.Alias.Saturation.Raw.ContextGround.Fixed.Factor.Separator.Pair.Relaxation.Prune.prune
+        s)
+      a ↔
+    CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceTorso.Context.Affine.LocalRank.Tables.Consensus.Alias.Saturation.Raw.ContextGround.Fixed.Factor.Separator.Feedback.Units.Model
+      s a
+'CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceTorso.Context.Affine.LocalRank.Tables.Consensus.Alias.Saturation.Raw.ContextGround.Fixed.Factor.Separator.Pair.Relaxation.Prune.prune_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceTorso.Context.Affine.LocalRank.Tables.Consensus.Alias.Saturation.Raw.ContextGround.Fixed.Factor.Separator.Pair.Relaxation.Prune.Conditioned.Feedback.PairDenial.FixedPoint.Barrier.fixed_point_survives :
+  CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceTorso.Context.Affine.LocalRank.Tables.Consensus.Alias.Saturation.Raw.ContextGround.Fixed.Factor.Separator.Pair.Relaxation.Prune.Conditioned.Feedback.PairDenial.FixedPoint.refutesWith
+      (CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceTorso.Context.Affine.LocalRank.Tables.Consensus.Alias.Saturation.Raw.ContextGround.Fixed.Factor.Separator.Pair.Relaxation.Prune.Conditioned.Feedback.PairDenial.FixedPoint.pool
+        CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceTorso.Context.Affine.LocalRank.Tables.Consensus.Alias.Saturation.Raw.ContextGround.Fixed.Factor.Separator.Pair.Relaxation.Prune.Conditioned.Feedback.PairDenial.FixedPoint.Barrier.source)
+      CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceTorso.Context.Affine.LocalRank.Tables.Consensus.Alias.Saturation.Raw.ContextGround.Fixed.Factor.Separator.Pair.Relaxation.Prune.Conditioned.Feedback.PairDenial.FixedPoint.Barrier.source
+      [] =
+    false
+'CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceTorso.Context.Affine.LocalRank.Tables.Consensus.Alias.Saturation.Raw.ContextGround.Fixed.Factor.Separator.Pair.Relaxation.Prune.Conditioned.Feedback.PairDenial.FixedPoint.Barrier.fixed_point_survives' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceTorso.Context.Affine.LocalRank.Tables.Consensus.Alias.Saturation.Raw.ContextGround.Fixed.Factor.Separator.Pair.Relaxation.Prune.Conditioned.Feedback.PairDenial.FixedPoint.Barrier.raw_unsatisfiable :
+  ¬CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceTorso.Context.Affine.LocalRank.Tables.Consensus.Alias.Saturation.Raw.ContextGround.Fixed.Factor.Separator.Pair.Relaxation.Prune.Conditioned.Feedback.PairDenial.FixedPoint.Barrier.input.Satisfiable
+'CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SignedInteraction.SourceTorso.Context.Affine.LocalRank.Tables.Consensus.Alias.Saturation.Raw.ContextGround.Fixed.Factor.Separator.Pair.Relaxation.Prune.Conditioned.Feedback.PairDenial.FixedPoint.Barrier.raw_unsatisfiable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CanonicalResidual.AffineHallDemands.DemandGrounding.Barrier.mixed_unresolved :
+  CanonicalResidual.AffineHallDemands.DemandGrounding.attempt
+      CanonicalResidual.AffineHallDemands.DemandGrounding.Barrier.source =
+    none
+'CanonicalResidual.AffineHallDemands.DemandGrounding.Barrier.mixed_unresolved' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CanonicalResidual.AffineHallDemands.DemandGrounding.Barrier.raw_unsatisfiable :
+  ¬CanonicalResidual.AffineHallDemands.DemandGrounding.Barrier.raw.Satisfiable
+'CanonicalResidual.AffineHallDemands.DemandGrounding.Barrier.raw_unsatisfiable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CanonicalResidual.ColourApexFold.OrientationFeedback.compile_exact (f : Cslib.Logic.PL.CNF ℕ) :
+  CanonicalResidual.ColourApexFold.Colourable (CanonicalResidual.ColourApexFold.OrientationFeedback.compile f) 3 ↔
+    f.Satisfiable
+'CanonicalResidual.ColourApexFold.OrientationFeedback.compile_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CanonicalResidual.ColourApexFold.OrientationFeedback.compile_poly :
+  Turing.MultiTapeTM.ComputableInPolyTime CanonicalResidual.ColourApexFold.OrientationFeedback.compile
+    CanonicalResidual.ColourApexFold.OrientationFeedback.C✝ CanonicalResidual.ColourApexFold.OrientationFeedback.H✝
+'CanonicalResidual.ColourApexFold.OrientationFeedback.compile_poly' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CanonicalResidual.ColourApexFold.LargeGirthPadding.fixed_npComplete :
+  Cslib.Complexity.NPComplete CanonicalResidual.ColourApexFold.LargeGirthPadding.H✝
+    CanonicalResidual.ColourApexFold.LargeGirthPadding.FixedColourable
+'CanonicalResidual.ColourApexFold.LargeGirthPadding.fixed_npComplete' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CanonicalResidual.ColourApexFold.LargeGirthPadding.P_eq_NP_of_fixed_solver
+  (solve : CanonicalResidual.ColourApexFold.Graph → Bool)
+  (fast :
+    Turing.MultiTapeTM.ComputableInPolyTime solve CanonicalResidual.ColourApexFold.LargeGirthPadding.H✝
+      Turing.MultiTapeTM.encBool)
+  (correct :
+    ∀ (g : CanonicalResidual.ColourApexFold.Graph),
+      CanonicalResidual.ColourApexFold.OrientationFeedback.run g = some g →
+        (solve g = true ↔ CanonicalResidual.ColourApexFold.Colourable g 3))
+  {α : Type} (enc : α ↪ List Bool) : Cslib.Complexity.P enc = Cslib.Complexity.NP enc
+'CanonicalResidual.ColourApexFold.LargeGirthPadding.P_eq_NP_of_fixed_solver' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CanonicalResidual.ColourApexFold.DegreeAttachment.joint_fixed_npComplete (cap : ℕ) :
+  Cslib.Complexity.NPComplete CanonicalResidual.ColourApexFold.DegreeAttachment.H✝
+    (CanonicalResidual.ColourApexFold.DegreeAttachment.JointFixedColourable cap)
+'CanonicalResidual.ColourApexFold.DegreeAttachment.joint_fixed_npComplete' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CanonicalResidual.ColourApexFold.DegreeAttachment.P_eq_NP_of_joint_fixed_solver (cap : ℕ)
+  (solve : CanonicalResidual.ColourApexFold.Graph → Bool)
+  (fast :
+    Turing.MultiTapeTM.ComputableInPolyTime solve CanonicalResidual.ColourApexFold.DegreeAttachment.H✝
+      Turing.MultiTapeTM.encBool)
+  (correct :
+    ∀ (g : CanonicalResidual.ColourApexFold.Graph),
+      CanonicalResidual.ColourApexFold.OrientationFeedback.run g = some g →
+        CanonicalResidual.ColourApexFold.TwoPortProjection.Discovery.run cap g = some g →
+          (solve g = true ↔ CanonicalResidual.ColourApexFold.Colourable g 3))
+  {α : Type} (enc : α ↪ List Bool) : Cslib.Complexity.P enc = Cslib.Complexity.NP enc
+'CanonicalResidual.ColourApexFold.DegreeAttachment.P_eq_NP_of_joint_fixed_solver' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CanonicalResidual.ColourApexFold.OnePortPeel.joint_fixed_attachments_peeled (cap : ℕ)
+  (g : CanonicalResidual.ColourApexFold.DegreeAttachment.InputGraph) :
+  have out :=
+    CanonicalResidual.ColourApexFold.OnePortPeel.run (CanonicalResidual.ColourApexFold.DegreeAttachment.embed cap g);
+  out.1 ⊆ (CanonicalResidual.ColourApexFold.DegreeAttachment.base g).1 ∧
+    (CanonicalResidual.ColourApexFold.Colourable out 3 ↔ g ∈ Cslib.Complexity.ThreeColoring)
+'CanonicalResidual.ColourApexFold.OnePortPeel.joint_fixed_attachments_peeled' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CanonicalResidual.ColourApexFold.IntervalTile.replay_recovers_source_names (degreeCap : ℕ)
+  (g : CanonicalResidual.ColourApexFold.DegreeAttachment.InputGraph) :
+  have out :=
+    CanonicalResidual.ColourApexFold.IntervalTile.run
+      (CanonicalResidual.ColourApexFold.OnePortPeel.run
+        (CanonicalResidual.ColourApexFold.DegreeAttachment.embed degreeCap g));
+  out.1 ⊆ (CanonicalResidual.ColourApexFold.SquareParityPadding.fromStandard g).1 ∧
+    (CanonicalResidual.ColourApexFold.Colourable out 3 ↔ g ∈ Cslib.Complexity.ThreeColoring)
+'CanonicalResidual.ColourApexFold.IntervalTile.replay_recovers_source_names' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CanonicalResidual.ColourApexFold.TileScan.scan_complete {g : CanonicalResidual.ColourApexFold.Graph}
+  {e : CanonicalResidual.ColourApexFold.Edge} {r : List ℕ} {hole : ℕ} {move : ℕ → ℕ} (small : hole < 22)
+  (ready : CanonicalResidual.ColourApexFold.TileMatcher.meeting (g, e, r) = true)
+  (shape :
+    CanonicalResidual.ColourApexFold.TileKeys.Renames (CanonicalResidual.ColourApexFold.TileBlueprint.graph hole)
+      (CanonicalResidual.ColourApexFold.TileMask.patch g e r) move)
+  (first : move 0 = e.1) (last : move 22 = e.2) : CanonicalResidual.ColourApexFold.TileScan.scan g ≠ none
+'CanonicalResidual.ColourApexFold.TileScan.scan_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+CanonicalResidual.ColourApexFold.TilePartialScan.scan_complete {g : CanonicalResidual.ColourApexFold.Graph}
+  {e hole : CanonicalResidual.ColourApexFold.Edge} {r : List ℕ} {u : ℕ → ℕ}
+  (allowed : hole ∈ CanonicalResidual.ColourApexFold.TilePartialBlueprint.doubleCuts)
+  (ready : CanonicalResidual.ColourApexFold.TileMatcher.meeting (g, e, r) = true)
+  (shape :
+    CanonicalResidual.ColourApexFold.TileKeys.Renames
+      (CanonicalResidual.ColourApexFold.TilePartialBlueprint.double hole)
+      (CanonicalResidual.ColourApexFold.TileMask.patch g e r) u)
+  (first : u 0 = e.1) (last : u 22 = e.2) : CanonicalResidual.ColourApexFold.TilePartialScan.scan g ≠ none
+'CanonicalResidual.ColourApexFold.TilePartialScan.scan_complete' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CanonicalResidual.ColourApexFold.DominatedPorts.locate_complete {g : CanonicalResidual.ColourApexFold.Graph}
+  {e : CanonicalResidual.ColourApexFold.Edge} {r : List ℕ}
+  (can : CanonicalResidual.ColourApexFold.DominatedPorts.eligible (g, e, r) = true) :
+  CanonicalResidual.ColourApexFold.DominatedPorts.locate g ≠ none
+'CanonicalResidual.ColourApexFold.DominatedPorts.locate_complete' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CanonicalResidual.ColourApexFold.PortPhaseJoin.remaining_positive_exact (cap : ℕ) :
+  (∀ (f : Cslib.Logic.PL.CNF ℕ),
+      CanonicalResidual.ColourApexFold.PortPhaseJoin.accept cap f = true ↔ f ∈ Cslib.Complexity.ThreeSAT) ↔
+    ∀ f ∈ Cslib.Complexity.ThreeSAT,
+      CanonicalResidual.ColourApexFold.PortPhaseForce.solveCNF cap f = none →
+        CanonicalResidual.ColourApexFold.PortPhaseJoin.solveGraph
+            (CanonicalResidual.ColourApexFold.OrientationFeedback.compile f) =
+          some true
+'CanonicalResidual.ColourApexFold.PortPhaseJoin.remaining_positive_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CanonicalResidual.ColourApexFold.BalancedPort.evaluate_defined_of_terminal_coverage
+  {g : CanonicalResidual.ColourApexFold.Graph}
+  (covers :
+    CanonicalResidual.ColourApexFold.BalancedPort.TerminalCoverage
+      CanonicalResidual.ColourApexFold.BalancedPort.baseline g) :
+  Option.isSome (CanonicalResidual.ColourApexFold.BalancedPort.evaluate g) = true
+'CanonicalResidual.ColourApexFold.BalancedPort.evaluate_defined_of_terminal_coverage' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CanonicalResidual.ColourApexFold.BalancedPort.P_eq_NP_of_terminal_coverage (cap : ℕ)
+  (covers :
+    ∀ f ∈ Cslib.Complexity.ThreeSAT,
+      CanonicalResidual.ColourApexFold.PortPhaseJoin.solveCNF cap f = none →
+        CanonicalResidual.ColourApexFold.BalancedPort.TerminalCoverage
+          CanonicalResidual.ColourApexFold.BalancedPort.baseline
+          (CanonicalResidual.ColourApexFold.OrientationFeedback.compile f))
+  {Input : Type} (enc : Input ↪ List Bool) : Cslib.Complexity.P enc = Cslib.Complexity.NP enc
+'CanonicalResidual.ColourApexFold.BalancedPort.P_eq_NP_of_terminal_coverage' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CanonicalResidual.ColourApexFold.TerminalPadding.embed_recovers
+  (g : CanonicalResidual.ColourApexFold.TerminalPadding.InputGraph) :
+  ∃ out,
+    CanonicalResidual.ColourApexFold.TerminalPadding.Erase.scan
+          (CanonicalResidual.ColourApexFold.TerminalPadding.embed g) =
+        some out ∧
+      out.1 =
+          CanonicalResidual.ColourApexFold.TerminalPadding.oldNames
+            (CanonicalResidual.ColourApexFold.TerminalPadding.base g) ∧
+        (CanonicalResidual.ColourApexFold.Colourable out 3 ↔ g ∈ Cslib.Complexity.ThreeColoring)
+'CanonicalResidual.ColourApexFold.TerminalPadding.embed_recovers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CanonicalResidual.ColourApexFold.TerminalPadding.threeSAT_to_terminal :
+  Cslib.Complexity.PolyTimeReducible Cslib.Complexity.encCNF CanonicalResidual.ColourApexFold.TerminalPadding.encNetwork
+    Cslib.Complexity.ThreeSAT CanonicalResidual.ColourApexFold.TerminalPadding.TerminalColourable
+'CanonicalResidual.ColourApexFold.TerminalPadding.threeSAT_to_terminal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CanonicalResidual.ColourApexFold.TerminalPadding.P_eq_NP_of_terminal_solver
+  (solve : CanonicalResidual.ColourApexFold.Graph → Bool)
+  (fast :
+    Turing.MultiTapeTM.ComputableInPolyTime solve CanonicalResidual.ColourApexFold.TerminalPadding.encNetwork
+      Turing.MultiTapeTM.encBool)
+  (correct :
+    ∀ (g : CanonicalResidual.ColourApexFold.Graph),
+      CanonicalResidual.ColourApexFold.TerminalPadding.TerminalGraph g →
+        (solve g = true ↔ CanonicalResidual.ColourApexFold.Colourable g 3))
+  {α : Type} (enc : α ↪ List Bool) : Cslib.Complexity.P enc = Cslib.Complexity.NP enc
+'CanonicalResidual.ColourApexFold.TerminalPadding.P_eq_NP_of_terminal_solver' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.shape
+  (p : CanonicalResidual.ColourApexFold.TerminalPadding.Erase.Pattern) : Bool
+'CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.shape' does not depend on any axioms
+CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.checked_cell
+  {p : CanonicalResidual.ColourApexFold.TerminalPadding.Erase.Pattern}
+  (good : CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.shape p = true) {c : ℕ} (used : c ∈ p.2.2) :
+  c ∉ p.2.1 ∧
+    (∀ d ∈ p.2.2, CanonicalResidual.ColourApexFold.adjacent p.1 c d = false) ∧
+      (CanonicalResidual.ColourApexFold.TerminalPadding.Erase.outsideNeighbours p c).length ≤ 2
+'CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.checked_cell' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.table_neutral_exact
+  (p : CanonicalResidual.ColourApexFold.TerminalPadding.Erase.Pattern) :
+  CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.neutral
+        (CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.table p) =
+      true ↔
+    CanonicalResidual.ColourApexFold.TerminalPadding.PairBoundary.Universal
+      (CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.table p)
+'CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.table_neutral_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.Realize.Layered.many_wide_clauses (d : ℕ)
+  (f : Cslib.Logic.PL.CNF ℕ)
+  (exactOnNames :
+    ∀ (z : ℕ → Bool),
+      Cslib.Logic.PL.CNF.eval z f = true ↔
+        CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.Realize.Layered.Feasible d z) :
+  2 ^ (d + 1) ≤ {r ∈ List.toFinset f | d + 3 ≤ List.length r}.card
+'CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.Realize.Layered.many_wide_clauses' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.Realize.Layered.check_poly :
+  Turing.MultiTapeTM.ComputableInPolyTime
+    CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.Realize.Layered.check
+    CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.Realize.Layered.encFlags Turing.MultiTapeTM.encBool
+'CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.Realize.Layered.check_poly' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.LearnedSign.SharedParity.solve_cnf_eq (cap : ℕ)
+  (f : Cslib.Logic.PL.CNF ℕ) :
+  CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.LearnedSign.SharedParity.solveCNF cap f =
+    CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.LearnedSign.solveCNF cap f
+'CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.LearnedSign.SharedParity.solve_cnf_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.PhaseComponents.AtMostTwoProjections
+  (f : Cslib.Logic.PL.CNF ℕ) (names : List ℕ) : Prop
+'CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.PhaseComponents.AtMostTwoProjections' does not depend on any axioms
+CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.PhaseComponents.attempt_total
+  {g : CanonicalResidual.ColourApexFold.Graph} {v : ℕ}
+  (good :
+    CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.shape
+        (CanonicalResidual.ColourApexFold.TerminalPadding.Erase.inspect (g, v)) =
+      true)
+  (bound :
+    ∀
+      r ∈
+        CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.PhaseComponents.regions
+          (CanonicalResidual.ColourApexFold.TerminalPadding.Erase.inspect (g, v)),
+      CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.PhaseComponents.AtMostTwo
+        (CanonicalResidual.ColourApexFold.TerminalPadding.Erase.inspect (g, v), r)) :
+  ∃ b, CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.PhaseComponents.attempt (g, v) = some b
+'CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.PhaseComponents.attempt_total' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.PhaseComponents.Forced.attempt_total
+  {g : CanonicalResidual.ColourApexFold.Graph} {x : ℕ}
+  (good :
+    CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.shape
+        (CanonicalResidual.ColourApexFold.TerminalPadding.Erase.inspect (g, x)) =
+      true)
+  (bound :
+    ∀
+      ns ∈
+        CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.PhaseComponents.Forced.pieces
+          (CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.PhaseComponents.Forced.prepare
+            (CanonicalResidual.ColourApexFold.TerminalPadding.Erase.inspect (g, x))),
+      CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.PhaseComponents.AtMostTwoProjections
+        (CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.frame
+          (CanonicalResidual.ColourApexFold.TerminalPadding.Erase.inspect (g, x)))
+        ns) :
+  ∃ b, CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.PhaseComponents.Forced.attempt (g, x) = some b
+'CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.PhaseComponents.Forced.attempt_total' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.PhaseComponents.Forced.Rigid.attempt_total
+  {g : CanonicalResidual.ColourApexFold.Graph} {x : ℕ} {cut : List ℕ}
+  (good :
+    CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.shape
+        (CanonicalResidual.ColourApexFold.TerminalPadding.Erase.inspect (g, x)) =
+      true)
+  (valid :
+    cut ∈
+      CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.PhaseComponents.Forced.Rigid.cuts
+        (CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.PhaseComponents.Forced.prepare
+          (CanonicalResidual.ColourApexFold.TerminalPadding.Erase.inspect (g, x))))
+  (bounded :
+    ∀
+      ns ∈
+        CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.PhaseComponents.Forced.Rigid.scopes
+          (CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.PhaseComponents.Forced.prepare
+              (CanonicalResidual.ColourApexFold.TerminalPadding.Erase.inspect (g, x)),
+            cut),
+      CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.PhaseComponents.AtMostTwoProjections
+        (CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.frame
+          (CanonicalResidual.ColourApexFold.TerminalPadding.Erase.inspect (g, x)))
+        ns) :
+  ∃ b,
+    CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.PhaseComponents.Forced.Rigid.attempt (g, x) =
+      some b
+'CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.PhaseComponents.Forced.Rigid.attempt_total' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.PhaseComponents.Forced.Rigid.Forest.attempt_total
+  {g : CanonicalResidual.ColourApexFold.Graph} {x : ℕ}
+  (good :
+    CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.shape
+        (CanonicalResidual.ColourApexFold.TerminalPadding.Erase.inspect (g, x)) =
+      true)
+  (forest :
+    CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Forest
+      (CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.PhaseComponents.Forced.Rigid.Forest.seams
+        (CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.PhaseComponents.Forced.prepare
+          (CanonicalResidual.ColourApexFold.TerminalPadding.Erase.inspect (g, x)))))
+  (bound :
+    ∀
+      r ∈
+        CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.PhaseComponents.Forced.Rigid.Forest.keys
+          (CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.PhaseComponents.Forced.Rigid.Forest.mobileGraph
+            (CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.PhaseComponents.Forced.prepare
+              (CanonicalResidual.ColourApexFold.TerminalPadding.Erase.inspect (g, x)))),
+      CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.PhaseComponents.AtMostTwoProjections
+        (CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.frame
+          (CanonicalResidual.ColourApexFold.TerminalPadding.Erase.inspect (g, x)))
+        (CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.PhaseComponents.Forced.Rigid.Forest.zone
+          (CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.PhaseComponents.Forced.Rigid.Forest.mobileGraph
+            (CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.PhaseComponents.Forced.prepare
+              (CanonicalResidual.ColourApexFold.TerminalPadding.Erase.inspect (g, x))))
+          r)) :
+  ∃ b,
+    CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.PhaseComponents.Forced.Rigid.Forest.attempt
+        (g, x) =
+      some b
+'CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.PhaseComponents.Forced.Rigid.Forest.attempt_total' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.PhaseComponents.Forced.Rigid.Forest.solve_cnf_exact
+  {cap : ℕ} {f : Cslib.Logic.PL.CNF ℕ} {b : Bool}
+  (result :
+    CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.PhaseComponents.Forced.Rigid.Forest.solveCNF cap
+        f =
+      some b) :
+  b = true ↔ f.Satisfiable
+'CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.PhaseComponents.Forced.Rigid.Forest.solve_cnf_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.PhaseComponents.Forced.Rigid.Forest.solve_cnf_preserves
+  {cap : ℕ} {f : Cslib.Logic.PL.CNF ℕ} {b : Bool}
+  (previous :
+    CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.PhaseComponents.Forced.Rigid.solveCNF cap f =
+      some b) :
+  CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.PhaseComponents.Forced.Rigid.Forest.solveCNF cap f =
+    some b
+'CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.PhaseComponents.Forced.Rigid.Forest.solve_cnf_preserves' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.PhaseComponents.Forced.Rigid.Forest.solve_cnf_poly
+  (cap : ℕ) :
+  Turing.MultiTapeTM.ComputableInPolyTime
+    (CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.PhaseComponents.Forced.Rigid.Forest.solveCNF cap)
+    CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.PhaseComponents.Forced.Rigid.Forest.C✝
+    CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.PhaseComponents.Forced.Rigid.Forest.D✝
+'CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.PhaseComponents.Forced.Rigid.Forest.solve_cnf_poly' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.PhaseComponents.Forced.Rigid.Forest.Controls.cycle_withholds
+  (broken : Bool) :
+  CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.PhaseComponents.Forced.Rigid.Forest.attempt
+      (CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.PhaseComponents.Forced.Rigid.Forest.Controls.graph
+          (true, broken),
+        0) =
+    none
+'CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.PhaseComponents.Forced.Rigid.Forest.Controls.cycle_withholds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.PhaseComponents.Forced.Rigid.Forest.Controls.cycle_local_models
+  (ns : List ℕ) :
+  ns ∈
+      CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.PhaseComponents.Forced.Rigid.Forest.board
+        (CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.PhaseComponents.Forced.prepare
+          (CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.PhaseComponents.Forced.Rigid.Forest.Controls.view
+            (true, false))) →
+    ∃ d,
+      CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.PhaseComponents.Forced.ProjectedModel
+        (CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.PhaseComponents.Forced.Rigid.Forest.Controls.view
+            (true, false),
+          ns)
+        (CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.PhaseComponents.Forced.Rigid.Forest.Controls.sample✝
+          false false false)
+        d
+'CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.PhaseComponents.Forced.Rigid.Forest.Controls.cycle_local_models' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.PhaseComponents.Forced.Rigid.Forest.Controls.cycle_global_conflict :
+  ¬∃ d,
+      CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.ResidualSigns
+        (CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.PhaseComponents.Forced.Rigid.Forest.Controls.view
+          (true, false))
+        (CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.PhaseComponents.Forced.Rigid.Forest.Controls.sample✝
+          false false false)
+        d
+'CanonicalResidual.ColourApexFold.TerminalPadding.PairBank.Choice.PhaseComponents.Forced.Rigid.Forest.Controls.cycle_global_conflict' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

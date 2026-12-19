@@ -1,0 +1,266 @@
+Cslib.Complexity.VertexCover_npComplete :
+  Cslib.Complexity.NPComplete Cslib.Complexity.encVertexCoverInstance Cslib.Complexity.VertexCover
+'Cslib.Complexity.VertexCover_npComplete' depends on axioms: [propext, Classical.choice, Quot.sound]
+PvsNPNativeBridge.P_eq_NP_of_threeSAT_decider (f : Cslib.Logic.PL.CNF ℕ → Bool)
+  (native : Turing.MultiTapeTM.ComputableInPolyTime f Cslib.Complexity.encCNF Turing.MultiTapeTM.encBool)
+  (correct : ∀ (a : Cslib.Logic.PL.CNF ℕ), f a = true ↔ a ∈ Cslib.Complexity.ThreeSAT) {Input : Type}
+  (enc : Input ↪ List Bool) : Cslib.Complexity.P enc = Cslib.Complexity.NP enc
+'PvsNPNativeBridge.P_eq_NP_of_threeSAT_decider' depends on axioms: [propext, Classical.choice, Quot.sound]
+CanonicalResidual.PhaseJoin.GuardedParityPath.Cut.Streams.Delayed.Factored.Syndrome.CNFBlock.P_eq_NP_of_native_block_checker
+  (native :
+    Turing.MultiTapeTM.ComputableInPolyTime
+      (fun p =>
+        CanonicalResidual.PhaseJoin.GuardedParityPath.Cut.Streams.Delayed.Factored.Syndrome.acceptsComponentRows p.1
+          p.2)
+      CanonicalResidual.PhaseJoin.GuardedParityPath.Cut.Streams.Delayed.Factored.Syndrome.SignatureImage.encBlock
+      Turing.MultiTapeTM.encBool)
+  {Input : Type} (enc : Input ↪ List Bool) : Cslib.Complexity.P enc = Cslib.Complexity.NP enc
+'CanonicalResidual.PhaseJoin.GuardedParityPath.Cut.Streams.Delayed.Factored.Syndrome.CNFBlock.P_eq_NP_of_native_block_checker' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CanonicalResidual.BinaryFrameMonomials.SharedProjection.Orientation.Selector.image_reduction :
+  Cslib.Complexity.PolyTimeReducible CanonicalResidual.DenseLinearPadding.encFixed
+    CanonicalResidual.BinaryFrameMonomials.SharedProjection.Orientation.Selector.encImage
+    CanonicalResidual.DenseLinearPadding.fixedSAT
+    CanonicalResidual.BinaryFrameMonomials.SharedProjection.Orientation.Selector.imageSAT
+'CanonicalResidual.BinaryFrameMonomials.SharedProjection.Orientation.Selector.image_reduction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CanonicalResidual.PinSummary.ExteriorScope.GuardMiddleCut.StarConsequences.PooledUnits.TriangleFree.Encoding.DetachImage.ActualCoverage.P_eq_NP_of_covered_two_cut
+  (g :
+    CanonicalResidual.PinSummary.ExteriorScope.GuardMiddleCut.StarConsequences.PooledUnits.TriangleFree.Padding.Gadget)
+  (cover :
+    ∀ (f : Cslib.Logic.PL.CNF ℕ),
+      CanonicalResidual.PinSummary.ExteriorScope.GuardMiddleCut.StarConsequences.PooledUnits.TriangleFree.Encoding.DetachImage.ActualCoverage.hardCoveringResult
+            g f =
+          none →
+        CanonicalResidual.BinaryTorsoPath.TwoCut.Coverage
+          (CanonicalResidual.PinSummary.ExteriorScope.GuardMiddleCut.StarConsequences.PooledUnits.TriangleFree.Encoding.DetachImage.ActualCoverage.directHardResidual
+            g f))
+  {X : Type} (enc : X ↪ List Bool) : Cslib.Complexity.P enc = Cslib.Complexity.NP enc
+'CanonicalResidual.PinSummary.ExteriorScope.GuardMiddleCut.StarConsequences.PooledUnits.TriangleFree.Encoding.DetachImage.ActualCoverage.P_eq_NP_of_covered_two_cut' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.DoubleCover.Tie.FixedPoint.vertex_cover_to_fixed :
+  Cslib.Complexity.PolyTimeReducible Cslib.Complexity.encVertexCoverInstance
+    CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.DoubleCover.Tie.FixedPoint.encQuery
+    Cslib.Complexity.VertexCover
+    CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.DoubleCover.Tie.FixedPoint.FixedCover
+'CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.DoubleCover.Tie.FixedPoint.vertex_cover_to_fixed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.Leaves.Closure.Joint.Neighborhood.run_stops
+  {rule :
+    CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.Edges →
+      Option CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.Leaves.Closure.Packet}
+  (valid :
+    CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.Leaves.Closure.Joint.Neighborhood.ValidRule rule)
+  (es : CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.Edges) :
+  rule
+      (CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.Leaves.Closure.Joint.Neighborhood.run rule
+          es).1 =
+    none
+'CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.Leaves.Closure.Joint.Neighborhood.run_stops' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.Pendant.simplify_valid :
+  CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.Leaves.Closure.Joint.Neighborhood.ValidRule
+    CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.Pendant.simplify
+'CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.Pendant.simplify_valid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.Pendant.compact_exact
+  (q : CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.Edges × ℕ) :
+  CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.DoubleCover.Tie.FixedPoint.within q ↔
+    ∃ p,
+      CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.Pendant.compact q = some p ∧
+        CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.DoubleCover.Tie.FixedPoint.within p
+'CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.Pendant.compact_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.Pendant.compact_poly :
+  Turing.MultiTapeTM.ComputableInPolyTime
+    CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.Pendant.compact
+    (Turing.MultiTapeTM.encPair CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.Pendant.Es✝
+      CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.Pendant.N✝)
+    (Turing.MultiTapeTM.encOption
+      (Turing.MultiTapeTM.encPair CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.Pendant.Es✝
+        CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.Pendant.N✝))
+'CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.Pendant.compact_poly' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.TwoBoundary.Saturation.compact_exact
+  (q : CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.Edges × ℕ) :
+  CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.TwoBoundary.Saturation.Fits q ↔
+    ∃ p,
+      CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.TwoBoundary.Saturation.compact q = some p ∧
+        CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.TwoBoundary.Saturation.Fits p
+'CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.TwoBoundary.Saturation.compact_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.TwoBoundary.Saturation.compact_poly :
+  Turing.MultiTapeTM.ComputableInPolyTime
+    CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.TwoBoundary.Saturation.compact
+    CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.TwoBoundary.Saturation.Q✝
+    (Turing.MultiTapeTM.encOption
+      CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.TwoBoundary.Saturation.Q✝)
+'CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.TwoBoundary.Saturation.compact_poly' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.TwoBoundary.Saturation.close_stops
+  (g : CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.Edges) :
+  CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.TwoBoundary.Saturation.simplify
+      (CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.TwoBoundary.Saturation.close g).1 =
+    none
+'CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.TwoBoundary.Saturation.close_stops' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SaturationClones.P_eq_NP_of_fixed_solver
+  (solve : CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SaturationClones.Query → Bool)
+  (time :
+    Turing.MultiTapeTM.ComputableInPolyTime solve
+      CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SaturationClones.encQuery
+      Turing.MultiTapeTM.encBool)
+  (correct :
+    ∀ (q : CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SaturationClones.Query),
+      CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.TwoBoundary.Saturation.simplify q.1 = none →
+        (solve q = true ↔
+          CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.DoubleCover.Tie.FixedPoint.within q))
+  {α : Type} (encoding : α ↪ List Bool) : Cslib.Complexity.P encoding = Cslib.Complexity.NP encoding
+'CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SaturationClones.P_eq_NP_of_fixed_solver' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SaturationClones.vertex_cover_to_fixed :
+  Cslib.Complexity.PolyTimeReducible Cslib.Complexity.encVertexCoverInstance
+    CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SaturationClones.encQuery
+    Cslib.Complexity.VertexCover
+    CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SaturationClones.FixedCover
+'CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.SaturationClones.vertex_cover_to_fixed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.TwinQuotient.compress_exact
+  (q : CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.Edges × ℕ) :
+  CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.TwinQuotient.weightedWithin
+      (CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.TwinQuotient.compress q) ↔
+    CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.DoubleCover.Tie.FixedPoint.within q
+'CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.TwinQuotient.compress_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.TwinQuotient.compress_poly :
+  Turing.MultiTapeTM.ComputableInPolyTime
+    CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.TwinQuotient.compress
+    CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.TwinQuotient.D✝
+    CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.TwinQuotient.encWeightedQuery
+'CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.TwinQuotient.compress_poly' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.WeightedTwins.close_stops
+  (q : CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.TwinQuotient.WeightedQuery) :
+  CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.WeightedTwins.step
+      (CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.WeightedTwins.close q) =
+    none
+'CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.WeightedTwins.close_stops' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.WeightedTwins.close_exact
+  (q : CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.TwinQuotient.WeightedQuery) :
+  CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.TwinQuotient.weightedWithin
+      (CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.WeightedTwins.close q) ↔
+    CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.TwinQuotient.weightedWithin q
+'CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.WeightedTwins.close_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.WeightedTwins.close_poly :
+  Turing.MultiTapeTM.ComputableInPolyTime
+    CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.WeightedTwins.close
+    CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.WeightedTwins.W✝
+    CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.WeightedTwins.W✝
+'CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.WeightedTwins.close_poly' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.WeightedTwins.fromUnweighted_exact
+  (q : CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.Edges × ℕ) :
+  CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.TwinQuotient.weightedWithin
+      (CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.WeightedTwins.fromUnweighted q) ↔
+    CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.DoubleCover.Tie.FixedPoint.within q
+'CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.WeightedTwins.fromUnweighted_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.WeightedTwins.fromUnweighted_poly :
+  Turing.MultiTapeTM.ComputableInPolyTime
+    CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.WeightedTwins.fromUnweighted
+    (Turing.MultiTapeTM.encPair CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.WeightedTwins.Es✝
+      CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.WeightedTwins.N✝)
+    CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.WeightedTwins.W✝
+'CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.WeightedTwins.fromUnweighted_poly' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.CoverPlateau.Coverage.same_size_fixed_points :
+  (CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.vertices
+          (CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.CoverPlateau.Coverage.graph 0)).length =
+      7 ∧
+    (CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.vertices
+            (CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.CoverPlateau.Coverage.graph 1)).length =
+        7 ∧
+      List.length (CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.CoverPlateau.Coverage.graph 0) = 11 ∧
+        List.length (CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.CoverPlateau.Coverage.graph 1) =
+            11 ∧
+          CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.WeightedTwins.close
+                (CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.CoverPlateau.Coverage.query 0) =
+              CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.CoverPlateau.Coverage.query 0 ∧
+            CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.WeightedTwins.close
+                (CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.CoverPlateau.Coverage.query 1) =
+              CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.CoverPlateau.Coverage.query 1
+'CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.CoverPlateau.Coverage.same_size_fixed_points' does not depend on any axioms
+CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.CoverFrontier.Coverage.old_failure_now_contracts :
+  CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.CoverPlateau.offer 4
+        CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.CoverFrontier.Coverage.firstQuery
+        CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.CoverFrontier.Coverage.region✝ =
+      none ∧
+    CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.CoverFrontier.offer 4
+          CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.CoverFrontier.Coverage.firstQuery
+          CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.CoverFrontier.Coverage.region✝ =
+        some
+          (CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.CoverFrontier.Coverage.transformed
+            CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.CoverFrontier.Coverage.firstQuery) ∧
+      (CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.vertices
+              (CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.CoverFrontier.Coverage.transformed
+                    CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.CoverFrontier.Coverage.firstQuery).1.1).length =
+          4 ∧
+        CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.TwinQuotient.weightedWithin
+          (CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.CoverFrontier.Coverage.transformed
+            CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.CoverFrontier.Coverage.firstQuery)
+'CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.CoverFrontier.Coverage.old_failure_now_contracts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.CoverAdditive.matching_table_lower {n : ℕ}
+  {rows : CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.CoverFrontier.Choices}
+  (exact :
+    CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.CoverFrontier.Certified
+      (CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.CoverAdditive.matchingQuery n)
+      (CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.CoverAdditive.matchingInside n) n rows) :
+  2 ^ n - 1 ≤ List.length rows
+'CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.CoverAdditive.matching_table_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.CoverAdditive.decideAt_exact {cap : ℕ}
+  {q : CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.TwinQuotient.WeightedQuery}
+  {region picked : List ℕ} {answer : Bool}
+  (h :
+    CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.CoverAdditive.decideAt cap q region picked =
+      some answer) :
+  answer = true ↔
+    CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.CoverAdditive.OnExterior q region
+      (CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.CoverAdditive.keptOutside region picked).toFinset
+'CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.CoverAdditive.decideAt_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.CoverAdditive.decideAt_poly (cap : ℕ) :
+  Turing.MultiTapeTM.ComputableInPolyTime
+    (fun p =>
+      CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.CoverAdditive.decideAt cap p.1.1 p.1.2 p.2)
+    CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.CoverAdditive.Q✝
+    (Turing.MultiTapeTM.encOption CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.CoverAdditive.B✝)
+'CanonicalResidual.Probe.SharedSeedConsequences.Search.PairCover.CoverAdditive.decideAt_poly' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

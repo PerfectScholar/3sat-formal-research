@@ -1,0 +1,45 @@
+import ResidualBinaryBankDemandRadiusTernaryDenial
+import ResidualPhaseChoiceTernaryDenialControls
+
+#print axioms CanonicalResidual.ProjectionWidth.ChoicePair.TernaryDenial.old_below
+#print axioms CanonicalResidual.ProjectionWidth.ChoicePair.TernaryDenial.at_or_above
+#print axioms CanonicalResidual.ProjectionWidth.ChoicePair.TernaryDenial.lookup_owner
+#print axioms CanonicalResidual.ProjectionWidth.ChoicePair.TernaryDenial.lookup_old
+#print axioms CanonicalResidual.ProjectionWidth.ChoicePair.TernaryDenial.compile_unique
+#print axioms CanonicalResidual.ProjectionWidth.ChoicePair.TernaryDenial.permits_symm
+#print axioms CanonicalResidual.ProjectionWidth.ChoicePair.TernaryDenial.allowed_build
+#print axioms CanonicalResidual.ProjectionWidth.ChoicePair.TernaryDenial.compile_exact
+#print axioms CanonicalResidual.ProjectionWidth.ChoicePair.TernaryDenial.three_options_per_denial
+#print axioms CanonicalResidual.ProjectionWidth.ChoicePair.TernaryDenial.candidates_offered
+#print axioms CanonicalResidual.ProjectionWidth.ChoicePair.TernaryDenial.query_unique
+#print axioms CanonicalResidual.ProjectionWidth.ChoicePair.TernaryDenial.selected_triple_restricts
+#print axioms CanonicalResidual.ProjectionWidth.ChoicePair.TernaryDenial.denied_avoided
+#print axioms CanonicalResidual.ProjectionWidth.ChoicePair.TernaryDenial.augment_exact
+#print axioms CanonicalResidual.ProjectionWidth.ChoicePair.TernaryDenial.prepare_exact
+#print axioms CanonicalResidual.ProjectionWidth.ChoicePair.TernaryDenial.follow_exact
+#print axioms CanonicalResidual.ProjectionWidth.ChoicePair.TernaryDenial.run_exact
+#print axioms CanonicalResidual.ProjectionWidth.ChoicePair.TernaryDenial.cutoff_poly
+#print axioms CanonicalResidual.ProjectionWidth.ChoicePair.TernaryDenial.numbered_poly
+#print axioms CanonicalResidual.ProjectionWidth.ChoicePair.TernaryDenial.new_rows_poly
+#print axioms CanonicalResidual.ProjectionWidth.ChoicePair.TernaryDenial.lookup_poly
+#print axioms CanonicalResidual.ProjectionWidth.ChoicePair.TernaryDenial.target_poly
+#print axioms CanonicalResidual.ProjectionWidth.ChoicePair.TernaryDenial.permits_poly
+#print axioms CanonicalResidual.ProjectionWidth.ChoicePair.TernaryDenial.build_poly
+#print axioms CanonicalResidual.ProjectionWidth.ChoicePair.TernaryDenial.compile_poly
+#print axioms CanonicalResidual.ProjectionWidth.ChoicePair.TernaryDenial.query_poly
+#print axioms CanonicalResidual.ProjectionWidth.ChoicePair.TernaryDenial.candidates_poly
+#print axioms CanonicalResidual.ProjectionWidth.ChoicePair.TernaryDenial.deny_poly
+#print axioms CanonicalResidual.ProjectionWidth.ChoicePair.TernaryDenial.discover_poly
+#print axioms CanonicalResidual.ProjectionWidth.ChoicePair.TernaryDenial.augment_poly
+#print axioms CanonicalResidual.ProjectionWidth.ChoicePair.TernaryDenial.prepare_poly
+#print axioms CanonicalResidual.ProjectionWidth.ChoicePair.TernaryDenial.follow_poly
+#print axioms CanonicalResidual.ProjectionWidth.ChoicePair.TernaryDenial.run_poly
+#print axioms CanonicalResidual.ProjectionWidth.ChoicePair.TernaryDenial.Controls.three_rows_pass_individual_extension
+#print axioms CanonicalResidual.ProjectionWidth.ChoicePair.TernaryDenial.Controls.simultaneous_extension_refuted
+#print axioms CanonicalResidual.ProjectionWidth.ChoicePair.TernaryDenial.Controls.ternary_denial_discovered
+#print axioms CanonicalResidual.ProjectionWidth.ChoicePair.TernaryDenial.Controls.all_three_zero_pairs_extend
+#print axioms CanonicalResidual.ProjectionWidth.ChoicePair.TernaryDenial.Controls.one_three_choice_row
+#print axioms CanonicalResidual.ProjectionWidth.ChoicePair.TernaryDenial.Controls.compiled_projection_excludes_only_zero_triple
+#print axioms CanonicalResidual.ProjectionWidth.ChoicePair.TernaryDenial.Controls.compiled_fixture_satisfiable
+#print axioms CanonicalResidual.BinaryBankHull.LearnedFrame.ScopedDenial.Affine.Exchange.DemandRadius.TernaryDenial.probe_exact
+#print axioms CanonicalResidual.BinaryBankHull.LearnedFrame.ScopedDenial.Affine.Exchange.DemandRadius.TernaryDenial.probe_poly

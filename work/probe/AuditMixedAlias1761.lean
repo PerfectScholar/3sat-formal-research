@@ -1,0 +1,36 @@
+import ReplayMixedAlias1761
+import ModThreeMixedAliasResolutionNative
+
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.signed_clause_value
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.normalized_not_value
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.literal_boolean
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.literal_poly
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.AliasResolution.orientation_iff
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.AliasResolution.same_iff
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.AliasResolution.compatible_iff
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.AliasResolution.pick_spec
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.AliasResolution.ordered_good
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.AliasResolution.resolves
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.AliasResolution.rewrite_exact
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.AliasResolution.rewrite_eligible
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.AliasResolution.rewrite_count
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.AliasResolution.verdict_exact
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.AliasResolution.solve_exact
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.AliasResolution.describe_poly
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.AliasResolution.index_poly
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.AliasResolution.pick_poly
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.AliasResolution.install_poly
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.AliasResolution.rewrite_poly
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.AliasResolution.verdict_poly
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.AliasResolution.solve_poly
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.AliasResolution.Replay.positive_rewrites
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.AliasResolution.Replay.control_unchanged
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.AliasResolution.Replay.positive_previously_stuck
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.AliasResolution.Replay.control_previously_stuck
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.AliasResolution.Replay.control_joint_exact
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.AliasResolution.Replay.control_joint_no_aux
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.AliasResolution.Replay.units_clear
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.AliasResolution.Replay.positive_solves
+#print axioms CanonicalResidual.ModThreeDense.PairMasks.ResidueReadouts.LocalLift.BooleanHull.Products.Board.Dominance.Mixed.solveAliases_exact
+#print axioms CanonicalResidual.ModThreeDense.PairMasks.ResidueReadouts.LocalLift.BooleanHull.Products.Board.Dominance.Mixed.solveAliases_source_exact
+#print axioms CanonicalResidual.ModThreeDense.PairMasks.ResidueReadouts.LocalLift.BooleanHull.Products.Board.Dominance.Mixed.solveAliases_poly

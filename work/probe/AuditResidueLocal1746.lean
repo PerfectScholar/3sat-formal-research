@@ -1,0 +1,24 @@
+import ReplayResidueLocal1746
+
+#print axioms CanonicalResidual.ModThreeDense.PairMasks.ResidueReadouts.LocalLift.affine_classification
+#print axioms CanonicalResidual.ModThreeDense.PairMasks.ResidueReadouts.LocalLift.form_unique
+#print axioms CanonicalResidual.ModThreeDense.PairMasks.ResidueReadouts.LocalLift.separate_eval
+#print axioms CanonicalResidual.ModThreeDense.PairMasks.ResidueReadouts.LocalLift.positive_row_separates
+#print axioms CanonicalResidual.ModThreeDense.PairMasks.ResidueReadouts.LocalLift.exact_with_four_coordinates
+#print axioms CanonicalResidual.ModThreeDense.PairMasks.ResidueReadouts.LocalLift.forbidden_exists
+#print axioms CanonicalResidual.ModThreeDense.PairMasks.ResidueReadouts.LocalLift.fills_cube
+#print axioms CanonicalResidual.ModThreeDense.PairMasks.ResidueReadouts.LocalLift.no_exact_affine_witness
+#print axioms CanonicalResidual.ModThreeDense.PairMasks.ResidueReadouts.LocalLift.not_rigid
+#print axioms CanonicalResidual.ModThreeDense.PairMasks.ResidueReadouts.LocalLift.nonzero_direction
+#print axioms CanonicalResidual.ModThreeDense.PairMasks.ResidueReadouts.LocalLift.three_field_lifts
+#print axioms CanonicalResidual.ModThreeDense.PairMasks.ResidueReadouts.LocalLift.atom_has_local_relation
+#print axioms CanonicalResidual.ModThreeDense.PairMasks.ResidueReadouts.LocalLift.source_width
+#print axioms CanonicalResidual.ModThreeDense.PairMasks.ResidueReadouts.LocalLift.source_bound
+#print axioms CanonicalResidual.ModThreeDense.PairMasks.ResidueReadouts.LocalLift.source_exact
+#print axioms CanonicalResidual.ModThreeDense.PairMasks.ResidueReadouts.LocalLift.positive_packet_shape
+#print axioms CanonicalResidual.ModThreeDense.PairMasks.ResidueReadouts.LocalLift.positive_packet_bound
+#print axioms CanonicalResidual.ModThreeDense.PairMasks.ResidueReadouts.LocalLift.positive_packet_with_names_poly
+#print axioms CanonicalResidual.ModThreeDense.PairMasks.ResidueReadouts.LocalLift.positive_packet_exact
+#print axioms CanonicalResidual.ModThreeDense.PairMasks.ResidueReadouts.LocalLift.positive_packet_boolean_unique
+#print axioms CanonicalResidual.ModThreeDense.PairMasks.ResidueReadouts.LocalLift.positive_packet_has_direction
+#print axioms CanonicalResidual.ModThreeDense.PairMasks.ResidueReadouts.LocalLift.Replay.phase_contrast

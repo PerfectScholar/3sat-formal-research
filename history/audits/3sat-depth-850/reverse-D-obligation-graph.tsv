@@ -1,0 +1,15 @@
+available_by_milestone	goal	verified_sufficient_obligation	lean_evidence	source_paths
+3	P=NP	3-SAT total decider	P_eq_NP_of_threeSAT_decider	outputs/PvsNPNativeBridge.lean:177
+203	3-SAT total decider	CNFBlock checker bit-time obligation	decideThree_exact + decideThree_poly_of_checker	outputs/ResidualGuardedParityDelayedSyndromeCNFBlockNative.lean:145
+524	3-SAT total decider	DenseLinearPadding fixed instance decider	fixed_complete	outputs/ResidualDenseLinearPaddingNative.lean:86
+524	DenseLinearPadding fixed instance decider	orientation quotient image decider	image_reduction	outputs/ResidualBinaryFrameOrientationImage.lean:60
+782	P=NP	EUThreeSAT total decider	EUThreeSAT_npComplete invoked by P_eq_NP_of_unresolved_table_solver	outputs/ResidualPositiveWitnessActualDirectStars.lean:97
+782	EUThreeSAT total decider	actual unresolved hard residual decider	hard_covering_result_exact + hard_table_exact + hard_table_poly	outputs/ResidualPositiveWitnessActualDirectStars.lean:97
+807	actual unresolved hard residual decider	two-cut coverage on all actually unresolved inputs	two_cut_poly + solve_total used by P_eq_NP_of_covered_two_cut	outputs/ResidualBinaryTorsoTwoCutActual.lean:151
+841	P=NP	unrestricted ordinary Vertex Cover decider	VertexCover_npComplete invoked by P_eq_NP_of_fixed_solver	outputs/ResidualProbeSharedSeedPairFixedPointNative.lean:155
+841	unrestricted ordinary Vertex Cover decider	#840 DoubleCover.Tie fixed-point decider	vertex_cover_to_fixed	outputs/ResidualProbeSharedSeedPairFixedPointNative.lean:147
+842	#840 DoubleCover.Tie fixed-point decider	#842 pendant closure residual decider	Pendant.compact_exact + compact_poly + Neighborhood.run_stops with Pendant.simplify_valid	outputs/ResidualProbeSharedSeedPairPendantReduction.lean:305; outputs/ResidualProbeSharedSeedPairPendantNative.lean:225; outputs/ResidualProbeSharedSeedPairNeighborhoodClosure.lean:72
+844	#842 pendant closure residual decider	#844 joint saturation fixed-point decider	TwoBoundary.Saturation.compact_exact + compact_poly + close_stops	outputs/ResidualProbeSharedSeedPairTwoBoundarySaturation.lean:192; outputs/ResidualProbeSharedSeedPairTwoBoundarySaturation.lean:243; outputs/ResidualProbeSharedSeedPairTwoBoundarySaturationNative.lean:139
+845	unrestricted ordinary Vertex Cover decider	#844 joint saturation fixed-point decider	SaturationClones.vertex_cover_to_fixed	outputs/ResidualProbeSharedSeedPairSaturationCloneHardNative.lean:82
+846	#844 joint saturation fixed-point decider	#846 weighted quotient image decider	TwinQuotient.compress_exact + compress_poly	outputs/ResidualProbeSharedSeedPairTwinQuotient.lean:187; outputs/ResidualProbeSharedSeedPairTwinQuotientNative.lean:68
+847	#846 weighted quotient image decider	#847 weighted-twin closure image decider	WeightedTwins.close_exact + close_poly + close_stops	outputs/ResidualProbeSharedSeedPairWeightedTwinsClosure.lean:26; outputs/ResidualProbeSharedSeedPairWeightedTwinsClosure.lean:46; outputs/ResidualProbeSharedSeedPairWeightedTwinsClosure.lean:196

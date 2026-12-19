@@ -1,0 +1,75 @@
+param([switch]$ReuseOfficialLogs)
+$ErrorActionPreference = 'Stop'
+$prefix = 'ResidualCommonNeighbor'
+$items = @(
+  @{ Name = ($prefix + 'CirculantCoverage'); Tag = 'SharedCoverage'; Count = 1 },
+  @{ Name = ($prefix + 'OddCycle'); Tag = 'OddCycle'; Count = 5 },
+  @{ Name = ($prefix + 'OddRepairBound'); Tag = 'RepairBound'; Count = 4 },
+  @{ Name = ($prefix + 'Context'); Tag = 'Context'; Count = 10 }
+)
+$logLines = @('Milestone 1915 official Lean replay')
+$axiomNames = @()
+$srcList = @()
+$shell = (Get-Process -Id $PID).Path
+foreach ($module in $items) {
+  $source = 'outputs/' + $module.Name + '.lean'
+  $tag = $module.Tag
+  $report = "work/probe/M1915-$tag-audit.log"
+  if ($ReuseOfficialLogs) {
+    if ((Get-Item -LiteralPath $report).LastWriteTimeUtc -lt (Get-Item -LiteralPath $source).LastWriteTimeUtc) {
+      throw "Source is newer than its official replay $source"
+    }
+  } else {
+    & $shell -NoProfile -File ./work/check-research-lean.ps1 -Source $source *> $report
+    if ($LASTEXITCODE -ne 0) { Get-Content -LiteralPath $report -Tail 55; throw "Lean replay failed for $source" }
+  }
+  $proof = [IO.File]::ReadAllText((Get-Item -LiteralPath $report).FullName).Trim()
+  if ($proof -match 'sorryAx|warning:|error:' -or !$proof) { throw "Unclean Lean replay for $source" }
+  $wanted = [regex]::Matches([IO.File]::ReadAllText((Get-Item -LiteralPath $source).FullName), '(?m)^#print axioms ([\w.]+)\s*$')
+  $found = [regex]::Matches($proof,"'([^']+)' (?:depends on axioms: \[([^\]]*)\]|does not depend on any axioms)")
+  if ($wanted.Count -ne $module.Count -or $wanted.Count -ne $found.Count) { throw "Missing Lean axiom checks for $source" }
+  for ($i = 0; $i -lt $wanted.Count; $i++) {
+    $decl = $found[$i].Groups[1].Value
+    $name = $wanted[$i].Groups[1].Value
+    if ($decl -cne $name -and !$decl.EndsWith('.' + $name)) { throw "Unexpected declaration in replay $source" }
+    foreach ($axiom in ($found[$i].Groups[2].Value -split ',\s*' | Where-Object { $_ })) {
+      if ($axiom -notin @('propext', 'Classical.choice', 'Quot.sound')) { throw "Unrecognized axiom $axiom for $decl" }
+    }
+    $axiomNames += $decl
+  }
+  $srcList += $source
+  $logLines += "Checking $source", $proof
+  Write-Output "Verified $tag"
+}
+$file = (Resolve-Path -LiteralPath 'work/goal-research-state.json').Path
+$raw = [IO.File]::ReadAllText($file)
+$state = ConvertFrom-Json -InputObject $raw -Depth 100
+if ($state.renumberedMilestones[-1].number -ne 1914 -or $axiomNames.Count -ne 20) { throw 'Unexpected ledger or Lean declaration count' }
+$entry = [ordered]@{
+  number = 1915
+  title = '二元閉合能排除局部障礙，奇循環族仍需要線性修補'
+  lean = $srcList
+  replay = 'Run work/check-research-lean.ps1 -Source on the listed sources in order. The combined report is work/probe/M1915-Audit.log.'
+  checked = 'Official Lean 4.36.0-rc2 replay of three new modules and one reused coverage dependency. Twenty declaration audits reported only propext, Classical.choice and Quot.sound where used. The reused coverage module exposes three existing lemmas with unchanged proof terms.'
+  observation = 'Exact binary-context clause closure now runs before common-neighbor strengthening. It is composed into the native polynomial portfolio and the pinned-third control is recovered. It also recovers a coupled four-row example where the two problematic selected pairs were individually compatible with the binary core. For circulants of size n>=14 with n congruent to 1 modulo 4, an explicit period-four assignment satisfies the original ternary CNF. Binary-context closure leaves these formulas fixed. The structurally chosen binary demands impose alternating values on an odd cycle, so the probe declines. Every proper subset of the 2n distinct signed demands is satisfiable: after one signed demand is omitted an alternating path can choose the phase that falsifies only the omitted demand. Every simultaneous model of the original ternary CNF and a retained demand subset omits at least ceil(n/2) signed demands. This follows by proving defects on adjacent variables cannot be separated by two consecutive alternating edges, then injecting defects into omitted signed demands.'
+  remaining = 'Checking any bounded number of the selected binary demands can miss their joint conflict. The exact context prepass does not settle this family via neighbor scoring. Totality of the broader portfolio on arbitrary ternary CNF remains the condition in the P=NP bridge.'
+  verifiedTheorems = $axiomNames
+}
+$tail = [regex]::Match($raw, '\r?\n  \]\r?\n\}\s*\z')
+if (!$tail.Success) { throw 'Ledger tail did not match' }
+$nl = if ($raw.Contains([Environment]::NewLine)) { [Environment]::NewLine } else { "`n" }
+$entryText = ($entry | ConvertTo-Json -Depth 12) -split '\r?\n'
+$indented = ($entryText | ForEach-Object { '    ' + $_ }) -join $nl
+$result = $raw.Substring(0,$tail.Index) + ',' + $nl + $indented + $tail.Value
+$after = ConvertFrom-Json -InputObject $result -Depth 100
+if ($after.renumberedMilestones.Count -ne ($state.renumberedMilestones.Count + 1) -or
+    $after.renumberedMilestones[-1].number -ne 1915) { throw 'Candidate ledger failed validation' }
+$audit = Join-Path (Get-Location) 'work/probe/M1915-Audit.log'
+[IO.File]::WriteAllText($audit, ($logLines -join [Environment]::NewLine) + [Environment]::NewLine)
+$tmpPath = $file + '.m1915-tmp'
+[IO.File]::WriteAllText($tmpPath,$result)
+if ([IO.File]::ReadAllText($file) -cne $raw) { throw 'Ledger modified by another process' }
+[IO.File]::Move($tmpPath,$file,$true)
+$rec = (ConvertFrom-Json -InputObject ([IO.File]::ReadAllText($file)) -Depth 100).renumberedMilestones[-1]
+$rec | Select-Object number,title,checked
+Get-Item -LiteralPath $audit | Select-Object Name,Length

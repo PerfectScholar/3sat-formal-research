@@ -1,0 +1,36 @@
+import ResidualBinaryBankDemandRadiusTripleExtension
+import ResidualPhaseChoiceTripleExtensionControls
+import ResidualPhaseChoiceTripleExtensionBarrier
+
+#print axioms CanonicalResidual.NAE.pair_nat_poly
+#print axioms CanonicalResidual.ProjectionWidth.ChoiceHelly.coherent_choices_poly
+#print axioms CanonicalResidual.ProjectionWidth.ChoicePair.TripleExtension.name_injective
+#print axioms CanonicalResidual.ProjectionWidth.ChoicePair.TripleExtension.scopes_exact
+#print axioms CanonicalResidual.ProjectionWidth.ChoicePair.TripleExtension.mass_bound
+#print axioms CanonicalResidual.ProjectionWidth.ChoicePair.TripleExtension.value_word
+#print axioms CanonicalResidual.ProjectionWidth.ChoicePair.TripleExtension.row_test_is_anchor_extension
+#print axioms CanonicalResidual.ProjectionWidth.ChoicePair.TripleExtension.tables_exact
+#print axioms CanonicalResidual.ProjectionWidth.ChoicePair.TripleExtension.refutes_sound
+#print axioms CanonicalResidual.ProjectionWidth.ChoicePair.TripleExtension.follow_exact
+#print axioms CanonicalResidual.ProjectionWidth.ChoicePair.TripleExtension.run_exact
+#print axioms CanonicalResidual.ProjectionWidth.ChoicePair.TripleExtension.name_poly
+#print axioms CanonicalResidual.ProjectionWidth.ChoicePair.TripleExtension.scopes_poly
+#print axioms CanonicalResidual.ProjectionWidth.ChoicePair.TripleExtension.keeps_poly
+#print axioms CanonicalResidual.ProjectionWidth.ChoicePair.TripleExtension.table_poly
+#print axioms CanonicalResidual.ProjectionWidth.ChoicePair.TripleExtension.tables_poly
+#print axioms CanonicalResidual.ProjectionWidth.ChoicePair.TripleExtension.refutes_poly
+#print axioms CanonicalResidual.ProjectionWidth.ChoicePair.TripleExtension.follow_poly
+#print axioms CanonicalResidual.ProjectionWidth.ChoicePair.TripleExtension.run_poly
+#print axioms CanonicalResidual.ProjectionWidth.ChoicePair.TripleExtension.Controls.shifted_seed_nonempty
+#print axioms CanonicalResidual.ProjectionWidth.ChoicePair.TripleExtension.Controls.shifted_seed_changes_after_one_pass
+#print axioms CanonicalResidual.ProjectionWidth.ChoicePair.TripleExtension.Controls.shifted_refuted
+#print axioms CanonicalResidual.ProjectionWidth.ChoicePair.TripleExtension.Controls.equality_still_accepted
+#print axioms CanonicalResidual.ProjectionWidth.ChoicePair.TripleExtension.Controls.shifted_internal_only_fixed
+#print axioms CanonicalResidual.ProjectionWidth.ChoicePair.TripleExtension.Controls.shifted_internal_only_nonempty
+#print axioms CanonicalResidual.ProjectionWidth.ChoicePair.TripleExtension.Barrier.all_tables_nonempty
+#print axioms CanonicalResidual.ProjectionWidth.ChoicePair.TripleExtension.Barrier.overlap_fixed
+#print axioms CanonicalResidual.ProjectionWidth.ChoicePair.TripleExtension.Barrier.no_rejection
+#print axioms CanonicalResidual.ProjectionWidth.ChoicePair.TripleExtension.Barrier.declines
+#print axioms CanonicalResidual.ProjectionWidth.ChoicePair.TripleExtension.Barrier.unsatisfiable
+#print axioms CanonicalResidual.BinaryBankHull.LearnedFrame.ScopedDenial.Affine.Exchange.DemandRadius.TripleExtension.probe_exact
+#print axioms CanonicalResidual.BinaryBankHull.LearnedFrame.ScopedDenial.Affine.Exchange.DemandRadius.TripleExtension.probe_poly

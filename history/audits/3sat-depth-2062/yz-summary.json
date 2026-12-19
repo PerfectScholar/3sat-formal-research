@@ -1,0 +1,9 @@
+{
+  "snapshot": 2062,
+  "reverse_depth_in_audited_graph": 56,
+  "reverse_terminal": "#1996 two-edge-path image residual completion",
+  "NAE_route_edges": 25,
+  "fixed_z_catalogue": 18,
+  "verified_components": 2,
+  "verified_z": 16
+}

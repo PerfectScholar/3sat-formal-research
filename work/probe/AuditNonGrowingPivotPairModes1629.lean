@@ -1,0 +1,29 @@
+import ResidualNonGrowingPivotPairModesNative
+import ReplayNonGrowingPivotPairModes1629
+
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.parity_exact
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.exact_arm
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.encode_exact
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.relaxed_exact
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.model_relaxed
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.fiber_exact
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.noSplit_exact
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.oneMode_exact
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.linked_mode
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.oneMode_of_linked
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.uniform_complete
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.solve_exact
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.extract_sound
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.attemptCNF_exact
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.fiber_poly
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.oneMode_poly
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.solve_poly
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.extract_poly
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.attemptCNF_poly
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.Replay.pair_cycle_forces_split
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.Replay.literal_cycle_forces_equal
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.Replay.control_reuse_across_signs
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.Replay.finds_conflict_in_subset
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.Replay.conflict_unsatisfiable
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.Replay.outside_clauses_require_coverage
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.Replay.mixed_counterexample

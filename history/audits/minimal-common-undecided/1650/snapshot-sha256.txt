@@ -1,0 +1,1 @@
+8268fb1e006afb2f8a214c06dd2336431c19b8e19eb782dfee10efb565a76f24  goal-research-state.json (frozen ledger)

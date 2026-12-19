@@ -1,0 +1,26 @@
+import ResidualWidePairReificationNative
+import ResidualWidePairReificationReplay
+
+#print axioms CanonicalResidual.WidePairSupport.OneRowAbsorption.inspect_eq_of_ready
+#print axioms CanonicalResidual.WidePairSupport.Reification.allPairs_mem
+#print axioms CanonicalResidual.WidePairSupport.Reification.blocks_mem
+#print axioms CanonicalResidual.WidePairSupport.Reification.blocks_width
+#print axioms CanonicalResidual.WidePairSupport.Reification.blocks_bound
+#print axioms CanonicalResidual.WidePairSupport.Reification.named_blocks_bound
+#print axioms CanonicalResidual.WidePairSupport.Reification.blocks_eval_iff
+#print axioms CanonicalResidual.WidePairSupport.Reification.frame_attach_iff
+#print axioms CanonicalResidual.WidePairSupport.Reification.ready_subset_of_frames
+#print axioms CanonicalResidual.WidePairSupport.Reification.ready_reify_step_iff
+#print axioms CanonicalResidual.WidePairSupport.Reification.ready_reify_iter_iff
+#print axioms CanonicalResidual.WidePairSupport.Reification.ready_compile_iff
+#print axioms CanonicalResidual.WidePairSupport.Reification.compiled_seed_exact
+#print axioms CanonicalResidual.WidePairSupport.Reification.compiled_pins_exact
+#print axioms CanonicalResidual.WidePairSupport.Reification.same_bans
+#print axioms CanonicalResidual.WidePairSupport.Reification.compile_inspect_eq
+#print axioms CanonicalResidual.WidePairSupport.Reification.compile_eval
+#print axioms CanonicalResidual.WidePairSupport.Reification.allPairs_poly
+#print axioms CanonicalResidual.WidePairSupport.Reification.blocks_poly
+#print axioms CanonicalResidual.WidePairSupport.Reification.attach_poly
+#print axioms CanonicalResidual.WidePairSupport.Reification.compile_poly
+#print axioms CanonicalResidual.WidePairSupport.Reification.Replay.wheel_binary_sat
+#print axioms CanonicalResidual.WidePairSupport.Reification.Replay.compiled_wheel_unsat

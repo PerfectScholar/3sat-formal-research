@@ -1,0 +1,33 @@
+import ReplayObservationRankSharedStack1784
+
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.Shared.nodup_encoding_le
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.Shared.distinctNames_encoding_le
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.Shared.projected_names
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.Shared.pieces_within
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.Shared.piece_count
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.Shared.Within.weaken
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.Shared.key_within
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.Shared.child_within
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.Shared.chosen_child_within
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.Shared.child_count_le
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.Shared.chosen_child_count
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.Shared.reachable_within_or_root
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.Shared.rank_le_vars
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.Shared.reachable_cnf_scope
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.Shared.reachable_rank_le
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.Shared.within_bit_bound
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.Shared.reachable_bit_bound
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.Shared.choose_none_of_rank_zero
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.Shared.reachable_fanout
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.Shared.fullVisits_charge
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.Shared.fullVisits_bound
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.Shared.fullVisits_encoded_bound
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.Shared.Stack.run_add
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.Shared.Stack.run_idle
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.Shared.Stack.run_visit
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.Shared.Stack.steps_le
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.Shared.Stack.execute_eq
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.Shared.Replay.affine_rows_can_grow
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.Shared.Replay.zero_rank_call_count
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.Shared.Replay.explicit_stack
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.Shared.Replay.budgeted_entry

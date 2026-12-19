@@ -1,0 +1,40 @@
+import ResidualWidePairConditionalFeedbackNative
+import ResidualWidePairConditionalFeedbackReplay
+
+#print axioms CanonicalResidual.WidePairSupport.ConditionalCapacity.Feedback.fresh_exact
+#print axioms CanonicalResidual.WidePairSupport.ConditionalCapacity.Feedback.step_exact
+#print axioms CanonicalResidual.WidePairSupport.ConditionalCapacity.Feedback.step_sublist
+#print axioms CanonicalResidual.WidePairSupport.ConditionalCapacity.Feedback.keeps
+#print axioms CanonicalResidual.WidePairSupport.ConditionalCapacity.Feedback.residual_sound
+#print axioms CanonicalResidual.WidePairSupport.ConditionalCapacity.Feedback.step_eval
+#print axioms CanonicalResidual.WidePairSupport.ConditionalCapacity.Feedback.atRound_succ
+#print axioms CanonicalResidual.WidePairSupport.ConditionalCapacity.Feedback.atRound_sublist
+#print axioms CanonicalResidual.WidePairSupport.ConditionalCapacity.Feedback.atRound_eval
+#print axioms CanonicalResidual.WidePairSupport.ConditionalCapacity.Feedback.atRound_fixed
+#print axioms CanonicalResidual.WidePairSupport.ConditionalCapacity.Feedback.tick_spec
+#print axioms CanonicalResidual.WidePairSupport.ConditionalCapacity.Feedback.iterate_spec
+#print axioms CanonicalResidual.WidePairSupport.ConditionalCapacity.Feedback.close_eq
+#print axioms CanonicalResidual.WidePairSupport.ConditionalCapacity.Feedback.close_fixed
+#print axioms CanonicalResidual.WidePairSupport.ConditionalCapacity.Feedback.close_sublist
+#print axioms CanonicalResidual.WidePairSupport.ConditionalCapacity.Feedback.fixed_has_no_fresh
+#print axioms CanonicalResidual.WidePairSupport.ConditionalCapacity.Feedback.closedFormula_model
+#print axioms CanonicalResidual.WidePairSupport.ConditionalCapacity.Feedback.tryClosed_exact
+#print axioms CanonicalResidual.WidePairSupport.ConditionalCapacity.Feedback.decideCNF_exact
+#print axioms CanonicalResidual.WidePairSupport.ConditionalCapacity.Feedback.decideCNF_retains
+#print axioms CanonicalResidual.WidePairSupport.ConditionalCapacity.Feedback.prepare_poly
+#print axioms CanonicalResidual.WidePairSupport.ConditionalCapacity.Feedback.augmented_poly
+#print axioms CanonicalResidual.WidePairSupport.ConditionalCapacity.Feedback.pending_poly
+#print axioms CanonicalResidual.WidePairSupport.ConditionalCapacity.Feedback.queries_poly
+#print axioms CanonicalResidual.WidePairSupport.ConditionalCapacity.Feedback.accepts_poly
+#print axioms CanonicalResidual.WidePairSupport.ConditionalCapacity.Feedback.fresh_poly
+#print axioms CanonicalResidual.WidePairSupport.ConditionalCapacity.Feedback.step_poly
+#print axioms CanonicalResidual.WidePairSupport.ConditionalCapacity.Feedback.tick_poly
+#print axioms CanonicalResidual.WidePairSupport.ConditionalCapacity.Feedback.close_poly
+#print axioms CanonicalResidual.WidePairSupport.ConditionalCapacity.Feedback.raw_round_bound
+#print axioms CanonicalResidual.WidePairSupport.ConditionalCapacity.Feedback.closedFormula_poly
+#print axioms CanonicalResidual.WidePairSupport.ConditionalCapacity.Feedback.tryClosed_poly
+#print axioms CanonicalResidual.WidePairSupport.ConditionalCapacity.Feedback.older_poly
+#print axioms CanonicalResidual.WidePairSupport.ConditionalCapacity.Feedback.decideCNF_poly
+#print axioms CanonicalResidual.WidePairSupport.ConditionalCapacity.Feedback.Replay.relay_consequences
+#print axioms CanonicalResidual.WidePairSupport.ConditionalCapacity.Feedback.Replay.relay_sat
+#print axioms CanonicalResidual.WidePairSupport.ConditionalCapacity.Feedback.Replay.relay_unit

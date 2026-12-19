@@ -1,0 +1,20 @@
+# Guard support for exterior-positive width-three encodings
+
+Fix finitely many pairwise disjoint exterior blocks, each with at least four variables. The represented relation requires a true variable in every block. An auxiliary phase assigns all `k` auxiliary variables. A signed guard mentions distinct auxiliary variables and is active when the phase falsifies every literal in it.
+
+For a block `i` and phase `q`, let `C(i,q)` be the singleton choices accepted on that block. The same guard is active on an entire subcube. Any local clause using that guard must contain every exterior variable offered anywhere in the subcube. Its exterior part can therefore be restricted to exactly that union. A table suffices when it stays inside each block, covers every tuple of one choice per block in a common phase, and gives every block and phase an active nonempty guard whose size plus its union of offered choices is at most three. `encoding_iff` proves necessity and sufficiency, including guards with empty support.
+
+This shares the work of deciding the exterior part of a clause before synthesis. For `k` auxiliary variables the number of admissible signed guards worth visiting is at most `2k + 4 choose(k,2) + 8 choose(k,3)`. The Lean candidate bound uses the coarser sum of `choose(2k,j)` for `1 ≤ j ≤ 3`. For an explicitly given dense table with `B` blocks and `W` total exterior variables, computing unions by scanning each phase for each candidate costs `O(H 2^k (B + W))` Boolean operations, with `H` the number of signed guards of size one, two, or three. The same pass can mark qualified guards at each phase by recording or visiting their active subcubes again. An array implementation needs to store up to `H W` support bits if it keeps all unions. The condition that every tuple is covered adds up to `O(2^k B ∏ᵢ |blockᵢ|)` Boolean operations if verified directly, and searching for the table carries an additional cost. These are counts for explicit Boolean arrays, with indexing and bit costs depending on the representation. The equivalence gives no polynomial-time bound for unbounded `k` or for arbitrary 3-SAT.
+
+## Reproduction
+
+```powershell
+pwsh -NoProfile -File work/check-research-lean.ps1 -Source outputs/ResidualMonotoneGuardTable.lean
+pwsh -NoProfile -File work/check-research-lean.ps1 -Source outputs/ResidualMonotoneGuardExact.lean
+python -B work/monotone-four-certificate/guard_support_experiment.py 4 1400000
+& work/lean-4.36.0-rc2-windows/bin/lean.exe --run work/monotone-four-certificate/Replay.lean work/monotone-four-certificate/guard-support.cnf work/monotone-four-certificate/guard-support.lrat
+```
+
+For two blocks of six variables with four auxiliaries, the experimental synthesis CNF has 1,664 Boolean variables and 5,974 clauses. The earlier candidate-row encoding has 1,456 variables and 21,830 clauses. The new encoding introduces a support variable for each block, guard, and exterior variable. Offers imply support, and a selected guard constrains the size of that support. A solution of the table conditions can interpret support as the exact union, and any satisfying DIMACS assignment bounds the union by its chosen support. The script fixes a witness for the first pair to phase zero by auxiliary-bit flips and adds the redundant at-most-two condition for each phase and block. On this machine the new instance was generated in about 0.003 s and refuted in about 6.7 s. The new 36,171,612-byte trace has 383,958 actions, down from 115,862,386 bytes and 651,662 actions with the earlier encoding. The Lean executable parsed and replayed the complete trace with `LRAT.check = true` in about 3.8 s. At five auxiliaries the 1,400,000-conflict run reported `UNKNOWN`.
+
+The kernel theorem is the mathematical table characterization. The experiment still needs a kernel-checked correspondence to its concrete DIMACS and a closed kernel proof of the new refutation before it yields an unconditional four-auxiliary exclusion. General exterior polarities and the decision problem for arbitrary 3-SAT remain open in this project.

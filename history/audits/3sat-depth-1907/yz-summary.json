@@ -1,0 +1,11 @@
+{
+  "snapshot": 1907,
+  "reverse_depth_in_audited_graph": 44,
+  "reverse_terminal": "#1029 raw 3-SAT residual completion",
+  "NAE_route_edges": 23,
+  "NAE_terminal": "#1907 ternary NAE residual completion",
+  "additional_direct_bridges": 29,
+  "fixed_z_catalogue": 18,
+  "verified_components": 3,
+  "verified_z": 15
+}

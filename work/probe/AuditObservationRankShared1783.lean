@@ -1,0 +1,37 @@
+import ReplayObservationRankShared1783
+
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.Shared.keys_nodup
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.Shared.key_board
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.Shared.key_clause
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.Shared.key_satisfiable
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.Shared.key_rank
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.Shared.menus_exact
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.Shared.table_count
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.Shared.lookup_exact
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.Shared.evaluate_eq
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.Shared.evaluate_exact
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.Shared.menu_mass
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.Shared.charge_le
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.Shared.offer_sound
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.Shared.choose_sound
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.Shared.offer_of_halfBalanced
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.Shared.chosen_child_rank_lt
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.Shared.solveFuel_exact
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.Shared.solveFuel_retains
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.Shared.solve_exact
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.Shared.visits_bound
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.Shared.rawMenus_poly
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.Shared.pool_poly
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.Shared.key_poly
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.Shared.menus_poly
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.Shared.keys_poly
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.Shared.charge_poly
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.Shared.offer_poly
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.Shared.choose_poly
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.Shared.lookup_poly
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.Shared.collectRows_poly
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.Shared.evaluate_poly
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.Shared.solveFuel_poly
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.Shared.Replay.shared_paths
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.Shared.Replay.distinct_paths
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.Shared.Replay.recursive_entry

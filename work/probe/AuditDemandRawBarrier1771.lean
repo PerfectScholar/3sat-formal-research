@@ -1,0 +1,14 @@
+import ReplayDemandRawBarrier1771
+
+#print axioms CanonicalResidual.ModThreeDense.PairMasks.Contract.singleton_lookup
+#print axioms CanonicalResidual.ModThreeDense.PairMasks.Contract.reduce_eq_of_singletons
+#print axioms CanonicalResidual.ModThreeDense.PairMasks.Contract.verdict_none_of_singletons
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.Relative.DemandRawImage.guardFrame_singletons
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.Relative.DemandRawImage.normal_has_wide
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.Relative.DemandRawImage.exclusive_choice_empty_passthrough
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.Relative.DemandRawImage.raw_fallback_none
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.Relative.DemandRawImage.reduceRaw_unresolved
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.Relative.DemandRawImage.no_totality_on_raw_image
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.Relative.DemandRawImage.Replay.some_sat_unresolved
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.Relative.DemandRawImage.Replay.some_unsat_unresolved
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.Relative.DemandRawImage.Replay.no_default_for_raw_image

@@ -1,0 +1,23 @@
+import ResidualImplicationSyndromeLeafMessagesReplay
+
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.pin_sat
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.scalar_exact
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.report_exact
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.report_size
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.boundary_mem
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.dispatch_exact
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.run_scope
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.run_empty_output
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.decide_exact
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.program_indexed
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.report_poly
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.dispatch_poly
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.advance_poly
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.program_poly
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.decide_poly
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.extract_exact
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.decideRaw_exact
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.decideWith_exact
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.decide_total_of_reports
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.decideRaw_poly
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.decideWith_poly

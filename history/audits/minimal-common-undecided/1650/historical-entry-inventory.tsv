@@ -1,0 +1,515 @@
+milestone	source	candidate	type_excerpt
+3	outputs/PvsNPNativeBridge.lean	P_eq_NP_of_threeSAT_decider	(f : CNF Nat → Bool) (native : ComputableInPolyTime f encCNF encBool) (correct : ∀ a, f a = true ↔ a ∈ ThreeSAT) {Input : Type} (enc : Input ↪ List Bool) : P enc = NP enc
+4	outputs/DirectedCoverNative.lean	guardedPolynomial	: ComputableInPolyTime guarded encCNF encCNF
+4	outputs/DirectedCoverNative.lean	queryPolynomial	: ComputableInPolyTime query encCNF (encPair encCNF encCNF)
+4	outputs/DirectedCoverNative.lean	unsat_reduces_to_cover	: PolyTimeReducible encCNF encFormulaPair UNSAT coverLanguage
+4	outputs/DirectedCoverNative.lean	P_eq_NP_if_exact_recognizer	(oracle : CNF Nat × CNF Nat → Bool) (native : ComputableInPolyTime oracle (encPair encCNF encCNF) encBool) (correct : ∀ f, oracle (query f) = true ↔ Covers (query f)) {Input : Type} (enc : Input ↪ List Bool) : P enc = NP enc
+10	outputs/AffinePeriodHardness.lean	query_polynomial	: ComputableInPolyTime query encCNF encCNF
+12	outputs/AffineUnionRecognition.lean	query_polynomial	: ComputableInPolyTime query encCNF encCNF
+16	outputs/AffineBinaryHardness.lean	encode_polynomial	: ComputableInPolyTime encode encCNF encFormula
+16	outputs/AffineBinaryHardness.lean	native_reduction	: PolyTimeReducible encCNF encFormula SAT language
+45	outputs/SupportBlindNative.lean	nativeLink_poly	(j : Nat) : ComputableInPolyTime (fun p : Clause Nat × Nat => nativeLink p.2 j (p.1[j]?)) encRow encCNF
+45	outputs/SupportBlindNative.lean	nativeWires_poly	: ComputableInPolyTime nativeWires encRow encCNF
+45	outputs/SupportBlindNative.lean	native_poly	: ComputableInPolyTime native encCNF encCNF
+45	outputs/SupportBlindNative.lean	reduceThreeSAT_poly	: ComputableInPolyTime reduceThreeSAT encCNF encCNF
+45	outputs/SupportBlindNative.lean	polyTimeReducible_threeSAT_distinctSupportSAT	: PolyTimeReducible encCNF encCNF ThreeSAT DistinctSupportSAT
+45	outputs/SupportBlindNative.lean	nativeShapeCheck_poly	: ComputableInPolyTime nativeShapeCheck encCNF encBool
+46	outputs/SupportBlindRecovery.lean	degree_poly	: ComputableInPolyTime (fun x : CNF Nat × Nat => degree x.1 x.2) (encPair encCNF encNat) encUnary
+46	outputs/SupportBlindRecovery.lean	active_poly	: ComputableInPolyTime (fun x : CNF Nat × Clause Nat => active x.1 x.2) (encPair encCNF encCl) encBool
+46	outputs/SupportBlindRecovery.lean	sourceName_poly	: ComputableInPolyTime (fun p : (List Nat × CNF Nat) × Nat => sourceName p.1.1 p.1.2 p.2) (encPair (encPair encNames encCNF) encNat) (encOption encNat)
+46	outputs/SupportBlindRecovery.lean	restoreClause_poly	: ComputableInPolyTime (fun p : (List Nat × CNF Nat) × Clause Nat => restoreClause p.1.1 p.1.2 p.2) (encPair (encPair encNames encCNF) encCl) encCl
+46	outputs/SupportBlindRecovery.lean	recoverBody_poly	: ComputableInPolyTime (fun p : List Nat × CNF Nat => recoverBody p.1 p.2) (encPair encNames encCNF) encCNF
+46	outputs/SupportBlindRecovery.lean	name_poly	: ComputableInPolyTime (fun p : (List Nat × CNF Nat) × Nat => name p.1.1 p.1.2 p.2) (encPair (encPair encNames encCNF) encNat) (encOption encNat)
+46	outputs/SupportBlindRecovery.lean	project_poly	: ComputableInPolyTime (fun p : (List Nat × CNF Nat) × Clause Nat => project p.1.1 p.1.2 p.2) (encPair (encPair encNames encCNF) encCl) encNames
+49	outputs/FixedScopeHardness.lean	spokes_poly	(cap : Nat) : ComputableInPolyTime (spokes cap) encNat encCNF
+49	outputs/FixedScopeHardness.lean	pad_poly	(cap : Nat) : ComputableInPolyTime (pad cap) encCNF encCNF
+49	outputs/FixedScopeHardness.lean	reduce_poly	(cap : Nat) : ComputableInPolyTime (reduce cap) encCNF encCNF
+49	outputs/LogScopeHardness.lean	copy_poly	: ComputableInPolyTime (fun p : Nat × CNF Nat => p.2.relabel (renamed p.1)) (encPair encUnary encCNF) encCNF
+49	outputs/LogScopeHardness.lean	spokes_pair	: ComputableInPolyTime (fun p : Nat × Nat => spokes p.1 p.2) (encPair encUnary encNat) encCNF
+49	outputs/LogScopeHardness.lean	fence_poly	: ComputableInPolyTime fence encUnary encCNF
+49	outputs/LogScopeHardness.lean	pad_uniform_poly	: ComputableInPolyTime (fun p : Nat × CNF Nat => pad p.1 p.2) (encPair encUnary encCNF) encCNF
+49	outputs/LogScopeHardness.lean	logPad_poly	: ComputableInPolyTime logPad encCNF encCNF
+49	outputs/LogScopeHardness.lean	logReduce_poly	: ComputableInPolyTime logReduce encCNF encCNF
+50	outputs/SignedScopePadding.lean	addSigns_poly	: ComputableInPolyTime addSigns encCNF encCNF
+50	outputs/SignedScopePadding.lean	logSignedReduce_poly	: ComputableInPolyTime logSignedReduce encCNF encCNF
+51	outputs/AutarkyPadding.lean	testerRows_poly	: ComputableInPolyTime (fun p : Nat × Nat => testerRows p.1 p.2) encKV encCNF
+51	outputs/AutarkyPadding.lean	addTests_poly	: ComputableInPolyTime (fun p : Nat × CNF Nat => addTests p.1 p.2) (encPair encUnary encCNF) encCNF
+51	outputs/AutarkyPadding.lean	autarkyPad_poly	: ComputableInPolyTime (fun p : Nat × CNF Nat => autarkyPad p.1 p.2) (encPair encUnary encCNF) encCNF
+51	outputs/AutarkyPadding.lean	logAutarkyPad_poly	: ComputableInPolyTime logAutarkyPad encCNF encCNF
+51	outputs/AutarkyPadding.lean	logAutarkyReduce_poly	: ComputableInPolyTime logAutarkyReduce encCNF encCNF
+52	outputs/AutarkyActivation.lean	activationQuery_poly	: ComputableInPolyTime activationQuery encCNF encCNF
+52	outputs/AutarkyEncoding.lean	names_poly	: ComputableInPolyTime (fun f : CNF Nat => f.distinctVars) encCNF (encList encNat)
+52	outputs/AutarkyEncoding.lean	top_poly	: ComputableInPolyTime top encCNF encCl
+52	outputs/AutarkyEncoding.lean	obligations_poly	: ComputableInPolyTime obligations encCl encCNF
+52	outputs/AutarkyEncoding.lean	encodeAutarky_poly	: ComputableInPolyTime encodeAutarky encCNF encCNF
+52	outputs/AutarkyEncoding.lean	encodeThreeAutarky_poly	: ComputableInPolyTime encodeThreeAutarky encCNF encCNF
+52	outputs/AutarkyEncoding.lean	reduceThreeAutarky	: PolyTimeReducible encCNF encCNF ThreeAutarky SAT
+52	outputs/AutarkySaturation.lean	pair_poly	: ComputableInPolyTime (fun p : Nat × Nat => pair p.1 p.2) (encPair encNat encNat) encCNF
+52	outputs/AutarkySaturation.lean	link_poly	: ComputableInPolyTime (fun p : Nat × (Nat × Nat) => link p.1 p.2.1 p.2.2) (encPair encNat (encPair encNat encNat)) encCNF
+52	outputs/AutarkySaturation.lean	block_poly	: ComputableInPolyTime block encNat encCNF
+52	outputs/AutarkySaturation.lean	saturate_poly	: ComputableInPolyTime saturate encCNF encCNF
+52	outputs/AutarkySaturation.lean	saturateThreeSAT_poly	: ComputableInPolyTime saturateThreeSAT encCNF encCNF
+54	outputs/AutarkyMemoSearch.lean	memoAutarky	(f : CNF Nat) : Option Bool
+55	outputs/AutarkyProbeMemo.lean	probeMemoAutarky	(f : CNF Nat) : Option Bool
+60	outputs/AutarkyDirectProjection.lean	nonemptyWidthThree_poly	: ComputableInPolyTime nonemptyWidthThree encCNF encBool
+63	outputs/GridEliminationNative.lean	orientedGrid_poly	(positive : Bool) : ComputableInPolyTime (orientedGrid positive) encNat encCNF
+63	outputs/GridEliminationNative.lean	nativePadWith_poly	{gadget : Nat → CNF Nat} (gadgetPoly : ComputableInPolyTime gadget encNat encCNF) : ComputableInPolyTime (nativePadWith gadget) encCNF encCNF
+63	outputs/GridEliminationNative.lean	nativePad_poly	: ComputableInPolyTime nativePad encCNF encCNF
+63	outputs/GridEliminationNative.lean	fixedGridSAT_reduction	: PolyTimeReducible encCNF encCNF ThreeSAT FixedGridSAT
+64	outputs/BalancedGridNative.lean	nativeBalancedGrid_poly	: ComputableInPolyTime nativeBalancedGrid encNat encCNF
+64	outputs/BalancedGridNative.lean	nativeBalancedPad_poly	: ComputableInPolyTime nativeBalancedPad encCNF encCNF
+64	outputs/BalancedGridNative.lean	jointImage_poly	: ComputableInPolyTime jointImage encCNF encCNF
+64	outputs/BalancedGridNative.lean	jointFixedSAT_reduction	: PolyTimeReducible encCNF encCNF ThreeSAT JointFixedSAT
+64	outputs/BalancedGridNative.lean	P_eq_NP_if_joint_fixed_solver	(solver : CNF Nat → Bool) (native : ComputableInPolyTime solver encCNF encBool) (correct : ∀ f, JointFixed f → (solver f = true ↔ f.Satisfiable)) {Input : Type} (enc : Input ↪ List Bool) : P enc = NP enc
+65	outputs/ResidualHubNative.lean	nativeSeed_poly	: ComputableInPolyTime nativeSeed encCNF encCNF
+65	outputs/ResidualHubNative.lean	nativeBase_poly	: ComputableInPolyTime nativeBase encCNF encCNF
+65	outputs/ResidualHubNative.lean	nativeAnchored_poly	: ComputableInPolyTime nativeAnchored encCNF encCNF
+65	outputs/ResidualHubNative.lean	anchoredImage_poly	: ComputableInPolyTime anchoredImage encCNF encCNF
+65	outputs/ResidualHubNative.lean	P_eq_NP_if_anchored_solver	(cap : Nat) (small : cap < 17) (solver : CNF Nat → Bool) (native : ComputableInPolyTime solver encCNF encBool) (correct : ∀ f, AnchoredFixed cap f → (solver f = true ↔ f.Satisfiable)) {Input : Type} (enc : Input ↪ List Bool) : P enc = NP enc
+66	outputs/ResidualSeedNative.lean	rootList_poly	: ComputableInPolyTime rootList encCNF (encList encNat)
+66	outputs/ResidualSeedNative.lean	nativeReinforced_poly	: ComputableInPolyTime nativeReinforced encCNF encCNF
+66	outputs/ResidualSeedNative.lean	query_poly	: ComputableInPolyTime query encCNF encCNF
+66	outputs/ResidualSeedNative.lean	P_eq_NP_if_reinforced_solver	(cap : Nat) (small : cap < 17) (solver : CNF Nat → Bool) (native : ComputableInPolyTime solver encCNF encBool) (correct : ∀ f, ReinforcedFixed cap f → (solver f = true ↔ f.Satisfiable)) {Input : Type} (enc : Input ↪ List Bool) : P enc = NP enc
+67	outputs/ResidualSpareNative.lean	wire_poly	(i : Fin 3) : ComputableInPolyTime (wire i) encNat encCNF
+67	outputs/ResidualSpareNative.lean	nativeExtra_poly	(i : Fin 3) : ComputableInPolyTime (fun f => nativeExtra f i) encCNF encCNF
+67	outputs/ResidualSpareNative.lean	nativeSpare_poly	: ComputableInPolyTime nativeSpare encCNF encCNF
+67	outputs/ResidualSpareNative.lean	spareQuery_poly	: ComputableInPolyTime spareQuery encCNF encCNF
+67	outputs/ResidualSpareNative.lean	P_eq_NP_if_spare_solver	(cap : Nat) (small : cap < 15) (solver : CNF Nat → Bool) (runtime : ComputableInPolyTime solver encCNF encBool) (correct : ∀ f, SpareFixed cap f → (solver f = true ↔ f.Satisfiable)) {Input : Type} (enc : Input ↪ List Bool) : P enc = NP enc
+69	outputs/ResidualSplitNative.lean	wire_poly	(s : Bool) (i : Fin 3) : ComputableInPolyTime (wire s i) encNat encCNF
+69	outputs/ResidualSplitNative.lean	linksFor_poly	(s : Bool) (i : Fin 3) : ComputableInPolyTime (nativeLinksFor s i) encCNF encCNF
+69	outputs/ResidualSplitNative.lean	combine_poly	{A : Type} (indices : List A) (part : A → CNF Nat → CNF Nat) (each : ∀ a ∈ indices, ComputableInPolyTime (part a) encCNF encCNF) : ComputableInPolyTime (fun f => indices.flatMap (fun a => part a f)) encCNF encCNF
+69	outputs/ResidualSplitNative.lean	nativeSplit_poly	: ComputableInPolyTime nativeSplit encCNF encCNF
+69	outputs/ResidualSplitNative.lean	query_poly	: ComputableInPolyTime query encCNF encCNF
+69	outputs/ResidualSplitNative.lean	P_eq_NP_if_jointSplit_solver	(cap : Nat) (small : cap < 15) (solver : CNF Nat → Bool) (runtime : ComputableInPolyTime solver encCNF encBool) (correct : ∀ f, JointSplitFixed cap f → (solver f = true ↔ f.Satisfiable)) {Input : Type} (enc : Input ↪ List Bool) : P enc = NP enc
+69	outputs/ResidualTailCoverage.lean	query	(cap : Nat) (f : Key) (p : Nat × Nat) : Option Bool
+70	outputs/ResidualCoverageJoinNative.lean	native_poly	: ComputableInPolyTime native encCNF encCNF
+70	outputs/ResidualCoverageJoinNative.lean	P_eq_NP_if_connectedSkip_solver	(solver : CNF Nat → Bool) (runtime : ComputableInPolyTime solver encCNF encBool) (correct : ∀ f, ConnectedSkip f → (solver f = true ↔ f.Satisfiable)) {Input : Type} (enc : Input ↪ List Bool) : P enc = NP enc
+70	outputs/ResidualDoubleBridgeNative.lean	nativeDouble_poly	: ComputableInPolyTime nativeDouble encCNF encCNF
+71	outputs/ResidualTripleBridgeNative.lean	nativeTriple_poly	: ComputableInPolyTime nativeTriple encCNF encCNF
+72	outputs/ResidualInterfaceMaskNative.lean	nativeMask_poly	: ComputableInPolyTime nativeMask encCNF encCNF
+74	outputs/ResidualCrossingCore.lean	gadget_poly	: ComputableInPolyTime gadget encIndexed encCNF
+74	outputs/ResidualCrossingCore.lean	native_poly	: ComputableInPolyTime native encCNF encCNF
+75	outputs/ResidualCrossingProjection.lean	resolve_poly	: ComputableInPolyTime resolve encPort encCNF
+75	outputs/ResidualCrossingProjection.lean	project_poly	: ComputableInPolyTime project encInstance encCNF
+75	outputs/ResidualCrossingProjectionComplexity.lean	fromCNF_poly	: ComputableInPolyTime fromCNF encCNF encInstance
+75	outputs/ResidualCrossingProjectionComplexity.lean	native_poly	: ComputableInPolyTime native encCNF encInstance
+76	outputs/ResidualSemanticBinary.lean	gates_poly	: ComputableInPolyTime gates encIndexed encCNF
+76	outputs/ResidualSemanticBinary.lean	native_poly	: ComputableInPolyTime native encCNF encCNF
+76	outputs/ResidualSemanticBinaryRelaxation.lean	P_eq_NP_of_binary_relaxation	(relax : CNF Nat → CNF Nat) (poly : ComputableInPolyTime relax encCNF encCNF) (width : ∀ f, ∀ c ∈ relax (native f), c.length ≤ 2) (sound : ∀ f a, (native f).eval a = true → Projects (relax (native f)) (native f).vars a) (complete : ∀ f, MajorityClosed (fun a => (native f).eval a = true) → ∀ a, Projects (relax (native f)) (native f).vars a → (native f).eval a = true)
+76	outputs/ResidualSemanticBinaryVerifier.lean	ternary_mem_coNP	(mix : Bool → Bool → Bool → Bool) (native : ComputableInPolyTime (fun b : Bool × Bool × Bool => mix b.1 b.2.1 b.2.2) (encPair encBool (encPair encBool encBool)) encBool) : {f | TernaryClosed mix f} ∈ coNP encCNF
+77	outputs/ResidualBinarySaturationEntry.lean	tryBinary	(f : CNF Nat) : Option Bool
+77	outputs/ResidualBinarySaturationEntry.lean	tryBinary_poly	: ComputableInPolyTime tryBinary encCNF (encOption encBool)
+77	outputs/ResidualBinarySaturationNative.lean	tryRow_poly	: ComputableInPolyTime (fun p : CNF Nat × Clause Nat => tryRow p.1 p.2) (encPair encCNF encRow) (encOption encRow)
+77	outputs/ResidualBinarySaturationNative.lean	start_poly	: ComputableInPolyTime start encCNF encState
+77	outputs/ResidualBinarySaturationNative.lean	saturate_poly	: ComputableInPolyTime saturate encCNF encState
+78	outputs/ResidualBinaryBatchEntry.lean	tryBatch	(f : CNF Nat) : Option Bool
+78	outputs/ResidualBinaryBatchEntry.lean	tryBatch_poly	: ComputableInPolyTime tryBatch encCNF (encOption encBool)
+78	outputs/ResidualBinaryBatchNative.lean	collect_poly	: ComputableInPolyTime (fun p : Batch × Pool => collect p.1 p.2) (encPair encBatch encPool) (encOption encCNF)
+78	outputs/ResidualBinaryBatchNative.lean	summarize_poly	: ComputableInPolyTime (fun p : Nat × Batch => summarize p.1 p.2) (encPair encUnary encBatch) (encOption encCNF)
+78	outputs/ResidualBinaryBatchNative.lean	run_poly	: ComputableInPolyTime run encBatch (encOption encCNF)
+79	outputs/ResidualBinaryPairEntry.lean	tryGroups	(f : CNF Nat) : Option Bool
+79	outputs/ResidualBinaryPairEntry.lean	tryGroups_poly	: ComputableInPolyTime tryGroups encCNF (encOption encBool)
+79	outputs/ResidualBinaryPairScanNative.lean	erase_poly	: ComputableInPolyTime (fun p : CNF Nat × Nat => eraseAt p.1 p.2) (encPair encCNF encUnary) encCNF
+79	outputs/ResidualBinaryPairScanNative.lean	read_poly	: ComputableInPolyTime (fun p : CNF Nat × Nat => p.1.getD p.2 []) (encPair encCNF encUnary) encRow
+79	outputs/ResidualBinaryPairScanNative.lean	partition_poly	: ComputableInPolyTime (fun p : CNF Nat × Position => partition p.1 p.2) (encPair encCNF encPosition) BatchBinary.encBatch
+79	outputs/ResidualBinaryPairScanNative.lean	positions_poly	: ComputableInPolyTime positions encCNF (encList encPosition)
+79	outputs/ResidualBinaryPairScanNative.lean	inspect_poly	: ComputableInPolyTime (fun p : State × Position => inspect p.1 p.2) encCandidate (encOption encCNF)
+80	outputs/ResidualCommonPivotNative.lean	common_poly	: ComputableInPolyTime (fun p : CNF Nat × Nat => common p.1 p.2) (encPair encCNF encNat) encBool
+80	outputs/ResidualCommonPivotNative.lean	find_poly	: ComputableInPolyTime find encCNF (encOption encLit)
+80	outputs/ResidualCommonPivotNative.lean	branch_poly	(b : Bool) : ComputableInPolyTime (fun p : CNF Nat × Nat => branch p.1 p.2 b) (encPair encCNF encNat) encCNF
+80	outputs/ResidualCommonPivotNative.lean	pending_poly	: ComputableInPolyTime (fun p : BatchBinary.Batch × Nat => (p.1.2,p.2)) encAt (encPair encCNF encNat)
+80	outputs/ResidualCommonPivotNative.lean	phaseAt_poly	(b : Bool) : ComputableInPolyTime (fun p : BatchBinary.Batch × Nat => branch p.1.2 p.2 b) encAt encCNF
+80	outputs/ResidualCommonPivotNative.lean	collectAt_poly	: ComputableInPolyTime (fun p : BatchBinary.Batch × Nat => BatchBinary.collect p.1 (pool p.1.2 p.2)) encAt (encOption encCNF)
+80	outputs/ResidualCommonPivotNative.lean	tryCommon	(f : CNF Nat) : Option Bool
+80	outputs/ResidualCommonPivotNative.lean	tryCommon_poly	: ComputableInPolyTime tryCommon encCNF (encOption encBool)
+81	outputs/ResidualBinaryLookahead.lean	phase	(f : CNF Nat) (v : Nat) (b : Bool) : Option Bool
+81	outputs/ResidualBinaryLookahead.lean	tryAt	(f : CNF Nat) (v : Nat) : Option Bool
+81	outputs/ResidualBinaryLookahead.lean	scan	(f : CNF Nat) : Option Bool
+81	outputs/ResidualBinaryLookahead.lean	tryLook	(f : CNF Nat) : Option Bool
+81	outputs/ResidualBinaryLookaheadBarrier.lean	protect_poly	: ComputableInPolyTime protect encCNF encCNF
+81	outputs/ResidualBinaryLookaheadBarrier.lean	reduce_poly	: ComputableInPolyTime reduce encCNF encCNF
+81	outputs/ResidualBinaryLookaheadNative.lean	pin_poly	(b : Bool) : ComputableInPolyTime (fun p : CNF Nat × Nat => pin p.1 p.2 b) encAt encCNF
+81	outputs/ResidualBinaryLookaheadNative.lean	candidate_poly	: ComputableInPolyTime candidate encCNF (encOption encNat)
+81	outputs/ResidualBinaryLookaheadNative.lean	scan_poly	: ComputableInPolyTime scan encCNF encResult
+81	outputs/ResidualBinaryLookaheadNative.lean	tryLook_poly	: ComputableInPolyTime tryLook encCNF encResult
+82	outputs/ResidualPureSweepBarrier.lean	connectedImage_poly	: ComputableInPolyTime connectedImage encCNF encCNF
+82	outputs/ResidualPureSweepNative.lean	occurs_poly	: ComputableInPolyTime (fun p : CNF Nat × Literal Nat => occurs p.1 p.2) (encPair encCNF encLit) encBool
+82	outputs/ResidualPureSweepNative.lean	keep_poly	: ComputableInPolyTime (fun p : CNF Nat × Clause Nat => keep p.1 p.2) (encPair encCNF encRow) encBool
+82	outputs/ResidualPureSweepNative.lean	sweep_poly	: ComputableInPolyTime sweep encCNF encCNF
+82	outputs/ResidualPureSweepNative.lean	prepare_poly	: ComputableInPolyTime prepare encCNF encCNF
+82	outputs/ResidualPureSweepNative.lean	prepared_lookahead_poly	: ComputableInPolyTime (fun f => BinaryLookahead.tryLook (prepare f)) encCNF (encOption encBool)
+83	outputs/ResidualPolarityChange.lean	formula_poly	{P : Type} {encP : P ↪ List Bool} {mask : P → Nat → Bool} (poly : ComputableInPolyTime (fun p : P × Nat => mask p.1 p.2) (encPair encP encNat) encBool) : ComputableInPolyTime (fun p : P × CNF Nat => formula (mask p.1) p.2) (encPair encP encCNF) encCNF
+83	outputs/ResidualUniformAutarkyBarrier.lean	image_poly	: ComputableInPolyTime image encCNF encCNF
+83	outputs/ResidualUniformAutarkyNative.lean	greatest_poly	(b : Bool) : ComputableInPolyTime (fun f : CNF Nat => greatest f b) encCNF encNames
+83	outputs/ResidualUniformAutarkyNative.lean	erase_poly	: ComputableInPolyTime (fun p : CNF Nat × List Nat => erase p.2 p.1) encIn encCNF
+83	outputs/ResidualUniformAutarkyNative.lean	step_poly	(b : Bool) : ComputableInPolyTime (fun f : CNF Nat => step f b) encCNF encCNF
+83	outputs/ResidualUniformAutarkyNative.lean	round_poly	: ComputableInPolyTime round encCNF encCNF
+83	outputs/ResidualUniformAutarkyNative.lean	prepare_poly	: ComputableInPolyTime prepare encCNF encCNF
+84	outputs/ResidualAutarkyPolarityLower.lean	parity_image_poly	: ComputableInPolyTime (fun p : Nat × CNF Nat => parityImage p.1 p.2) (encPair encUnary encCNF) encCNF
+84	outputs/ResidualAutarkyProfileBarrier.lean	repeated_poly	: ComputableInPolyTime repeated encCNF encCNF
+84	outputs/ResidualAutarkyProfileBarrier.lean	image_poly	: ComputableInPolyTime image encCNF encCNF
+84	outputs/ResidualAutarkyProfileNative.lean	occurrences_poly	: ComputableInPolyTime (fun p : CNF Nat × Literal Nat => occurrences p.1 p.2) (encPair encCNF encLit) encUnary
+84	outputs/ResidualAutarkyProfileNative.lean	prefers_poly	: ComputableInPolyTime (fun p : CNF Nat × Nat => prefers p.1 p.2) (encPair encCNF encNat) encBool
+84	outputs/ResidualAutarkyProfileNative.lean	profiles_poly	: ComputableInPolyTime profiles encCNF (encList encChoice)
+84	outputs/ResidualAutarkyProfileNative.lean	step_poly	: ComputableInPolyTime step encCNF encCNF
+84	outputs/ResidualAutarkyProfileNative.lean	prepare_poly	: ComputableInPolyTime prepare encCNF encCNF
+84	outputs/ResidualAutarkyProfileNative.lean	shortcuts	(f : CNF Nat) : Option Bool
+84	outputs/ResidualAutarkyProfileNative.lean	tryProfiles	(f : CNF Nat) : Option Bool
+84	outputs/ResidualAutarkyProfileNative.lean	tryProfiles_poly	: ComputableInPolyTime tryProfiles encCNF (encOption encBool)
+85	outputs/ResidualUniqueAutarky.lean	tryUnique	(f : CNF Nat) : Option Bool
+85	outputs/ResidualUniqueAutarky.lean	tryUnique_poly	: ComputableInPolyTime tryUnique encCNF (encOption encBool)
+85	outputs/ResidualUniqueAutarkyBarrier.lean	hard_of_protected_image	(make : CNF Nat → CNF Nat) (runtime : ComputableInPolyTime make encCNF encCNF) (preserves : ∀ f, (make f).Satisfiable ↔ f.Satisfiable) (unique : ∀ f, (make f).Nodup) (shape : ∀ f, DistinctSupports.DistinctThree f → DistinctSupports.DistinctThree (make f)) (declines : ∀ f, DistinctSupports.DistinctThree (BinaryLookahead.protect f) →
+85	outputs/ResidualUniqueAutarkyNative.lean	main_poly	: ComputableInPolyTime main encCNF encCNF
+85	outputs/ResidualUniqueAutarkyNative.lean	demand_poly	: ComputableInPolyTime demand encCNF encUnary
+85	outputs/ResidualUniqueAutarkyNative.lean	indices_poly	: ComputableInPolyTime indices encCNF encNames
+85	outputs/ResidualUniqueAutarkyNative.lean	block_poly	: ComputableInPolyTime (fun p : CNF Nat × Nat => block p.1 p.2) encCtx encCNF
+85	outputs/ResidualUniqueAutarkyNative.lean	relabel_poly	: ComputableInPolyTime (fun p : Nat × CNF Nat => p.2.relabel (tag p.1)) (encPair encNat encCNF) encCNF
+85	outputs/ResidualUniqueAutarkyNative.lean	copy_poly	: ComputableInPolyTime (fun p : CNF Nat × Nat => copy p.1 p.2) encCtx encCNF
+85	outputs/ResidualUniqueAutarkyNative.lean	core_poly	: ComputableInPolyTime coreRows encCNF encCNF
+85	outputs/ResidualUniqueAutarkyNative.lean	votes_poly	: ComputableInPolyTime (fun p : (CNF Nat × Nat) × Nat => votes p.1.1 p.1.2 p.2) (encPair encCtx encNat) encCNF
+85	outputs/ResidualUniqueAutarkyNative.lean	targets_poly	: ComputableInPolyTime targets encCNF encNames
+85	outputs/ResidualUniqueAutarkyNative.lean	boostRows_poly	: ComputableInPolyTime boostRows encCNF encCNF
+85	outputs/ResidualUniqueAutarkyNative.lean	image_poly	: ComputableInPolyTime image encCNF encCNF
+86	outputs/ResidualGuardDiscovery.lean	tryGuard	(f : CNF Nat) : Option Bool
+86	outputs/ResidualGuardDiscoveryNative.lean	spine_poly	: ComputableInPolyTime spine encCNF encCNF
+86	outputs/ResidualGuardDiscoveryNative.lean	localRows_poly	: ComputableInPolyTime (fun p : CNF Nat × List Nat => localRows p.1 p.2) encRegion encCNF
+86	outputs/ResidualGuardDiscoveryNative.lean	obligations_poly	: ComputableInPolyTime (fun p : CNF Nat × List Nat => obligations p.1 p.2) encRegion encCNF
+86	outputs/ResidualGuardDiscoveryNative.lean	rawPlans_poly	: ComputableInPolyTime rawPlans encCNF (encList encPlan)
+86	outputs/ResidualGuardDiscoveryNative.lean	plans_poly	: ComputableInPolyTime plans encCNF (encList encPlan)
+86	outputs/ResidualGuardDiscoveryNative.lean	marked_poly	: ComputableInPolyTime marked encCNF encNames
+86	outputs/ResidualGuardDiscoveryNative.lean	pays_poly	: ComputableInPolyTime (fun p : CNF Nat × Clause Nat => pays p.1 p.2) (encPair encCNF encRow) encBool
+86	outputs/ResidualGuardDiscoveryNative.lean	safe_poly	: ComputableInPolyTime safe encCNF encBool
+86	outputs/ResidualGuardDiscoveryNative.lean	step_poly	: ComputableInPolyTime step encCNF encCNF
+86	outputs/ResidualGuardDiscoveryNative.lean	tryGuard_poly	: ComputableInPolyTime tryGuard encCNF (encOption encBool)
+86	outputs/ResidualGuardTail.lean	hard_of_recovery	(recover decorate : CNF Nat → CNF Nat) (recoverTime : ComputableInPolyTime recover encCNF encCNF) (decorateTime : ComputableInPolyTime decorate encCNF encCNF) (recoverSat : ∀ f, (recover f).Satisfiable ↔ f.Satisfiable) (decorateSat : ∀ f, (decorate f).Satisfiable ↔ f.Satisfiable) (sublist : ∀ f, (recover f).Sublist f)
+87	outputs/ResidualGuardAlignmentNative.lean	missing_poly	: ComputableInPolyTime missing encCNF encNames
+87	outputs/ResidualGuardAlignmentNative.lean	choices_poly	: ComputableInPolyTime choices encCNF (encList encNames)
+87	outputs/ResidualGuardAlignmentNative.lean	positiveNames_poly	: ComputableInPolyTime positiveNames encCNF encNames
+87	outputs/ResidualGuardAlignmentNative.lean	certified_poly	: ComputableInPolyTime certified encCNF encNames
+87	outputs/ResidualGuardAlignmentNative.lean	step_poly	: ComputableInPolyTime step encCNF encCNF
+87	outputs/ResidualGuardAlignmentNative.lean	tryAligned_poly	: ComputableInPolyTime tryAligned encCNF (encOption encBool)
+87	outputs/ResidualGuardCanonical.lean	tryAligned	(f : CNF Nat) : Option Bool
+87	outputs/ResidualSignedIncidenceNative.lean	crossing_poly	: ComputableInPolyTime (fun p : CNF Nat × Clause Nat => crossing p.1 p.2) (encPair encCNF encRow) encBool
+87	outputs/ResidualSignedIncidenceNative.lean	crossRows_poly	: ComputableInPolyTime crossRows encCNF encCNF
+88	outputs/ResidualFenceLinksNative.lean	proposedPlans_poly	: ComputableInPolyTime proposedPlans encCNF (encList encPlan)
+88	outputs/ResidualFenceLinksNative.lean	chosen_poly	: ComputableInPolyTime chosen encCNF encNames
+88	outputs/ResidualFenceLinksNative.lean	step_poly	: ComputableInPolyTime step encCNF encCNF
+88	outputs/ResidualTwoLayerNative.lean	certifiedPair_poly	: ComputableInPolyTime certifiedPair encCNF encNames
+88	outputs/ResidualTwoLayerNative.lean	orient_poly	: ComputableInPolyTime (fun p : CNF Nat × List Nat => orient p.1 p.2) encTrial encCNF
+88	outputs/ResidualTwoLayerNative.lean	step_poly	: ComputableInPolyTime step encCNF encCNF
+88	outputs/ResidualTwoLayerNative.lean	tryBoth	(f : CNF Nat) : Option Bool
+88	outputs/ResidualTwoLayerNative.lean	tryBoth_poly	: ComputableInPolyTime tryBoth encCNF (encOption encBool)
+89	outputs/ResidualProbeNative.lean	restrict_poly	: ComputableInPolyTime (fun p : CNF Nat × Literal Nat => p.1.restrict p.2.1 p.2.2) encInput encCNF
+89	outputs/ResidualProbeNative.lean	restrictAt_poly	(b : Bool) : ComputableInPolyTime (fun p : CNF Nat × Nat => p.1.restrict p.2 b) encAt encCNF
+89	outputs/ResidualProbeNative.lean	emptyRow_poly	: ComputableInPolyTime emptyRow encCNF encBool
+89	outputs/ResidualProbeNative.lean	scan_poly	(d : Nat) : ComputableInPolyTime (scan d) encCNF encBool
+89	outputs/ResidualProbeNative.lean	tryProbe	(f : CNF Nat) : Option Bool
+89	outputs/ResidualProbeNative.lean	tryProbe_poly	: ComputableInPolyTime tryProbe encCNF (encOption encBool)
+90	outputs/ResidualAffineCertificateNative.lean	rows_poly	: ComputableInPolyTime rows encGate encCNF
+90	outputs/ResidualAffineCertificateNative.lean	extract_poly	: ComputableInPolyTime extract encCNF XORSAT.encoding
+90	outputs/ResidualAffineCertificateNative.lean	reject_poly	: ComputableInPolyTime reject encCNF encBool
+90	outputs/ResidualAffineCertificateNative.lean	assumptions_poly	: ComputableInPolyTime assumptions encRow encCNF
+90	outputs/ResidualAffineCertificateNative.lean	rejectWithHints_poly	: ComputableInPolyTime rejectWithHints encCNF encBool
+90	outputs/ResidualAffineCertificateNative.lean	rejects_poly	: ComputableInPolyTime rejects encCNF encBool
+90	outputs/ResidualAffineCertificateNative.lean	tryAffine	(f : CNF Nat) : Option Bool
+90	outputs/ResidualAffineCertificateNative.lean	tryAffine_poly	: ComputableInPolyTime tryAffine encCNF (encOption encBool)
+91	outputs/ResidualAffineScopeNative.lean	prepend_poly	: ComputableInPolyTime (fun p : Literal Nat × CNF Nat => prepend p.1.1 p.1.2 p.2) (encPair encHead encCNF) encCNF
+91	outputs/ResidualAffineScopeNative.lean	constantRows_poly	: ComputableInPolyTime constantRows encBool encCNF
+91	outputs/ResidualAffineScopeNative.lean	boundedClauses_poly	(k : Nat) : ComputableInPolyTime (fun p : List Nat × Bool => boundedClauses k p.1 p.2) encArgs encCNF
+91	outputs/ResidualAffineScopeNative.lean	encodedClauses_poly	: ComputableInPolyTime (fun e : AffineEquation Nat => boundedClauses 3 e.vars e.rhs) encEq encCNF
+91	outputs/ResidualAffineScopeNative.lean	allRows_poly	{test : CNF Nat → Clause Nat → Bool} (testPoly : ComputableInPolyTime (fun p : CNF Nat × Clause Nat => test p.1 p.2) (encPair encCNF encRow) encBool) : ComputableInPolyTime (fun p : CNF Nat × CNF Nat => p.2.all (test p.1)) (encPair encCNF encCNF) encBool
+91	outputs/ResidualAffineScopeNative.lean	allCertified_poly	: ComputableInPolyTime (fun p : CNF Nat × CNF Nat => p.2.all (AffineCertificate.certifies p.1)) (encPair encCNF encCNF) encBool
+91	outputs/ResidualAffineScopeNative.lean	checked_poly	: ComputableInPolyTime (fun p : CNF Nat × AffineEquation Nat => checked p.1 p.2) (encPair encCNF encEq) encBool
+91	outputs/ResidualAffineScopeNative.lean	supports_poly	: ComputableInPolyTime supports encCNF (encList encNames)
+91	outputs/ResidualAffineScopeNative.lean	extract_poly	: ComputableInPolyTime extract encCNF XORSAT.encoding
+91	outputs/ResidualAffineScopeNative.lean	reject_poly	: ComputableInPolyTime reject encCNF encBool
+91	outputs/ResidualAffineScopeNative.lean	retry	(f : CNF Nat) : Option Bool
+91	outputs/ResidualAffineScopeNative.lean	retry_poly	: ComputableInPolyTime retry encCNF (encOption encBool)
+91	outputs/ResidualAffineScopeNative.lean	tryScopes	(f : CNF Nat) : Option Bool
+91	outputs/ResidualAffineScopeNative.lean	tryScopes_poly	: ComputableInPolyTime tryScopes encCNF (encOption encBool)
+92	outputs/ResidualConsequenceClosureNative.lean	prepare_poly	: ComputableInPolyTime prepare encCNF encInput
+92	outputs/ResidualConsequenceClosureNative.lean	inferred_poly	: ComputableInPolyTime (fun p : CNF Nat × XORSAT.System => inferred p.2 p.1) (encPair encCNF XORSAT.encoding) XORSAT.encoding
+92	outputs/ResidualConsequenceClosureNative.lean	step_poly	: ComputableInPolyTime (fun p : Input × CNF Nat => step p.1 p.2) (encPair encInput encCNF) encCNF
+92	outputs/ResidualConsequenceClosureNative.lean	close_poly	: ComputableInPolyTime close encInput encCNF
+92	outputs/ResidualConsequenceClosureNative.lean	closedFormula_poly	: ComputableInPolyTime closedFormula encCNF encCNF
+92	outputs/ResidualConsequenceClosureNative.lean	emptyRow_poly	: ComputableInPolyTime Probe.emptyRow encCNF encBool
+92	outputs/ResidualConsequenceClosureNative.lean	reject_poly	: ComputableInPolyTime reject encCNF encBool
+92	outputs/ResidualConsequenceClosureNative.lean	compiledClosure_poly	: ComputableInPolyTime compiledClosure encCNF (encPair encBool encCNF)
+92	outputs/ResidualConsequenceClosureNative.lean	decideByClosure_poly	: ComputableInPolyTime decideByClosure encCNF encBool
+94	outputs/ResidualTwoTerminalEntry.lean	finishBinary	(f : CNF Nat) : Option Bool
+94	outputs/ResidualTwoTerminalEntry.lean	finishBinary_poly	: ComputableInPolyTime finishBinary encCNF (encOption encBool)
+94	outputs/ResidualTwoTerminalEntry.lean	tryBinary	(k : Nat) (f : CNF Nat) : Option Bool
+94	outputs/ResidualTwoTerminalEntry.lean	tryBinary_poly	(k : Nat) : ComputableInPolyTime (tryBinary k) encCNF (encOption encBool)
+94	outputs/ResidualTwoTerminalNative.lean	localRows_poly	: ComputableInPolyTime (fun p : CNF Nat × Names => localRows p.1 p.2) (encPair encCNF encNames) encCNF
+94	outputs/ResidualTwoTerminalNative.lean	outsideRows_poly	: ComputableInPolyTime (fun p : CNF Nat × Names => outsideRows p.1 p.2) (encPair encCNF encNames) encCNF
+94	outputs/ResidualTwoTerminalNative.lean	flood_poly	(k : Nat) : ComputableInPolyTime (fun p : CNF Nat × Seed => flood k p.1 p.2.1 p.2.2) (encPair encCNF encSeed) encNames
+94	outputs/ResidualTwoTerminalNative.lean	candidates_poly	(k : Nat) : ComputableInPolyTime (candidates k) encCNF (encList encRegion)
+94	outputs/ResidualTwoTerminalNative.lean	fullFlood_poly	: ComputableInPolyTime (fun p : CNF Nat × Seed => flood p.1.distinctVars.length p.1 p.2.1 p.2.2) (encPair encCNF encSeed) encNames
+94	outputs/ResidualTwoTerminalNative.lean	activeSeeds_poly	: ComputableInPolyTime (fun f : CNF Nat => seeds f.distinctVars) encCNF (encList encSeed)
+94	outputs/ResidualTwoTerminalNative.lean	fullPropose_poly	: ComputableInPolyTime (fun p : CNF Nat × Seed => propose p.1.distinctVars.length p.1 p.2) (encPair encCNF encSeed) encRegion
+94	outputs/ResidualTwoTerminalNative.lean	fullCandidates_poly	: ComputableInPolyTime (fun f : CNF Nat => candidates f.distinctVars.length f) encCNF (encList encRegion)
+94	outputs/ResidualTwoTerminalNative.lean	first_poly	(k : Nat) : ComputableInPolyTime (first k) encCNF (encOption encRegion)
+94	outputs/ResidualTwoTerminalNative.lean	restrict_poly	: ComputableInPolyTime (fun p : CNF Nat × Literal Nat => p.1.restrict p.2.1 p.2.2) (encPair encCNF encLit) encCNF
+94	outputs/ResidualTwoTerminalNative.lean	specification_poly	: ComputableInPolyTime (fun p : (CNF Nat × Region) × (Bool × Bool) => specification p.1.1 p.1.2.1 p.1.2.2 p.2.1 p.2.2) (encPair encInput encPhase) encCNF
+94	outputs/ResidualTwoTerminalNative.lean	rejectedPhases_poly	{reject : CNF Nat → Bool} (machine : ComputableInPolyTime reject encCNF encBool) : ComputableInPolyTime (fun p : CNF Nat × Region => bits.filter fun b => reject (specification p.1 p.2.1 p.2.2 b.1 b.2)) encInput (encList encPhase)
+94	outputs/ResidualTwoTerminalNative.lean	phaseRows_poly	: ComputableInPolyTime (fun p : Ends × List (Bool × Bool) => p.2.map (forbidden p.1)) (encPair encEnds (encList encPhase)) encCNF
+94	outputs/ResidualTwoTerminalNative.lean	summarizeWith_poly	{reject : CNF Nat → Bool} (test : ComputableInPolyTime reject encCNF encBool) : ComputableInPolyTime (fun p : CNF Nat × Region => summarizeWith reject p.1 p.2.1 p.2.2) encInput encCNF
+94	outputs/ResidualTwoTerminalNative.lean	summary_poly	(k : Nat) : ComputableInPolyTime (fun p : CNF Nat × Region => summary k p.1 p.2.1 p.2.2) encInput encCNF
+94	outputs/ResidualTwoTerminalNative.lean	reduceAt_poly	(k : Nat) : ComputableInPolyTime (fun p : CNF Nat × Region => reduceAt k p.1 p.2.1 p.2.2) encInput encCNF
+94	outputs/ResidualTwoTerminalNative.lean	step_poly	(k : Nat) : ComputableInPolyTime (step k) encCNF encCNF
+94	outputs/ResidualTwoTerminalNative.lean	run_poly	(k : Nat) : ComputableInPolyTime (run k) encCNF encCNF
+100	outputs/ResidualParallelProjection.lean	project_poly	(k : Nat) : ComputableInPolyTime (project k) encPresentation encCNF
+100	outputs/ResidualParallelProjection.lean	layoutUsing_poly	{test : CNF Nat → TwoTerminal.Region → Bool} (testPoly : ComputableInPolyTime (fun p : CNF Nat × TwoTerminal.Region => test p.1 p.2) (encPair encCNF encRegion) encBool) : ComputableInPolyTime (layoutUsing test) encPresentation encBool
+101	outputs/ResidualTwoTerminalHardNative.lean	packet_poly	: ComputableInPolyTime packet BatchBinary.encRow encCNF
+101	outputs/ResidualTwoTerminalHardNative.lean	build_poly	: ComputableInPolyTime build encCNF encCNF
+101	outputs/ResidualTwoTerminalHardNative.lean	interior_poly	: ComputableInPolyTime interior encCNF (encList encNat)
+101	outputs/ResidualTwoTerminalHardNative.lean	query_poly	: ComputableInPolyTime query encCNF encQuery
+101	outputs/ResidualTwoTerminalHardNative.lean	evaluateZero_poly	: ComputableInPolyTime (fun f : CNF Nat => f.eval (fun _ => false)) encCNF encBool
+101	outputs/ResidualTwoTerminalHardNative.lean	P_eq_NP_of_fast_summary	(summary : Query → CNF Nat) (poly : ComputableInPolyTime summary encQuery encCNF) (correct : ∀ f : CNF Nat, (∀ r ∈ f, r.length ≤ 3) → ∀ a : Nat → Bool, (summary (build f,interior f)).eval a = true ↔ (TwoTerminal.specification (build f) terminals (interior f) (a 0) (a 1)).Satisfiable) : ∀ {Input : Type} (enc : Input ↪ List Bool), P enc = NP enc
+102	outputs/ResidualDemandedPhases.lean	finishUnits	(f : CNF Nat) : Option Bool
+102	outputs/ResidualDemandedPhasesNative.lean	fix_poly	: ComputableInPolyTime (fun p : CNF Nat × (TwoTerminal.Ends × Phase) => fix p.1 p.2.1 p.2.2) (encPair encCNF (encPair encEnds encPhase)) encCNF
+102	outputs/ResidualDemandedPhasesNative.lean	outerPhase_poly	: ComputableInPolyTime (fun p : Input × Phase => outerPhase p.1 p.2) encCase encCNF
+102	outputs/ResidualDemandedPhasesNative.lean	finishUnits_poly	: ComputableInPolyTime finishUnits encCNF encAnswer
+103	outputs/ResidualPhaseEnvelopes.lean	localAnswer	(f : CNF Nat) (t : Task) : Option Bool
+103	outputs/ResidualPhaseEnvelopesNative.lean	core_poly	: ComputableInPolyTime core encPresentation encCNF
+103	outputs/ResidualPhaseEnvelopesNative.lean	localAnswer_poly	: ComputableInPolyTime (fun p : CNF Nat × Task => localAnswer p.1 p.2) (encPair encCNF encTask) (encOption encBool)
+104	outputs/ResidualPhaseRefinement.lean	solveWith	(ask : CNF Nat → Bool) (p : Presentation) : Option Bool
+104	outputs/ResidualPhaseRefinementHard.lean	pinned_poly	: ComputableInPolyTime pinned encCNF encPresentation
+104	outputs/ResidualPhaseRefinementHard.lean	answerPinnedModel_poly	{ask : CNF Nat → Bool} (native : ComputableInPolyTime ask encCNF encBool) : ComputableInPolyTime (answerPinnedModel ask) encPresentation encBool
+104	outputs/ResidualPhaseRefinementHard.lean	P_eq_NP_of_answering_selected	(ask : CNF Nat → Bool) (native : ComputableInPolyTime ask encCNF encBool) (correct : ∀ f : CNF Nat, (∀ r ∈ f, r.length ≤ 3) → ∀ t, next (prepare (pinned f)) = .inr t → (ask (localQuery (pinned f) t) = true ↔ (localQuery (pinned f) t).Satisfiable)) : ∀ {Input : Type} (enc : Input ↪ List Bool), P enc = NP enc
+104	outputs/ResidualPhaseRefinementNative.lean	localQuery_poly	: ComputableInPolyTime (fun p : Presentation × Task => localQuery p.1 p.2) (encPair encPresentation encTask) encCNF
+104	outputs/ResidualPhaseRefinementNative.lean	step_poly	{ask : CNF Nat → Bool} (askPoly : ComputableInPolyTime ask encCNF encBool) : ComputableInPolyTime (fun p : Presentation × State => step ask p.1 p.2) (encPair encPresentation encState) encState
+104	outputs/ResidualPhaseRefinementNative.lean	execute_poly	{ask : CNF Nat → Bool} (askPoly : ComputableInPolyTime ask encCNF encBool) : ComputableInPolyTime (execute ask) encPresentation encState
+104	outputs/ResidualPhaseRefinementNative.lean	solveWith_poly	{ask : CNF Nat → Bool} (askPoly : ComputableInPolyTime ask encCNF encBool) : ComputableInPolyTime (solveWith ask) encPresentation (encOption encBool)
+106	outputs/ResidualPinnedProjectionNative.lean	readRow_poly	: ComputableInPolyTime readRow BatchBinary.encRow encCNF
+106	outputs/ResidualPinnedProjectionNative.lean	recover_poly	: ComputableInPolyTime recover encCNF encCNF
+106	outputs/ResidualPinnedProjectionNative.lean	phaseZero_poly	: ComputableInPolyTime phaseZero encCNF encCNF
+106	outputs/ResidualPinnedProjectionNative.lean	project_poly	: ComputableInPolyTime project encCNF encCNF
+106	outputs/ResidualPinnedProjectionNative.lean	P_eq_NP_of_answering_projected	(ask : CNF Nat → Bool) (native : ComputableInPolyTime ask encCNF encBool) (correct : ∀ f : CNF Nat, (∀ r ∈ f, r.length ≤ 3) → ∀ t, next (prepare (pinned f)) = .inr t → (ask (project (localQuery (pinned f) t)) = true ↔ f.Satisfiable)) : ∀ {Input : Type} (enc : Input ↪ List Bool), P enc = NP enc
+108	outputs/ResidualPairProjectionNative.lean	localRows_poly	: ComputableInPolyTime localRows encInput encCNF
+108	outputs/ResidualPairProjectionNative.lean	outsideRows_poly	: ComputableInPolyTime outsideRows encInput encCNF
+108	outputs/ResidualPairProjectionNative.lean	phase_poly	(x y : Bool) : ComputableInPolyTime (fun p : Input => phase p x y) encInput encCNF
+108	outputs/ResidualPairProjectionNative.lean	project_poly	: ComputableInPolyTime project encInput encCNF
+108	outputs/ResidualPairProjectionSharing.lean	merge_poly	: ComputableInPolyTime (fun p : CNF Nat × CNF Nat => merge p.1 p.2) (encPair encCNF encCNF) encCNF
+108	outputs/ResidualPairProjectionSharing.lean	sharedProject_poly	: ComputableInPolyTime sharedProject encInput encCNF
+110	outputs/ResidualNAEChainExecutableNative.lean	print_poly	: ComputableInPolyTime print encInput encCNF
+110	outputs/ResidualNAEChainRewriteNative.lean	length_poly	: ComputableInPolyTime (fun f : CNF Nat => f.length) encCNF encUnary
+110	outputs/ResidualNAEChainRewriteNative.lean	fragment_poly	: ComputableInPolyTime fragment encTrial encCNF
+110	outputs/ResidualNAEChainRewriteNative.lean	frame_poly	: ComputableInPolyTime frame encTrial encCNF
+110	outputs/ResidualNAEChainRewriteNative.lean	newBase_poly	: ComputableInPolyTime newBase encCNF encNat
+110	outputs/ResidualNAEChainRewriteNative.lean	output_poly	: ComputableInPolyTime output encTrial encCNF
+110	outputs/ResidualNAEChainRewriteNative.lean	candidates_poly	: ComputableInPolyTime candidates encCNF (encList encCandidate)
+110	outputs/ResidualNAEChainRewriteNative.lean	locate_poly	: ComputableInPolyTime locate encCNF (encOption encCandidate)
+110	outputs/ResidualNAEChainRewriteNative.lean	rewrite_poly	: ComputableInPolyTime rewrite encCNF encCNF
+110	outputs/ResidualNAEGridExecutableNative.lean	selectors_poly	: ComputableInPolyTime (fun p : (Nat × Nat) × Label => selectors p.1.1 p.1.2 p.2) encSelection encCNF
+110	outputs/ResidualNAEGridExecutableNative.lean	guards_poly	: ComputableInPolyTime (fun p : Input × Bool => guards p.1 p.2) (encPair encInput encBool) encCNF
+110	outputs/ResidualNAEGridExecutableNative.lean	formula_poly	: ComputableInPolyTime formula encInput encCNF
+111	outputs/ResidualNAEChainFixedBridge.lean	P_eq_NP_of_fixed_decider	(ask : CNF Nat → Bool) (native : ComputableInPolyTime ask encCNF encBool) (correct : ∀ f, (∀ r ∈ f, r.length ≤ 3) → locate f = none → (ask f = true ↔ f.Satisfiable)) : ∀ {Input : Type} (enc : Input ↪ List Bool), P enc = NP enc
+111	outputs/ResidualNAEChainSaturateNative.lean	fuel_poly	: ComputableInPolyTime fuel encCNF encUnary
+111	outputs/ResidualNAEChainSaturateNative.lean	prepareState_poly	: ComputableInPolyTime prepareState encCNF encSweep
+111	outputs/ResidualNAEChainSaturateNative.lean	prepare_poly	: ComputableInPolyTime prepare encCNF encCNF
+112	outputs/ResidualNAEPairFreeNative.lean	pairPresent_poly	: ComputableInPolyTime pairPresent encCNF encBool
+112	outputs/ResidualNAEPairFreeNative.lean	reducePairFree_poly	: ComputableInPolyTime reducePairFree encCNF encPairFreeInput
+113	outputs/ResidualBoundedPivotNative.lean	localRows_poly	: ComputableInPolyTime localRows encInput encCNF
+113	outputs/ResidualBoundedPivotNative.lean	phase_poly	(b : Bool) : ComputableInPolyTime (fun p : Input => phase p b) encInput encCNF
+113	outputs/ResidualBoundedPivotNative.lean	summary_poly	: ComputableInPolyTime summary encInput encCNF
+113	outputs/ResidualBoundedPivotNative.lean	output_poly	: ComputableInPolyTime output encInput encCNF
+113	outputs/ResidualBoundedPivotNative.lean	withinThree_poly	: ComputableInPolyTime withinThree encCNF encBool
+113	outputs/ResidualBoundedPivotNative.lean	pick_poly	: ComputableInPolyTime pick encCNF (encOption encNat)
+113	outputs/ResidualBoundedPivotNative.lean	prepareState_poly	: ComputableInPolyTime prepareState encCNF encStage
+113	outputs/ResidualBoundedPivotNative.lean	prepare_poly	: ComputableInPolyTime prepare encCNF encCNF
+113	outputs/ResidualBoundedPivotNative.lean	P_eq_NP_of_fixed_solver	(ask : CNF Nat → Bool) (native : ComputableInPolyTime ask encCNF encBool) (correct : ∀ f, (∀ r ∈ f, r.length ≤ 3) → pick f = none → (ask f = true ↔ f.Satisfiable)) {InputType : Type} (enc : InputType ↪ List Bool) : P enc = NP enc
+114	outputs/ResidualPivotChainClosureNative.lean	prepareState_poly	: ComputableInPolyTime prepareState encCNF encSweep
+114	outputs/ResidualPivotChainClosureNative.lean	prepare_poly	: ComputableInPolyTime prepare encCNF encCNF
+114	outputs/ResidualPivotChainClosureNative.lean	reduceToFixed_poly	: ComputableInPolyTime reduceToFixed encCNF encFixed
+115	outputs/ResidualSignedAttachmentsNative.lean	block_poly	: ComputableInPolyTime block encNat encCNF
+115	outputs/ResidualSignedAttachmentsNative.lean	attach_poly	: ComputableInPolyTime attach encCNF encCNF
+115	outputs/ResidualSignedAttachmentsNative.lean	reduce_poly	: ComputableInPolyTime reduce encCNF encBalanced
+116	outputs/ResidualBinaryInterfaceNative.lean	widthCheck_poly	: ComputableInPolyTime widthCheck encCNF encBool
+116	outputs/ResidualBinaryInterfaceNative.lean	summarize_poly	: ComputableInPolyTime (fun p : CNF Nat × Region => summarize p.1 p.2) encInput encCNF
+116	outputs/ResidualBinaryInterfaceNative.lean	replace_poly	: ComputableInPolyTime (fun p : CNF Nat × Region => replace p.1 p.2) encInput encCNF
+116	outputs/ResidualBinaryInterfaceNative.lean	candidates_poly	: ComputableInPolyTime candidates encCNF (encList encRegion)
+116	outputs/ResidualBinaryInterfaceNative.lean	locate_poly	: ComputableInPolyTime locate encCNF (encOption encRegion)
+116	outputs/ResidualBinaryInterfaceNative.lean	step_poly	: ComputableInPolyTime step encCNF encCNF
+117	outputs/ResidualBinaryInterfaceSaturationNative.lean	prepareState_poly	: ComputableInPolyTime prepareState encCNF encSweep
+117	outputs/ResidualBinaryInterfaceSaturationNative.lean	prepare_poly	: ComputableInPolyTime prepare encCNF encCNF
+117	outputs/ResidualBinaryInterfaceSaturationNative.lean	reduceToFixed_poly	: ComputableInPolyTime reduceToFixed encCNF encFixed
+118	outputs/ResidualDenseCoreNative.lean	links_poly	: ComputableInPolyTime links encNames encCNF
+118	outputs/ResidualDenseCoreNative.lean	core_poly	: ComputableInPolyTime core encCNF encCNF
+118	outputs/ResidualDenseCoreNative.lean	complete_poly	: ComputableInPolyTime complete encCNF encCNF
+118	outputs/ResidualDenseCoreNative.lean	reduce_poly	: ComputableInPolyTime reduce encCNF encDense
+119	outputs/ResidualDenseRecoveryNative.lean	locate_poly	: ComputableInPolyTime locate encCNF (encOption encNat)
+119	outputs/ResidualDenseRecoveryNative.lean	center_poly	: ComputableInPolyTime (fun p : CNF Nat × (Nat × Nat) => center p.1 p.2.1 p.2.2) (encPair encCNF (encPair encNat encNat)) encBool
+119	outputs/ResidualDenseRecoveryNative.lean	crossingRows_poly	: ComputableInPolyTime (fun p : CNF Nat × Nat => crossingRows p.1 p.2) encHub encCNF
+119	outputs/ResidualDenseRecoveryNative.lean	value_poly	: ComputableInPolyTime (fun p : CNF Nat × (Nat × Nat) => value p.1 p.2.1 p.2.2) (encPair encCNF (encPair encNat encNat)) encBool
+119	outputs/ResidualDenseRecoveryNative.lean	recoverAt_poly	: ComputableInPolyTime (fun p : CNF Nat × Nat => recoverAt p.1 p.2) encHub (encOption encCNF)
+119	outputs/ResidualDenseRecoveryNative.lean	recover_poly	: ComputableInPolyTime recover encCNF (encOption encCNF)
+120	outputs/ResidualDenseSwitchNative.lean	normalize_poly	: ComputableInPolyTime (fun p : CNF Nat × Nat => normalize p.1 p.2) encHub encCNF
+120	outputs/ResidualDenseSwitchNative.lean	run_poly	: ComputableInPolyTime run encCNF (encOption encCNF)
+121	outputs/ResidualParityBarrier.lean	reduceFixed_poly	: ComputableInPolyTime reduceFixed encCNF encFixed
+121	outputs/ResidualParityDeletionNative.lean	finish_poly	: ComputableInPolyTime (fun p : CNF Nat × List Mark => finish p.1 p.2) encIn (encOption encCNF)
+121	outputs/ResidualParityDeletionNative.lean	tryReduce_poly	: ComputableInPolyTime (fun p : CNF Nat × Problem => tryReduce p.1 p.2) (encPair encCNF encProblem) (encOption encCNF)
+121	outputs/ResidualParityDiscoveryNative.lean	evidence_poly	: ComputableInPolyTime evidence encCNF encEdges
+121	outputs/ResidualParityDiscoveryNative.lean	offer_poly	: ComputableInPolyTime (fun p : (CNF Nat × List Edge) × Mark => offer p.1 p.2) encSeed (encOption encCNF)
+121	outputs/ResidualParityDiscoveryNative.lean	discover_poly	: ComputableInPolyTime discover encCNF (encOption encCNF)
+121	outputs/ResidualParityDiscoveryNative.lean	step_poly	: ComputableInPolyTime step encCNF encCNF
+121	outputs/ResidualParityDiscoveryNative.lean	prepare_poly	: ComputableInPolyTime prepare encCNF encCNF
+122	outputs/ResidualTernaryPairBarrier.lean	reduce_poly	: ComputableInPolyTime reduce encCNF encFixed
+122	outputs/ResidualTernaryPairNative.lean	witnesses_poly	: ComputableInPolyTime witnesses encCNF encWitnesses
+122	outputs/ResidualTernaryPairNative.lean	evidence_poly	: ComputableInPolyTime evidence encCNF encEdges
+122	outputs/ResidualTernaryPairNative.lean	discover_poly	: ComputableInPolyTime discover encCNF (encOption encCNF)
+123	outputs/ResidualPairEntailmentComplexity.lean	make_poly	(n : Nat) : ComputableInPolyTime (make n) encCNF (encPromised n)
+123	outputs/ResidualPairEntailmentNative.lean	tailRows_poly	: ComputableInPolyTime tailRows encUnary encCNF
+123	outputs/ResidualPairEntailmentNative.lean	tails_poly	: ComputableInPolyTime tails encUnary encCNF
+123	outputs/ResidualPairEntailmentNative.lean	gate_poly	: ComputableInPolyTime gate encIndexed encCNF
+123	outputs/ResidualPairEntailmentNative.lean	gated_poly	: ComputableInPolyTime gated encCNF encCNF
+123	outputs/ResidualPairEntailmentNative.lean	image_poly	: ComputableInPolyTime (fun p : Nat × CNF Nat => image p.1 p.2) (encPair encUnary encCNF) encCNF
+123	outputs/ResidualPairEntailmentNative.lean	uniform_reduce_poly	: ComputableInPolyTime (fun p : Nat × CNF Nat => reduce p.1 p.2) (encPair encUnary encCNF) encCNF
+123	outputs/ResidualPairEntailmentNative.lean	reduce_poly	(n : Nat) : ComputableInPolyTime (reduce n) encCNF encCNF
+123	outputs/ResidualPairEntailmentNative.lean	growing_poly	: ComputableInPolyTime (fun f : CNF Nat => reduce (f.length + 2) f) encCNF encCNF
+123	outputs/ResidualPairEntailmentNative.lean	counterQuery_poly	: ComputableInPolyTime counterQuery encCNF encCNF
+124	outputs/ResidualHornPairNative.lean	badPhase_poly	(s : Bool) : ComputableInPolyTime (fun p : CNF Nat × Edge => badPhase p.1 p.2 s) encOffer encCNF
+124	outputs/ResidualHornPairNative.lean	evidence_poly	: ComputableInPolyTime evidence encCNF encEdges
+124	outputs/ResidualHornPairNative.lean	mapped_poly	: ComputableInPolyTime (fun p : CNF Nat × List Edge => p.1.map (fun r => r.map (SignedPropagationSubstitution.rename (assignmentAt p.1 p.2)))) encCtx encCNF
+124	outputs/ResidualHornPairNative.lean	quotientWith_poly	: ComputableInPolyTime (fun p : CNF Nat × List Edge => SignedPropagationSubstitution.rewrite (assignmentAt p.1 p.2) p.1) encCtx encCNF
+124	outputs/ResidualHornPairNative.lean	quotient_poly	: ComputableInPolyTime quotient encCNF encCNF
+125	outputs/ResidualHornPairSaturationNative.lean	clean_poly	: ComputableInPolyTime clean encCNF encCNF
+125	outputs/ResidualHornPairSaturationNative.lean	nextWith_poly	{extract : EdgeExtractor} (extract_poly : ComputableInPolyTime extract encCNF encEdges) : ComputableInPolyTime (nextWith extract) encSatState encSatState
+125	outputs/ResidualHornPairSaturationNative.lean	runWith_poly	{extract : EdgeExtractor} (extract_poly : ComputableInPolyTime extract encCNF encEdges) : ComputableInPolyTime (runWith extract) encCNF encCNF
+125	outputs/ResidualHornPairSaturationNative.lean	run_poly	: ComputableInPolyTime run encCNF encCNF
+126	outputs/ResidualHornPairFixedBridge.lean	reduceToFixed_poly	: ComputableInPolyTime reduceToFixed encCNF encFixed
+127	outputs/ResidualHornPairDepthOneNative.lean	splitCandidates_poly	: ComputableInPolyTime splitCandidates encCNF (encList encNat)
+127	outputs/ResidualHornPairDepthOneNative.lean	scanOne_poly	: ComputableInPolyTime scanOne encCNF encBool
+127	outputs/ResidualHornPairDepthOneNative.lean	evidenceOne_poly	: ComputableInPolyTime evidenceOne encCNF encEdges
+127	outputs/ResidualHornPairDepthOneNative.lean	evidenceAt_poly	(d : Nat) : ComputableInPolyTime (evidenceAt d) encCNF encEdges
+128	outputs/ResidualHornPairAdjacencyNative.lean	adjacency_poly	: ComputableInPolyTime adjacency encCNF encArcs
+128	outputs/ResidualHornPairAdjacencyNative.lean	nearbyPairs_poly	: ComputableInPolyTime nearbyPairs encCNF encEdges
+128	outputs/ResidualHornPairAdjacencyNative.lean	nearbyEvidence_poly	: ComputableInPolyTime nearbyEvidence encCNF encEdges
+128	outputs/ResidualHornPairDepthOneSaturation.lean	depthOneEdges_poly	: ComputableInPolyTime depthOneEdges encCNF encEdges
+128	outputs/ResidualHornPairDepthOneSaturation.lean	runOne_poly	: ComputableInPolyTime runOne encCNF encCNF
+130	outputs/ResidualNAEWireComplexity.lean	compileFixed_poly	{cap : Nat} (g : EqualityGadget (cap+2)) : ComputableInPolyTime (compileFixed g) encCNF encCNF
+130	outputs/ResidualNAEWireNative.lean	indexed_poly	: ComputableInPolyTime (fun f : CNF Nat => f.zipIdx) encCNF (encList encIndex)
+130	outputs/ResidualNAEWireNative.lean	baseRows_poly	: ComputableInPolyTime baseRows encCNF encRows
+130	outputs/ResidualNAEWireNative.lean	wires_poly	: ComputableInPolyTime wires encCNF (encList encWire)
+130	outputs/ResidualNAEWireNative.lean	wiredRows_poly	{limit : Nat} (g : EqualityGadget limit) : ComputableInPolyTime (wiredRows g) encCNF encRows
+130	outputs/ResidualNAEWireNative.lean	signs_poly	: ComputableInPolyTime signs encNames encCNF
+130	outputs/ResidualNAEWireNative.lean	encodeRows_poly	: ComputableInPolyTime encodeRows encRows encCNF
+130	outputs/ResidualNAEWireNative.lean	encoded_wired_poly	{limit : Nat} (g : EqualityGadget limit) : ComputableInPolyTime (fun f => encodeRows (wiredRows g f)) encCNF encCNF
+131	outputs/ResidualTwoTerminalEquality.lean	allRegions_poly	(k : Nat) : ComputableInPolyTime (allRegions k) encCNF (encList encRegion)
+131	outputs/ResidualTwoTerminalEquality.lean	equalityRows_poly	: ComputableInPolyTime equalityRows encEnds encCNF
+131	outputs/ResidualTwoTerminalEquality.lean	recover_poly	(k : Nat) : ComputableInPolyTime (recover k) encCNF (encList encRegion)
+131	outputs/ResidualTwoTerminalEquality.lean	shrinkEquality_poly	(k : Nat) : ComputableInPolyTime (shrinkEquality k) encCNF encCNF
+132	outputs/ResidualTwoTerminalFloodNative.lean	recoverByFlood_poly	(k : Nat) : ComputableInPolyTime (recoverByFlood k) encCNF (encList encRegion)
+132	outputs/ResidualTwoTerminalFloodNative.lean	shrinkByFlood_poly	(k : Nat) : ComputableInPolyTime (shrinkByFlood k) encCNF encCNF
+133	outputs/ResidualTwoTerminalPhaseNative.lean	guarded_poly	: ComputableInPolyTime guarded encCNF encCNF
+133	outputs/ResidualTwoTerminalPhaseNative.lean	body_poly	: ComputableInPolyTime body encCNF encCNF
+133	outputs/ResidualTwoTerminalPhaseNative.lean	compile_poly	: ComputableInPolyTime compile encCNF encCNF
+133	outputs/ResidualTwoTerminalPhaseNative.lean	interior_poly	: ComputableInPolyTime interior encCNF encNames
+133	outputs/ResidualTwoTerminalPhaseNative.lean	reduceSAT_to_onePhase	: PolyTimeReducible encCNF encCNF SAT onePhase
+133	outputs/ResidualTwoTerminalPhaseNative.lean	onePhaseFormula_poly	: ComputableInPolyTime (fun f => specification f ports (interior f) false true) encCNF encCNF
+133	outputs/ResidualTwoTerminalPhaseNative.lean	P_eq_NP_if_compiled_decider	(d : CNF Nat → Bool) (poly : ComputableInPolyTime d encCNF encBool) (correct : ∀ f, d (compile f) = true ↔ f.Satisfiable) {I : Type} (enc : I ↪ List Bool) : P enc = NP enc
+133	outputs/ResidualTwoTerminalPhaseNative.lean	P_eq_NP_if_onePhase_decider	(d : CNF Nat → Bool) (poly : ComputableInPolyTime d encCNF encBool) (correct : ∀ f, Promise f → (d f = true ↔ f ∈ onePhase)) {I : Type} (enc : I ↪ List Bool) : P enc = NP enc
+133	outputs/ResidualTwoTerminalPhaseNative.lean	P_eq_NP_if_equality_decider	(d : CNF Nat → Bool) (poly : ComputableInPolyTime d encCNF encBool) (correct : ∀ f, Promise f → (d f = true ↔ ExactEquality f (ports,interior f))) {I : Type} (enc : I ↪ List Bool) : P enc = NP enc
+133	outputs/ResidualTwoTerminalPhaseNative.lean	equalityFromSAT_poly	{d : CNF Nat → Bool} (poly : ComputableInPolyTime d encCNF encBool) : ComputableInPolyTime (equalityFromSAT d) encCNF encBool
+133	outputs/ResidualTwoTerminalPhaseNative.lean	P_eq_NP_iff_promised_equality_decider	: P encCNF = NP encCNF ↔ ∃ d : CNF Nat → Bool, ComputableInPolyTime d encCNF encBool ∧ ∀ f, Promise f → (d f = true ↔ ExactEquality f (ports,interior f))
+134	outputs/ResidualTwoTerminalSignedNative.lean	widen_poly	: ComputableInPolyTime widen encRow encCNF
+134	outputs/ResidualTwoTerminalSignedNative.lean	payload_poly	: ComputableInPolyTime payload encCNF encCNF
+134	outputs/ResidualTwoTerminalSignedNative.lean	roots_poly	: ComputableInPolyTime roots encCNF encNames
+134	outputs/ResidualTwoTerminalSignedNative.lean	xorRows_poly	: ComputableInPolyTime xorRows encNat encCNF
+134	outputs/ResidualTwoTerminalSignedNative.lean	protect_poly	: ComputableInPolyTime protect encCNF encCNF
+134	outputs/ResidualTwoTerminalSignedNative.lean	compile_poly	: ComputableInPolyTime compile encCNF encCNF
+134	outputs/ResidualTwoTerminalSignedNative.lean	P_eq_NP_if_fixed_equality_decider	(d : CNF Nat → Bool) (poly : ComputableInPolyTime d encCNF encBool) (correct : ∀ f, Promise f → (d f = true ↔ ExactEquality f (ports,interior f))) {I : Type} (enc : I ↪ List Bool) : P enc = NP enc
+134	outputs/ResidualTwoTerminalSignedNative.lean	P_eq_NP_iff_fixed_equality_decider	: P encCNF = NP encCNF ↔ ∃ d : CNF Nat → Bool, ComputableInPolyTime d encCNF encBool ∧ ∀ f, Promise f → (d f = true ↔ ExactEquality f (ports,interior f))
+135	outputs/ResidualTransparentSingleton.lean	passes_poly	: ComputableInPolyTime (fun p : CNF Nat × Region => passes p.1 p.2) (encPair encCNF encRegion) encBool
+135	outputs/ResidualTransparentSingleton.lean	removedNames_poly	: ComputableInPolyTime removedNames encCNF encNames
+135	outputs/ResidualTransparentSingleton.lean	prune_poly	: ComputableInPolyTime prune encCNF encCNF
+135	outputs/ResidualTwoTerminalSignedPruneNative.lean	compiledPhase_poly	: ComputableInPolyTime compiledPhase encCNF encCNF
+135	outputs/ResidualTwoTerminalSignedPruneNative.lean	residual_poly	: ComputableInPolyTime residual encCNF encCNF
+135	outputs/ResidualTwoTerminalSignedPruneNative.lean	reduceSAT_to_prunedSAT	: PolyTimeReducible encCNF encCNF SAT SAT
+135	outputs/ResidualTwoTerminalSignedPruneNative.lean	P_eq_NP_if_residual_decider	(d : CNF Nat → Bool) (poly : ComputableInPolyTime d encCNF encBool) (correct : ∀ f, d (residual f) = true ↔ (residual f).Satisfiable) {I : Type} (enc : I ↪ List Bool) : P enc = NP enc
+136	outputs/ResidualPairedUnits.lean	forced_poly	: ComputableInPolyTime forced encCNF encRow
+136	outputs/ResidualPairedUnits.lean	augment_poly	: ComputableInPolyTime augment encCNF encCNF
+136	outputs/ResidualPairedUnits.lean	reduce_poly	: ComputableInPolyTime reduce encCNF encCNF
+136	outputs/ResidualTwoTerminalControlPeel.lean	reveal_poly	: ComputableInPolyTime reveal encCNF encCNF
+138	outputs/ResidualSinglePairPivotNative.lean	pick_poly	: ComputableInPolyTime pick encCNF (encOption encNat)
+138	outputs/ResidualSinglePairPivotNative.lean	reduce_poly	: ComputableInPolyTime reduce encCNF encCNF
+138	outputs/ResidualSinglePairPivotNative.lean	prepare_poly	: ComputableInPolyTime prepare encCNF encCNF
+138	outputs/ResidualSinglePairSplit.lean	prepare_reveal_poly	: ComputableInPolyTime (prepare ∘ reveal) encCNF encCNF
+139	outputs/ResidualWidthFreePivotNative.lean	pick_poly	: ComputableInPolyTime pick encCNF (encOption encNat)
+139	outputs/ResidualWidthFreePivotNative.lean	reduce_poly	: ComputableInPolyTime reduce encCNF encCNF
+139	outputs/ResidualWidthFreePivotNative.lean	prepare_poly	: ComputableInPolyTime prepare encCNF encCNF
+139	outputs/ResidualWidthFreePivotNative.lean	staged_poly	: ComputableInPolyTime staged encCNF encCNF
+139	outputs/ResidualWidthFreePivotNative.lean	widthFree_reveal_poly	: ComputableInPolyTime (WidthFreePivot.staged ∘ reveal) encCNF encCNF
+140	outputs/ResidualJointPivotNative.lean	dominates_poly	: ComputableInPolyTime (fun p : CNF Nat × CNF Nat => dominates p.1 p.2) (encPair encCNF encCNF) encBool
+140	outputs/ResidualJointPivotNative.lean	slot_poly	(i : Nat) : ComputableInPolyTime (fun fs => slot fs i) encPool encCNF
+140	outputs/ResidualJointPivotNative.lean	emit_poly	: ComputableInPolyTime emit encPool encCNF
+140	outputs/ResidualJointPivotNative.lean	output_poly	: ComputableInPolyTime output encInput encCNF
+140	outputs/ResidualJointPivotNative.lean	tryPair_poly	: ComputableInPolyTime tryPair encInput (encOption encCNF)
+141	outputs/ResidualJointPivotImplication.lean	implies_poly	: ComputableInPolyTime implies (encPair encCNF encCNF) encBool
+141	outputs/ResidualMixedPivotNative.lean	pickPair_poly	: ComputableInPolyTime pickPair encCNF (encOption encEnds)
+141	outputs/ResidualMixedPivotNative.lean	pairStep_poly	: ComputableInPolyTime pairStep encCNF encCNF
+141	outputs/ResidualMixedPivotNative.lean	step_poly	: ComputableInPolyTime step encCNF encCNF
+141	outputs/ResidualMixedPivotNative.lean	prepare_poly	: ComputableInPolyTime prepare encCNF encCNF
+141	outputs/ResidualMixedPivotNative.lean	prepareMixed_poly	: ComputableInPolyTime prepareMixed encCNF encCNF
+142	outputs/ResidualSemanticJointPivotNative.lean	output_poly	: ComputableInPolyTime output encInput encCNF
+142	outputs/ResidualSemanticJointPivotNative.lean	tryPair_poly	: ComputableInPolyTime tryPair encInput (encOption encCNF)
+142	outputs/ResidualSemanticJointPivotSearch.lean	pickPair_poly	: ComputableInPolyTime pickPair encCNF (encOption encEnds)
+142	outputs/ResidualSemanticJointPivotSearch.lean	scan_poly	: ComputableInPolyTime scan encCNF (encOption encCNF)
+143	outputs/ResidualJointPhaseSelectionNative.lean	output_poly	: ComputableInPolyTime output encInput encCNF
+143	outputs/ResidualJointPhaseSweep.lean	pickPair_poly	: ComputableInPolyTime pickPair encCNF (encOption encEnds)
+143	outputs/ResidualJointPhaseSweep.lean	step_poly	: ComputableInPolyTime step encCNF encCNF
+143	outputs/ResidualJointPhaseSweep.lean	prepare_poly	: ComputableInPolyTime prepare encCNF encCNF
+144	outputs/ResidualJointPhaseHullNative.lean	unaryRows_poly	: ComputableInPolyTime unaryRows encRow encCNF
+144	outputs/ResidualJointPhaseHullNative.lean	pairedRows_poly	: ComputableInPolyTime pairedRows encRow encCNF
+144	outputs/ResidualJointPhaseHullNative.lean	commonQuery_poly	: ComputableInPolyTime (fun p : CommonInput × CNF Nat => (p.2,[p.1.2])) (encPair encCommon encCNF) (encPair encCNF encCNF)
+144	outputs/ResidualJointPhaseHullNative.lean	units_poly	: ComputableInPolyTime units encPhases encCNF
+144	outputs/ResidualJointPhaseHullNative.lean	hull_poly	: ComputableInPolyTime hull encPhases encCNF
+144	outputs/ResidualJointPhaseHullNative.lean	checked_poly	: ComputableInPolyTime checked encPhases (encOption encCNF)
+144	outputs/ResidualJointPhaseHullPivot.lean	choice_poly	: ComputableInPolyTime choice encInput (encOption encCNF)
+144	outputs/ResidualJointPhaseHullPivot.lean	output_poly	: ComputableInPolyTime output encInput encCNF
+145	outputs/ResidualBinaryBasis.lean	without_poly	: ComputableInPolyTime (fun p : CNF Nat × Clause Nat => without p.1 p.2) encQuery encCNF
+145	outputs/ResidualBinaryBasis.lean	singleton_poly	: ComputableInPolyTime (fun r : Clause Nat => [r]) encRow encCNF
+145	outputs/ResidualBinaryBasis.lean	step_poly	: ComputableInPolyTime (fun p : CNF Nat × Clause Nat => step p.1 p.2) encQuery encCNF
+145	outputs/ResidualBinaryBasis.lean	reduce_poly	: ComputableInPolyTime reduce encCNF encCNF
+146	outputs/ResidualSharedImplicationNative.lean	rows_poly	: ComputableInPolyTime rows encEdges encCNF
+146	outputs/ResidualSharedImplicationNative.lean	output_poly	: ComputableInPolyTime output encInput encCNF
+146	outputs/ResidualSharedImplicationNative.lean	tryFactor_poly	: ComputableInPolyTime tryFactor encInput (encOption encCNF)
+146	outputs/ResidualSharedImplicationNative.lean	findCenter_poly	: ComputableInPolyTime findCenter (encPair encUnary encCNF) (encOption encNat)
+146	outputs/ResidualSharedImplicationNative.lean	potential_poly	: ComputableInPolyTime potential encCNF encUnary
+146	outputs/ResidualSharedImplicationNative.lean	reserve_poly	: ComputableInPolyTime reserve encCNF encCNF
+147	outputs/ResidualImplicationDiscoveryNative.lean	read_poly	: ComputableInPolyTime read encCNF encEdges
+147	outputs/ResidualImplicationDiscoveryNative.lean	frame_poly	: ComputableInPolyTime frame encQuery encCNF
+147	outputs/ResidualImplicationDiscoveryNative.lean	pick_poly	: ComputableInPolyTime pick encCNF (encOption encNat)
+147	outputs/ResidualImplicationDiscoveryNative.lean	emit_poly	: ComputableInPolyTime (fun p : Query × Nat => SharedImplication.output (plan p.1 p.2)) (encPair encQuery encNat) encCNF
+147	outputs/ResidualImplicationSweepNative.lean	runCenter_poly	: ComputableInPolyTime (fun p : CenterChoice × Nat => output (plan p.1.1 p.2)) (encPair encCenterChoice encNat) encCNF
+147	outputs/ResidualImplicationSweepNative.lean	applyCenter_poly	: ComputableInPolyTime (fun p : CenterChoice => p.2.map fun z => output (plan p.1 z)) encCenterChoice (encOption encCNF)
+147	outputs/ResidualImplicationSweepNative.lean	allocate_poly	: ComputableInPolyTime (fun p : State × Nat => (findCenter p.1).map fun z => output (plan (p.1.2,p.2) z)) (encPair encState encNat) (encOption encCNF)
+147	outputs/ResidualImplicationSweepNative.lean	tryGroup_poly	: ComputableInPolyTime tryGroup encState (encOption encCNF)
+147	outputs/ResidualImplicationSweepNative.lean	step_poly	: ComputableInPolyTime step encState encCNF
+147	outputs/ResidualImplicationSweepNative.lean	prepare_poly	: ComputableInPolyTime prepare encCNF encCNF
+148	outputs/ResidualImplicationIntersectionNative.lean	emit_poly	: ComputableInPolyTime (fun p : PlanArgs => output (plan p.1 p.2.1 p.2.2)) encArgs encCNF
+148	outputs/ResidualImplicationIntersectionSweepNative.lean	runCenter_poly	: ComputableInPolyTime (fun p : CenterChoice × Nat => output (plan p.1.1.1 p.1.1.2 p.2)) (encPair encCenterChoice encNat) encCNF
+148	outputs/ResidualImplicationIntersectionSweepNative.lean	applyCenter_poly	: ComputableInPolyTime (fun p : CenterChoice => p.2.map fun z => output (plan p.1.1 p.1.2 z)) encCenterChoice (encOption encCNF)
+148	outputs/ResidualImplicationIntersectionSweepNative.lean	allocate_poly	: ComputableInPolyTime (fun p : State × Block => (findCenter p.1).map fun z => output (plan p.1.2 p.2 z)) (encPair encState encBlock) (encOption encCNF)
+148	outputs/ResidualImplicationIntersectionSweepNative.lean	tryRectangle_poly	: ComputableInPolyTime tryRectangle encState (encOption encCNF)
+148	outputs/ResidualImplicationIntersectionSweepNative.lean	step_poly	: ComputableInPolyTime step encState encCNF
+148	outputs/ResidualImplicationIntersectionSweepNative.lean	prepare_poly	: ComputableInPolyTime prepare encCNF encCNF
+150	outputs/ResidualTernaryTableNative.lean	rejects_poly	: ComputableInPolyTime (fun p : Table × CNF Nat => rejects p.1 p.2) (encPair encTable encCNF) encBool
+150	outputs/ResidualTernaryTableNative.lean	candidates_poly	: ComputableInPolyTime candidates encPhases encCNF
+150	outputs/ResidualTernaryTableNative.lean	hull_poly	: ComputableInPolyTime (fun p : Phases × Table => hull p.1 p.2) (encPair encPhases encTable) encCNF
+150	outputs/ResidualTernaryTableNative.lean	reduceStep_poly	: ComputableInPolyTime (fun p : (Table × CNF Nat) × Clause Nat => reduceStep p.1.1 p.1.2 p.2) (encPair (encPair encTable encCNF) encRow) encCNF
+150	outputs/ResidualTernaryTableNative.lean	reduce_poly	: ComputableInPolyTime (fun p : Table × CNF Nat => reduce p.1 p.2) (encPair encTable encCNF) encCNF
+150	outputs/ResidualTernaryTableNative.lean	checked_poly	(k : Nat) : ComputableInPolyTime (checked k) encPhases (encOption encCNF)
+150	outputs/ResidualTernaryTablePivot.lean	project_poly	(k : Nat) : ComputableInPolyTime (project k) encInput (encOption encCNF)
+150	outputs/ResidualTernaryTablePivot.lean	pickPair_poly	(k : Nat) : ComputableInPolyTime (pickPair k) encCNF (encOption encEnds)
+150	outputs/ResidualTernaryTablePivot.lean	next_poly	(k : Nat) : ComputableInPolyTime (next k) encCNF encCNF
+153	outputs/ResidualPhaseComponentTables.lean	factor_poly	: ComputableInPolyTime (fun p : CNF Nat × Names => factor p.1 p.2) encLocal encCNF
+153	outputs/ResidualPhaseComponents.lean	unionRows_poly	: ComputableInPolyTime unionRows encInput encCNF
+153	outputs/ResidualPhaseComponents.lean	normalize_poly	: ComputableInPolyTime (fun p : CNF Nat × Names => normalize p.1 p.2) (encPair encCNF encNames) encNames
+155	outputs/ResidualPhaseBucketNative.lean	table_poly	(k : Nat) : ComputableInPolyTime (table k) encQuery encCNF
+156	outputs/ResidualPhaseAliasNative.lean	frames_poly	: ComputableInPolyTime frames encNetwork encCNF
+156	outputs/ResidualPhaseAliasNative.lean	pairPresent_poly	: ComputableInPolyTime (fun p : CNF Nat × (Literal Nat × Literal Nat) => pairPresent p.1 p.2.1 p.2.2) (encPair encCNF (encPair encLit encLit)) encBool
+156	outputs/ResidualPhaseAliasNative.lean	renameCNF_poly	: ComputableInPolyTime (fun p : Context × CNF Nat => renameCNF p.1.1 p.1.2 p.2) (encPair encContext encCNF) encCNF
+156	outputs/ResidualPhaseAliasRun.lean	ofCNF_poly	: ComputableInPolyTime ofCNF encCNF encNetwork
+156	outputs/ResidualPhaseAliasRun.lean	solveCNF	(k : Nat) (f : CNF Nat) : Option Bool
+156	outputs/ResidualPhaseAliasRun.lean	solveCNF_poly	(k : Nat) : ComputableInPolyTime (solveCNF k) encCNF (encOption encBool)

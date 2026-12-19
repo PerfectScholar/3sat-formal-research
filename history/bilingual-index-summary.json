@@ -1,0 +1,18 @@
+{
+  "milestones": 2513,
+  "source_records": 2579,
+  "title_basis": {
+    "source_topic_label": 237,
+    "research_note_heading": 320,
+    "ledger_title": 2022
+  },
+  "original_language": {
+    "en": 1625,
+    "zh": 954
+  },
+  "translation_status": {
+    "editor-reviewed translation": 39,
+    "local machine translation": 2540
+  },
+  "scope": "Titles only; original ledger and original index unchanged. Machine translations are editorial navigation aids, not independently verified theorem statements."
+}

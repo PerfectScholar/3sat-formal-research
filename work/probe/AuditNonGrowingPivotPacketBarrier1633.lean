@@ -1,0 +1,31 @@
+import ResidualNonGrowingPivotPacketBarrierNative
+import ReplayNonGrowingPivotPacketBarrier1633
+
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.PacketBarrier.plant_exact
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.PacketBarrier.raw_sat
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.PacketBarrier.parity_forgets_source
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.PacketBarrier.plant_recognized
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.PacketBarrier.raw_shape
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.PacketBarrier.raw_recognized
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.PacketBarrier.raw_length
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.PacketBarrier.plant_poly
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.PacketBarrier.raw_poly
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.PacketBarrier.recognized_poly
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.PacketBarrier.reduce_poly
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.PacketBarrier.reduce_exact
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.PacketBarrier.reduction
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.PacketBarrier.language_npComplete
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.PacketBarrier.residual_poly
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.PacketBarrier.residual_exact
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.PacketBarrier.send_poly
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.PacketBarrier.send_exact
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.PacketBarrier.residual_npHard
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.PacketBarrier.P_eq_NP_of_recognized_decider
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.PacketBarrier.P_eq_NP_of_compiled_decider
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.PacketBarrier.P_eq_NP_of_entry_total
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.PacketBarrier.Replay.source_shape
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.PacketBarrier.Replay.flipped_shape
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.PacketBarrier.Replay.source_unsat
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.PacketBarrier.Replay.flipped_sat
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.PacketBarrier.Replay.recognized_pair
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.PacketBarrier.Replay.compiled_pair_answers

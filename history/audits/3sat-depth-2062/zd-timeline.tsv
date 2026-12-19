@@ -1,0 +1,36 @@
+里程碑	事件	路徑或關係	台北時間	時間依據	核心對話 JSONL 行號	ZD 變化	已核驗 ZD 下界	Lean 證據
+41	路徑出現	帶符號替換與見證回填	2026-11-26 03:40:27 +08:00	登錄指令成功	14433	0	0	outputs/SignedSubstitutionIteration.lean:1
+51	路徑出現	純文字與自守指派刪除	2026-11-26 14:42:03 +08:00	登錄指令成功	17814	0	0	outputs/AutarkyPrune.lean:1
+63	路徑出現	消解與短子句擴充	2026-11-27 02:32:32 +08:00	與 #64 合併回報	23249	0	0	outputs/ResidualResolution.lean:1
+77	路徑出現	局部三文字縮短與二元求解	2026-11-27 07:01:35 +08:00	核驗回報	29614	0	0	outputs/ResidualBinarySaturationEntry.lean:1
+82	已核驗交接	純文字與自守指派刪除 ↔ 局部三文字縮短與二元求解	2026-11-27 08:35:22 +08:00	核驗回報	31815	1	1	ResidualPureSweep.lean:prepare_sat; ResidualPureSweepNative.lean:prepared_lookahead_poly
+89	路徑出現	有界定值探查與單位反證	2026-11-27 11:12:16 +08:00	核驗回報	35757	0	1	outputs/ResidualProbeNative.lean:1
+90	路徑出現	仿射後果辨識、投影與消去	2026-11-27 11:39:36 +08:00	核驗回報	36406	0	1	outputs/ResidualAffineCertificateNative.lean:1
+90	已核驗交接	有界定值探查與單位反證 ↔ 仿射後果辨識、投影與消去	2026-11-27 11:39:36 +08:00	核驗回報	36406	1	2	ResidualAffineCertificate.lean:rejectWithHints_sound; ResidualAffineCertificateNative.lean:rejectWithHints_poly
+155	路徑出現	有界邊界的因子消元	2026-11-28 04:19:58 +08:00	核驗回報	60730	0	2	outputs/ResidualPhaseBucketRun.lean:1
+156	已核驗交接	帶符號替換與見證回填 ↔ 有界邊界的因子消元	2026-11-28 04:32:07 +08:00	核驗回報	61102	1	3	ResidualPhaseAlias.lean:step_exact; ResidualPhaseAliasRun.lean:solveCNF_poly
+289	已核驗交接	消解與短子句擴充 ↔ 仿射後果辨識、投影與消去	2026-11-29 14:47:48 +08:00	核驗回報	112510	1	4	ResidualPhaseNarrowAffine.lean:partial_exact; ResidualPhaseNarrowAffineNative.lean:partial_poly
+367	路徑出現	跨列資源的二分匹配	2026-11-30 08:11:05 +08:00	核驗回報	140578	0	4	outputs/ResidualSemanticSupportChoiceMatchingNative.lean:1
+382	路徑出現	依共享資源分解選項包	2026-11-30 11:44:40 +08:00	核驗回報	145531	0	4	outputs/ResidualChoiceBundleComponentsNative.lean:1
+405	路徑出現	重疊作用域的相容詞表	2026-11-30 17:59:17 +08:00	核驗回報	154455	0	4	outputs/ResidualScopeConsistencyNative.lean:1
+407	已核驗交接	重疊作用域的相容詞表 ↔ 仿射後果辨識、投影與消去	2026-11-30 18:48:30 +08:00	核驗回報	155456	1	5	ResidualScopeAffineSamplesNative.lean:run_exact; ResidualScopeAffineSamplesNative.lean:run_poly
+693	路徑出現	帶符號二元關係板與商化	2026-12-03 08:51:42 +08:00	#693–#695 合併回報	247748	0	5	outputs/ResidualChoiceFrontierMajorityValueSplitTerminalCutOptionFrontierLayerCutBinaryTrimRelPivotProjectedSignedQuotientNative.lean:1
+705	已核驗交接	帶符號二元關係板與商化 ↔ 仿射後果辨識、投影與消去	2026-12-03 10:39:21 +08:00	#704–#706 合併回報	250386	1	6	ResidualSignedAffineFeedback.lean:attemptCNF_sound; ResidualSignedAffineFeedbackNative.lean:attemptCNF_poly
+866	路徑出現	列欄配置的加權覆蓋定價	2026-12-04 15:48:39 +08:00	核驗回報	293413	0	6	outputs/ResidualProbeSharedSeedPairCoverRookComponentPriceNative.lean:1
+887	路徑出現	補圖塊與省略頂點的分解	2026-12-04 20:56:21 +08:00	核驗回報	301521	0	6	outputs/ResidualProbeSharedSeedPairCoverComplementJoin.lean:1
+887	已核驗交接	列欄配置的加權覆蓋定價 ↔ 補圖塊與省略頂點的分解	2026-12-04 20:56:21 +08:00	核驗回報	301521	1	7	ResidualProbeSharedSeedPairCoverComplementJoinNative.lean:solve_exact; ResidualProbeSharedSeedPairCoverComplementJoinNative.lean:solve_poly
+1000	路徑出現	三著色的共享色與局部色差	2026-12-06 01:47:08 +08:00	核驗回報	339936	0	7	outputs/ResidualColourPairPhaseComponentsNative.lean:1
+1004	已核驗交接	三著色的共享色與局部色差 ↔ 仿射後果辨識、投影與消去	2026-12-06 02:53:02 +08:00	核驗回報	341507	1	8	ResidualColourPairRigidAffineNative.lean:solve_cnf_exact; ResidualColourPairRigidAffineNative.lean:solve_cnf_poly
+1250	路徑出現	載體鏈與票券需求投影	2026-12-08 15:17:09 +08:00	核驗回報	435322	0	8	outputs/ResidualChainMatchingNative.lean:1
+1250	已核驗交接	載體鏈與票券需求投影 ↔ 跨列資源的二分匹配	2026-12-08 15:17:09 +08:00	核驗回報	435322	1	9	ResidualChainMatchingNative.lean:solve_exact; ResidualChainMatchingNative.lean:solve_poly
+1356	路徑出現	單調選擇器的分支壓縮	2026-12-09 16:15:34 +08:00	核驗回報	468563	0	9	outputs/ResidualMonotoneSelectorNative.lean:1
+1357	已核驗交接	單調選擇器的分支壓縮 ↔ 仿射後果辨識、投影與消去	2026-12-09 16:26:14 +08:00	核驗回報	468909	1	10	ResidualMonotoneSelectorSharedNative.lean:runCNF_exact; ResidualMonotoneSelectorSharedNative.lean:runCNF_poly
+1613	路徑出現	四選項的餘因子反饋	2026-12-11 23:02:08 +08:00	核驗回報	558896	0	10	outputs/ResidualFourChoiceCofactorFeedbackNative.lean:1
+1615	已核驗交接	四選項的餘因子反饋 ↔ 仿射後果辨識、投影與消去	2026-12-11 23:30:30 +08:00	核驗回報	559703	1	11	ResidualFourChoiceFeedbackAffineCacheNative.lean:solve_exact; ResidualFourChoiceFeedbackAffineCacheNative.lean:solve_poly
+1645	路徑出現	GF(2) 校驗向量的選項和	2026-12-12 05:47:26 +08:00	核驗回報	569383	0	11	outputs/ResidualLinearPacketSyndromeNative.lean:1
+1647	已核驗交接	依共享資源分解選項包 ↔ GF(2) 校驗向量的選項和	2026-12-12 06:16:21 +08:00	核驗回報	570439	1	12	AffineConditionalSyndromeCoordinateComponentsNative.lean:attemptCNF_sound; AffineConditionalSyndromeCoordinateComponentsNative.lean:attemptCNF_poly
+1653	已核驗交接	跨列資源的二分匹配 ↔ GF(2) 校驗向量的選項和	2026-12-12 07:30:30 +08:00	核驗回報	572698	1	13	AffineConditionalSyndromeUnitMatchingNative.lean:attemptCNF_sound; AffineConditionalSyndromeUnitMatchingNative.lean:attemptCNF_poly
+1674	已核驗交接	GF(2) 校驗向量的選項和 ↔ 仿射後果辨識、投影與消去	2026-12-12 11:27:56 +08:00	核驗回報	579982	1	14	outputs/ResidualLinearPacketSyndromeWedgeComponentReadout.lean:124; outputs/ResidualLinearPacketSyndromeWedgeComponentReadoutNative.lean:86
+1675	已核驗交接	GF(2) 校驗向量的選項和 ↔ 局部三文字縮短與二元求解	2026-12-12 11:39:27 +08:00	核驗回報	580350	1	15	outputs/ResidualLinearPacketSyndromeWedgeBinaryReadout.lean:34; outputs/ResidualLinearPacketSyndromeWedgeBinaryReadoutNative.lean:74
+1707	已核驗交接	局部三文字縮短與二元求解 ↔ 跨列資源的二分匹配	2026-12-12 18:49:45 +08:00	核驗回報	594674	0	15	outputs/ResidualWidePairCapacity.lean:68; outputs/ResidualWidePairCapacityNative.lean:98
+2052	已核驗交接	帶符號替換與見證回填 ↔ 帶符號二元關係板與商化	2026-12-15 23:27:43 +08:00	核驗回報	726226	1	16	outputs/ResidualIncidencePhaseIdentification.lean:49; outputs/ResidualIncidencePhaseIdentificationClosure.lean:157; outputs/ResidualIncidencePhaseIdentificationClosure.lean:159; outputs/ResidualIncidencePhaseIdentificationClosure.lean:180; outputs/ResidualIncidencePhaseIdentificationNative.lean:169

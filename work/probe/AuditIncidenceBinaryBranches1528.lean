@@ -1,0 +1,36 @@
+import ResidualIncidenceSaturatedBinaryBranchesNative
+import ResidualIncidenceSaturatedBinaryBranchesControls
+
+#print axioms CanonicalResidual.IncidenceSaturated.finish_from_frames
+#print axioms CanonicalResidual.IncidenceSaturated.frames_binary_of_width
+#print axioms CanonicalResidual.BinaryBankHull.Factoring.common_eq_hull
+#print axioms CanonicalResidual.BinaryBankHull.Factoring.common_dominates
+#print axioms CanonicalResidual.BinaryBankHull.Factoring.factoring_check
+#print axioms CanonicalResidual.BinaryBankHull.Factoring.factor_accepted
+#print axioms CanonicalResidual.BinaryBankHull.Factoring.factor_exact
+#print axioms CanonicalResidual.BinaryBankHull.Factoring.factor_poly
+#print axioms CanonicalResidual.BinaryBankHull.Factoring.pack_exact
+#print axioms CanonicalResidual.BinaryBankHull.Factoring.compile_four_exact
+#print axioms CanonicalResidual.BinaryBankHull.Factoring.compile_four_poly
+#print axioms CanonicalResidual.IncidenceSaturated.BinaryBranches.banks_binary
+#print axioms CanonicalResidual.IncidenceSaturated.BinaryBranches.banks_eval
+#print axioms CanonicalResidual.IncidenceSaturated.BinaryBranches.compile_exact
+#print axioms CanonicalResidual.IncidenceSaturated.BinaryBranches.compile_sat
+#print axioms CanonicalResidual.IncidenceSaturated.BinaryBranches.compile_width
+#print axioms CanonicalResidual.IncidenceSaturated.BinaryBranches.compile_removes
+#print axioms CanonicalResidual.IncidenceSaturated.BinaryBranches.banks_poly
+#print axioms CanonicalResidual.IncidenceSaturated.BinaryBranches.compile_poly
+#print axioms CanonicalResidual.IncidenceSaturated.BinaryBranches.reduce_pair
+#print axioms CanonicalResidual.IncidenceSaturated.BinaryBranches.reduce_sat
+#print axioms CanonicalResidual.IncidenceSaturated.BinaryBranches.reduce_width
+#print axioms CanonicalResidual.IncidenceSaturated.BinaryBranches.reduce_poly
+#print axioms CanonicalResidual.IncidenceSaturated.BinaryBranches.source_step_three
+#print axioms CanonicalResidual.IncidenceSaturated.BinaryBranches.source_step_poly
+#print axioms CanonicalResidual.IncidenceSaturated.BinaryBranches.Controls.old_gate_declines
+#print axioms CanonicalResidual.IncidenceSaturated.BinaryBranches.Controls.aligned_banks
+#print axioms CanonicalResidual.IncidenceSaturated.BinaryBranches.Controls.switched_banks
+#print axioms CanonicalResidual.IncidenceSaturated.BinaryBranches.Controls.aligned_compiles
+#print axioms CanonicalResidual.IncidenceSaturated.BinaryBranches.Controls.switched_factor_declines
+#print axioms CanonicalResidual.IncidenceSaturated.BinaryBranches.Controls.switched_projection_exact
+#print axioms CanonicalResidual.IncidenceSaturated.BinaryBranches.Controls.switched_projection_width
+#print axioms CanonicalResidual.IncidenceSaturated.BinaryBranches.Controls.switched_compile_declines

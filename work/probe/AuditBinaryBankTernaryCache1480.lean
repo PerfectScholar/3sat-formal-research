@@ -1,0 +1,35 @@
+import ResidualBinaryBankTernaryCacheControls
+
+#print axioms CanonicalResidual.BinaryBankHull.LearnedFrame.TernaryPairs.without_size
+#print axioms CanonicalResidual.BinaryBankHull.LearnedFrame.TernaryPairs.without_names
+#print axioms CanonicalResidual.BinaryBankHull.LearnedFrame.TernaryPairs.without_avoids
+#print axioms CanonicalResidual.BinaryBankHull.LearnedFrame.TernaryPairs.pair_entails_short
+#print axioms CanonicalResidual.BinaryBankHull.LearnedFrame.TernaryPairs.evidence_exact
+#print axioms CanonicalResidual.BinaryBankHull.LearnedFrame.TernaryPairs.exterior_exact
+#print axioms CanonicalResidual.BinaryBankHull.LearnedFrame.TernaryPairs.catalogue_count
+#print axioms CanonicalResidual.BinaryBankHull.LearnedFrame.TernaryPairs.exterior_count
+#print axioms CanonicalResidual.BinaryBankHull.LearnedFrame.TernaryPairs.exterior_subframe
+#print axioms CanonicalResidual.BinaryBankHull.LearnedFrame.TernaryPairs.subframe_covers
+#print axioms CanonicalResidual.BinaryBankHull.LearnedFrame.TernaryPairs.exterior_eval
+#print axioms CanonicalResidual.BinaryBankHull.LearnedFrame.TernaryPairs.banksWith_size
+#print axioms CanonicalResidual.BinaryBankHull.LearnedFrame.TernaryPairs.banksWith_width
+#print axioms CanonicalResidual.BinaryBankHull.LearnedFrame.TernaryPairs.banksWith_equiv
+#print axioms CanonicalResidual.BinaryBankHull.LearnedFrame.TernaryPairs.check_same
+#print axioms CanonicalResidual.BinaryBankHull.LearnedFrame.TernaryPairs.finishBinary_same
+#print axioms CanonicalResidual.BinaryBankHull.LearnedFrame.TernaryPairs.decideWith_same
+#print axioms CanonicalResidual.BinaryBankHull.LearnedFrame.TernaryPairs.scanWith_same
+#print axioms CanonicalResidual.BinaryBankHull.LearnedFrame.TernaryPairs.sharedSolve_same
+#print axioms CanonicalResidual.BinaryBankHull.LearnedFrame.TernaryPairs.rowEvidence_poly
+#print axioms CanonicalResidual.BinaryBankHull.LearnedFrame.TernaryPairs.catalogue_poly
+#print axioms CanonicalResidual.BinaryBankHull.LearnedFrame.TernaryPairs.exterior_poly
+#print axioms CanonicalResidual.BinaryBankHull.LearnedFrame.TernaryPairs.banksWith_poly
+#print axioms CanonicalResidual.BinaryBankHull.LearnedFrame.TernaryPairs.decideWith_poly
+#print axioms CanonicalResidual.BinaryBankHull.LearnedFrame.TernaryPairs.scanWith_poly
+#print axioms CanonicalResidual.BinaryBankHull.LearnedFrame.TernaryPairs.sharedSolve_poly
+#print axioms CanonicalResidual.BinaryBankHull.LearnedFrame.TernaryPairs.Controls.cached_guards
+#print axioms CanonicalResidual.BinaryBankHull.LearnedFrame.TernaryPairs.Controls.pivot_witness_required
+#print axioms CanonicalResidual.BinaryBankHull.LearnedFrame.TernaryPairs.Controls.cached_answers
+#print axioms CanonicalResidual.BinaryBankHull.LearnedFrame.TernaryPairs.Controls.shared_scan_finds
+#print axioms CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Matching.Hardness.Bounded.ComponentDeficit.SignedQuotient.probeSharedFrame_same
+#print axioms CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Matching.Hardness.Bounded.ComponentDeficit.SignedQuotient.probeSharedFrame_exact
+#print axioms CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Matching.Hardness.Bounded.ComponentDeficit.SignedQuotient.probeSharedFrame_poly

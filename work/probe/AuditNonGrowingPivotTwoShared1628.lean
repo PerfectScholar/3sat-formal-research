@@ -1,0 +1,28 @@
+import ResidualNonGrowingPivotTwoSharedLower
+import ReplayNonGrowingPivotTwoShared1628
+
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.TwoShared.bank_count
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.TwoShared.equality_count
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.TwoShared.side_count
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.TwoShared.summary_exact
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.TwoShared.apply_exact
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.TwoShared.orders_count
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.TwoShared.pick_spec
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.TwoShared.picked_exact
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.TwoShared.picked_decreases
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.TwoShared.step_sat
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.TwoShared.pick_poly
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.TwoShared.applyChoice_poly
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.TwoShared.step_poly
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.TwoShared.prepare_sat
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.TwoShared.prepare_poly
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.TwoShared.Lower.middle_on_agreement
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.TwoShared.Lower.length_lower
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.TwoShared.Lower.equality_length_lower
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.TwoShared.Replay.earlier_rules_decline
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.TwoShared.Replay.both_hidden
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.TwoShared.Replay.one_hidden
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.TwoShared.Replay.both_exposed
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.TwoShared.Replay.one_hidden_needs_side
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.TwoShared.Replay.renamed_reversed_finds_both
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.TwoShared.Replay.signed_root_mirrors

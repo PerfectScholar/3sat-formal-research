@@ -1,0 +1,9 @@
+import ReplayFourChoiceRecoding1603
+
+open CanonicalResidual.LocalClauseRepair.IndependentPhaseCover.Recoding
+open CanonicalResidual.LocalClauseRepair.IndependentPhaseCover.Recoding.Tests
+
+#eval (admitsRecoding sameTriangle,admitsRecoding incompatiblePins,admitsRecoding twistedTriangle)
+
+#eval (solveRecoded sameTriangle,solveRecoded incompatiblePins,solveRecoded twistedTriangle)
+

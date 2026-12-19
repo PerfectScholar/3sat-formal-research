@@ -1,0 +1,4 @@
+component	n	paths
+1	14	autarky,binary,probe,affine,resolution,tables,signed_board,colour,selectors,cofactor,matching,tickets,bundle_components,syndrome
+2	2	signed_alias,bucket
+3	2	rook_price,complement

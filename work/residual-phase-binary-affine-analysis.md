@@ -1,0 +1,11 @@
+# Milestone 290 — Share the binary context across parity recovery
+
+Let (B) be the original clauses of width at most two and let (s) be the number of signed literals available from the input names. Precompute the entailed clauses of width zero, one or two, using at most (1+s+s^2) binary implication tests. `summary_blocks_iff` proves that the resulting table detects exactly when any finite set of pins over the available names cannot extend to a model of (B). A failed extension already fails a check on at most two pins by majority closure of binary CNF; the empty check covers an inconsistent (B).
+
+For a source row (p) and candidate row (r), testing (B\land p\models r) reduces to table lookups for the pins falsifying (r), with one literal of (p) asserted at a time. `facts_exact` characterizes all recovered short clauses with this one-source condition. `strengthen_exact` proves equality of models. `facts_shared_poly` constructs the binary table once and passes it to the filter over short candidates. `refute_poly` charges the table construction, all candidates and source tests, affine extraction and elimination, and the fallback to #289 on the binary input encoding.
+
+The family extends the split row from #289 with an arbitrary list of binary implications leading to its final ternary row. `restores_after_any_length` recovers the missing clause for every chain length, and `rejects_after_any_length` uses it to expose the inconsistent K3,3 parity equations. For two intervening implications, `one_round_misses` verifies that #289's one-round affine stage fails. A signed substitution maps the three auxiliary names to the complement of the same original name and carries the width-four reasoning into the #288 invariant. `strict_fixture` compares the actual #289 and #290 entry points on that input.
+
+The exactness condition concerns the binary context together with one input row. A consequence that needs several ternary rows may have no such certificate. Completeness and fixed polynomial worst-case bit time for arbitrary 3-SAT remain to be proved.
+
+Replay, in order, with `pwsh -NoProfile -File work/check-research-lean.ps1 -Source` and each of `outputs/ResidualPhaseBinaryAffine.lean`, `outputs/ResidualPhaseBinaryAffineNative.lean`, `outputs/ResidualPhaseBinaryAffineFixture.lean`, and `outputs/ResidualPhaseBinaryAffineWidth.lean`.

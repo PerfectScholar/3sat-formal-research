@@ -1,0 +1,19 @@
+import ResidualWidePairReificationUnitIndexNative
+import ResidualWidePairReificationUnitIndexReplay
+
+#print axioms CanonicalResidual.WidePairSupport.Reification.Conditioning.UnitIndex.pairTests_exact
+#print axioms CanonicalResidual.WidePairSupport.Reification.Conditioning.UnitIndex.pairTests_bound
+#print axioms CanonicalResidual.WidePairSupport.Reification.Conditioning.UnitIndex.singleton_restriction
+#print axioms CanonicalResidual.WidePairSupport.Reification.Conditioning.UnitIndex.singleton_ban_units
+#print axioms CanonicalResidual.WidePairSupport.Reification.Conditioning.UnitIndex.scan_exact
+#print axioms CanonicalResidual.WidePairSupport.Reification.Conditioning.UnitIndex.sourceUnits_exact
+#print axioms CanonicalResidual.WidePairSupport.Reification.Conditioning.UnitIndex.replay_exact
+#print axioms CanonicalResidual.WidePairSupport.Reification.Conditioning.UnitIndex.inspectWith_exact
+#print axioms CanonicalResidual.WidePairSupport.Reification.Conditioning.UnitIndex.inspectBatch_exact
+#print axioms CanonicalResidual.WidePairSupport.Reification.Conditioning.UnitIndex.scan_poly
+#print axioms CanonicalResidual.WidePairSupport.Reification.Conditioning.UnitIndex.cache_poly
+#print axioms CanonicalResidual.WidePairSupport.Reification.Conditioning.UnitIndex.replay_poly
+#print axioms CanonicalResidual.WidePairSupport.Reification.Conditioning.UnitIndex.inspectWith_poly
+#print axioms CanonicalResidual.WidePairSupport.Reification.Conditioning.UnitIndex.inspectBatch_poly
+#print axioms CanonicalResidual.WidePairSupport.Reification.Conditioning.UnitIndex.Replay.last_pin_cannot_override
+#print axioms CanonicalResidual.WidePairSupport.Reification.Conditioning.UnitIndex.Replay.repeated_pins_preserve_packet

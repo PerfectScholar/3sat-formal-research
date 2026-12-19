@@ -1,0 +1,36 @@
+import ReplaySyndromeMatchingAbsorb1655
+
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.MatchingAbsorb.max_extends
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.MatchingAbsorb.covers_congr
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.MatchingAbsorb.erase_matching
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.MatchingAbsorb.forced_iff_gap
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.MatchingAbsorb.matrix_graph
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.MatchingAbsorb.graph_erase
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.MatchingAbsorb.maximum_correct
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.MatchingAbsorb.rank_correct
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.MatchingAbsorb.mem_absorbed
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.MatchingAbsorb.covers_erase_iff_forced
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.MatchingAbsorb.covers_iff_owners
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.MatchingAbsorb.paint_read
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.MatchingAbsorb.paint_absorbed_cover
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.MatchingAbsorb.ordinary_absorbs
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.MatchingAbsorb.choices_paint
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.MatchingAbsorb.prepare_exact
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.MatchingAbsorb.rank_poly
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.MatchingAbsorb.absorbed_poly
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.MatchingAbsorb.paint_poly
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.MatchingAbsorb.paintBlocks_poly
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.MatchingAbsorb.prepare_poly
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.MatchingAbsorb.attempt_sound
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.MatchingAbsorb.attempt_poly
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.MatchingAbsorb.solve_sound
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.MatchingAbsorb.solve_retains
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.MatchingAbsorb.solve_poly
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.MatchingAbsorb.Replay.rank_replay
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.MatchingAbsorb.Replay.projections
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.MatchingAbsorb.Replay.basis_replay
+#print axioms CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Representatives.Syndrome.Closure.AbsorbedSplit.attempt_poly
+#print axioms CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Representatives.Syndrome.Closure.AbsorbedSplit.attemptCNF_sound
+#print axioms CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Representatives.Syndrome.Closure.AbsorbedSplit.attemptCNF_retains
+#print axioms CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Representatives.Syndrome.Closure.AbsorbedSplit.attemptCNF_poly
+#print axioms CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Representatives.Syndrome.Closure.AbsorbedSplit.P_eq_NP_if_total

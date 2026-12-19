@@ -1,0 +1,20 @@
+import ResidualAffinePositiveWitnessDefectsControls
+
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.PositiveDefects.bounded_defects
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.PositiveDefects.check_exact
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.PositiveDefects.solve_exact
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.PositiveDefects.solve_total
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.PositiveDefects.candidates_count
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.PositiveDefects.prepare_exact
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.PositiveDefects.run_exact
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.PositiveDefects.run_total
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.PositiveDefects.check_poly
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.PositiveDefects.solve_poly
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.PositiveDefects.prepare_poly
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.PositiveDefects.run_poly
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.PositiveDefects.pairedMenu_exact
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.PositiveDefects.source_context_exact
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.PositiveDefects.many_menus_controls
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.PositiveDefects.separate_witnesses_do_not_glue
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.PositiveDefects.source_context_controls
+

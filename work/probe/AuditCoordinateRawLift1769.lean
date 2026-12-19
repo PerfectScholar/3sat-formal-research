@@ -1,0 +1,32 @@
+import ReplayCoordinateRawLift1769
+
+#print axioms CanonicalResidual.ModThreeDense.CoordinateMasks.RawLift.raw_width
+#print axioms CanonicalResidual.ModThreeDense.CoordinateMasks.RawLift.raw_trace_cons
+#print axioms CanonicalResidual.ModThreeDense.CoordinateMasks.RawLift.normal_free
+#print axioms CanonicalResidual.ModThreeDense.CoordinateMasks.RawLift.prepares
+#print axioms CanonicalResidual.ModThreeDense.CoordinateMasks.RawLift.input_feasible
+#print axioms CanonicalResidual.ModThreeDense.CoordinateMasks.RawLift.input_prepares
+#print axioms CanonicalResidual.ModThreeDense.CoordinateMasks.RawLift.normalize_exact
+#print axioms CanonicalResidual.ModThreeDense.CoordinateMasks.RawLift.value_pad
+#print axioms CanonicalResidual.ModThreeDense.CoordinateMasks.RawLift.boolean_input_exact
+#print axioms CanonicalResidual.ModThreeDense.CoordinateMasks.RawLift.rawRow_poly
+#print axioms CanonicalResidual.ModThreeDense.CoordinateMasks.RawLift.rawRows_poly
+#print axioms CanonicalResidual.ModThreeDense.CoordinateMasks.RawLift.input_poly
+#print axioms CanonicalResidual.ModThreeDense.CoordinateMasks.RawLift.prepare_lift_poly
+#print axioms CanonicalResidual.ModThreeDense.CoordinateMasks.RawLift.normalize_poly
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.Relative.DemandRelabel.compatible_transport
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.Relative.DemandRelabel.exclusive_transport
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.Relative.DemandRelabel.check_transport
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.Relative.DemandRelabel.support_step_transport
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.Relative.DemandRelabel.plan_transport_some
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.Relative.DemandRelabel.select_none_transport
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.Relative.DemandRelabel.terminal_none_iff
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.Relative.DemandRelabel.terminal_none_transport
+#print axioms CanonicalResidual.ModThreeDense.CoordinateMasks.RawLift.Replay.prepares_fixture
+#print axioms CanonicalResidual.ModThreeDense.CoordinateMasks.RawLift.Replay.distinct_compiles
+#print axioms CanonicalResidual.ModThreeDense.CoordinateMasks.RawLift.Replay.repeated_compiles
+#print axioms CanonicalResidual.ModThreeDense.CoordinateMasks.RawLift.Replay.distinct_stays_fixed
+#print axioms CanonicalResidual.ModThreeDense.CoordinateMasks.RawLift.Replay.repeated_loses_option
+#print axioms CanonicalResidual.ModThreeDense.CoordinateMasks.RawLift.Replay.distinct_prepass_unresolved
+#print axioms CanonicalResidual.ModThreeDense.CoordinateMasks.RawLift.Replay.distinct_source_sat
+#print axioms CanonicalResidual.ModThreeDense.CoordinateMasks.RawLift.Replay.actual_dispatch

@@ -1,0 +1,17 @@
+import ResidualImplicationSyndromeSharedNative
+import ResidualImplicationSyndromeSharedReplay
+
+#print axioms CanonicalResidual.ImplicationSyndrome.independent_generators
+#print axioms CanonicalResidual.ImplicationSyndrome.few_generators_in
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.pick_sound
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.pick_exact
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.solveRaw_domain
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.solveRaw_exact
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.solveRank_agrees
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.solveRank_exact
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.decideCNF_exact
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.prepare_poly
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.pick_poly
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.solveRaw_poly
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.solveRank_poly
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.decideCNF_poly

@@ -1,0 +1,19 @@
+import ResidualWidePairOneRowAbsorptionReplay
+import ResidualWidePairOneRowAbsorptionVerdict
+
+#print axioms CanonicalResidual.WidePairSupport.OneRowAbsorption.seed_model_iff
+#print axioms CanonicalResidual.WidePairSupport.OneRowAbsorption.fixed_subset_close
+#print axioms CanonicalResidual.WidePairSupport.OneRowAbsorption.ready_append_iff
+#print axioms CanonicalResidual.WidePairSupport.OneRowAbsorption.inspect_append
+#print axioms CanonicalResidual.WidePairSupport.OneRowAbsorption.inspect_append_all
+#print axioms CanonicalResidual.WidePairSupport.OneRowAbsorption.inspect_dominated_gate
+#print axioms CanonicalResidual.WidePairSupport.OneRowAbsorption.Replay.original_pair
+#print axioms CanonicalResidual.WidePairSupport.OneRowAbsorption.Replay.joint_entails
+#print axioms CanonicalResidual.WidePairSupport.OneRowAbsorption.Replay.no_single_row
+#print axioms CanonicalResidual.WidePairSupport.OneRowAbsorption.Replay.marked_pair_removed
+#print axioms CanonicalResidual.WidePairSupport.OneRowAbsorption.Verdict.width_three
+#print axioms CanonicalResidual.WidePairSupport.OneRowAbsorption.Verdict.two_row_consequence
+#print axioms CanonicalResidual.WidePairSupport.OneRowAbsorption.Verdict.existing_learner_finds
+#print axioms CanonicalResidual.WidePairSupport.OneRowAbsorption.Verdict.preserves_models
+#print axioms CanonicalResidual.WidePairSupport.OneRowAbsorption.Verdict.no_single_row
+#print axioms CanonicalResidual.WidePairSupport.OneRowAbsorption.Verdict.unsat

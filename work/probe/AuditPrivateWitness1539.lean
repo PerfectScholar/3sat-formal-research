@@ -1,0 +1,41 @@
+import ResidualSemanticSupportPrivateWitnessControls
+import ResidualThreeAnchorCubePrivateWitness
+import ResidualSemanticSupportPrivateWitnessRelation
+
+#print axioms CanonicalResidual.SemanticSupport.PrivateWitness.trim_sat
+#print axioms CanonicalResidual.SemanticSupport.PrivateWitness.trim_names
+#print axioms CanonicalResidual.SemanticSupport.PrivateWitness.trim_count
+#print axioms CanonicalResidual.SemanticSupport.PrivateWitness.pays_neutral
+#print axioms CanonicalResidual.SemanticSupport.PrivateWitness.pays_subregion
+#print axioms CanonicalResidual.SemanticSupport.PrivateWitness.mem_grow
+#print axioms CanonicalResidual.SemanticSupport.PrivateWitness.flood_bounds
+#print axioms CanonicalResidual.SemanticSupport.PrivateWitness.layout_exact
+#print axioms CanonicalResidual.SemanticSupport.PrivateWitness.passes_exact
+#print axioms CanonicalResidual.SemanticSupport.PrivateWitness.prepare_exact
+#print axioms CanonicalResidual.SemanticSupport.PrivateWitness.prepare_sat
+#print axioms CanonicalResidual.SemanticSupport.PrivateWitness.prepare_sublist
+#print axioms CanonicalResidual.SemanticSupport.PrivateWitness.removed_contains
+#print axioms CanonicalResidual.SemanticSupport.PrivateWitness.grow_poly
+#print axioms CanonicalResidual.SemanticSupport.PrivateWitness.flood_poly
+#print axioms CanonicalResidual.SemanticSupport.PrivateWitness.trim_poly
+#print axioms CanonicalResidual.SemanticSupport.PrivateWitness.layout_poly
+#print axioms CanonicalResidual.SemanticSupport.PrivateWitness.passes_poly
+#print axioms CanonicalResidual.SemanticSupport.PrivateWitness.regions_poly
+#print axioms CanonicalResidual.SemanticSupport.PrivateWitness.prepare_poly
+#print axioms CanonicalResidual.SemanticSupport.PrivateWitness.attempt_exact
+#print axioms CanonicalResidual.SemanticSupport.PrivateWitness.attempt_poly
+#print axioms CanonicalResidual.SemanticSupport.PrivateWitness.proposal_bound
+#print axioms CanonicalResidual.SemanticSupport.PrivateWitness.Controls.need_three_contacts
+#print axioms CanonicalResidual.SemanticSupport.PrivateWitness.Controls.sign_changes_private_pay
+#print axioms CanonicalResidual.SemanticSupport.PrivateWitness.Controls.renamed_and_reordered
+#print axioms CanonicalResidual.SemanticSupport.PrivateWitness.Controls.neutral_can_require_the_contact
+#print axioms CanonicalResidual.SemanticSupport.PrivateWitness.Controls.actual_entry
+#print axioms CanonicalResidual.ThreeAnchorCube.closed_transport
+#print axioms CanonicalResidual.ThreeAnchorCube.pays_transport
+#print axioms CanonicalResidual.ThreeAnchorCube.every_private_removed
+#print axioms CanonicalResidual.ThreeAnchorCube.recovers_renamed_core
+#print axioms CanonicalResidual.SemanticSupport.PrivateWitness.pays_common
+#print axioms CanonicalResidual.SemanticSupport.PrivateWitness.common_pays
+#print axioms CanonicalResidual.SemanticSupport.PrivateWitness.common_iff_paid
+#print axioms CanonicalResidual.ThreeAnchorCube.recovers_ordered_core
+#print axioms CanonicalResidual.ThreeAnchorCube.recovers_all_attached_rows

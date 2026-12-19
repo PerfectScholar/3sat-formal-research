@@ -1,0 +1,41 @@
+import ResidualTwoWideBinaryClosureNative
+import ResidualTwoWideBinaryClosureBarrier
+import ResidualTwoWideBinaryClosureReplay
+
+#print axioms CanonicalResidual.TwoWideBinaryClosure.catalog_size
+#print axioms CanonicalResidual.TwoWideBinaryClosure.step_sublist
+#print axioms CanonicalResidual.TwoWideBinaryClosure.step_keeps
+#print axioms CanonicalResidual.TwoWideBinaryClosure.binary_frame
+#print axioms CanonicalResidual.TwoWideBinaryClosure.step_model
+#print axioms CanonicalResidual.TwoWideBinaryClosure.atRound_eval
+#print axioms CanonicalResidual.TwoWideBinaryClosure.atRound_fixed
+#print axioms CanonicalResidual.TwoWideBinaryClosure.tick_spec
+#print axioms CanonicalResidual.TwoWideBinaryClosure.close_eq
+#print axioms CanonicalResidual.TwoWideBinaryClosure.close_fixed
+#print axioms CanonicalResidual.TwoWideBinaryClosure.close_sublist
+#print axioms CanonicalResidual.TwoWideBinaryClosure.close_locallyClosed
+#print axioms CanonicalResidual.TwoWideBinaryClosure.close_least_frame
+#print axioms CanonicalResidual.TwoWideBinaryClosure.closedFormula_eval
+#print axioms CanonicalResidual.TwoWideBinaryClosure.closedFormula_exact
+#print axioms CanonicalResidual.TwoWideBinaryClosure.certify_exact
+#print axioms CanonicalResidual.TwoWideBinaryClosure.tryClosed_exact
+#print axioms CanonicalResidual.TwoWideBinaryClosure.decideCNF_exact
+#print axioms CanonicalResidual.TwoWideBinaryClosure.decideCNF_retains
+#print axioms CanonicalResidual.TwoWideBinaryClosure.prepare_poly
+#print axioms CanonicalResidual.TwoWideBinaryClosure.step_poly
+#print axioms CanonicalResidual.TwoWideBinaryClosure.tick_poly
+#print axioms CanonicalResidual.TwoWideBinaryClosure.close_poly
+#print axioms CanonicalResidual.TwoWideBinaryClosure.closedFormula_poly
+#print axioms CanonicalResidual.TwoWideBinaryClosure.certify_poly
+#print axioms CanonicalResidual.TwoWideBinaryClosure.finish_poly
+#print axioms CanonicalResidual.TwoWideBinaryClosure.tryClosed_poly
+#print axioms CanonicalResidual.TwoWideBinaryClosure.decideCNF_poly
+#print axioms CanonicalResidual.TwoWideBinaryClosure.initial_step
+#print axioms CanonicalResidual.TwoWideBinaryClosure.linear_close_empty
+#print axioms CanonicalResidual.TwoWideBinaryClosure.linear_closedFormula
+#print axioms CanonicalResidual.TwoWideBinaryClosure.P_eq_NP_if_fixed_backend_total
+#print axioms CanonicalResidual.TwoWideBinaryClosure.Replay.stripped_units
+#print axioms CanonicalResidual.TwoWideBinaryClosure.Replay.stripped_frame_unsat
+#print axioms CanonicalResidual.TwoWideBinaryClosure.Replay.stripped_decision
+#print axioms CanonicalResidual.TwoWideBinaryClosure.Replay.negative_case_unsat
+#print axioms CanonicalResidual.TwoWideBinaryClosure.Replay.positive_case_sat

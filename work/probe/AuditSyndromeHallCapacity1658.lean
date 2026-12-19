@@ -1,0 +1,17 @@
+import ReplaySyndromeHallCapacity1658
+
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.HallCapacity.two_slots_exclude_full
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.HallCapacity.two_slots_cover
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.HallCapacity.slots_exact
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.HallCapacity.encode_exact
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.HallCapacity.slots_regular
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.HallCapacity.encode_shape
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.HallCapacity.prepared_exact
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.HallCapacity.encode_poly
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.HallCapacity.prepared_poly
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.HallCapacity.prepared_shape
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.HallCapacity.hall_hard
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.HallCapacity.P_eq_NP_of_decider_on_prepared
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.HallCapacity.Replay.opposite_answers
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.HallCapacity.Replay.local_pairs_agree
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.HallCapacity.Replay.pair_entry_declines

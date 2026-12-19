@@ -1,0 +1,17 @@
+# Shared clause coordinates for the coupled certificate
+
+Milestone #263 asks whether the kernel can replay a rooted certificate prefix over a single, semantically anchored clause database. The previous replay used short local bit masks and a separate check that restored each mask to the corresponding global clause. For this prefix the verifier instead uses the original signed literal numbers in the target, unit-parent, and conflict clauses. Input IDs select rows from the archive identified with `coupledChecker 5` in #262. Derived IDs select a row from a shared balanced lookup tree. Every step checks that each reference precedes the target. Its unit check traverses the actual parent clause, confirms that each literal is blocked or is the supplied pivot, then blocks the opposite literal. Its final check confirms that every literal of the conflict clause is blocked. `TrieRup.sound` and `TrieRup.checkPacked_advances` prove that a successful check establishes the target from its earlier parents.
+
+The Python generator walks backward from the first empty clause using the ordered RUP references. It found 234,726 derived clauses and 8,559 input rows. It preserved the order of these derived clauses and checked the first 2,048, with original addition IDs ranging from 15,932 to 22,901 and 9,533 hints. `CoupledRootedTrie.first_rows_from_source` proves all these clauses from the coupled checker input alone. The Lean kernel reported only `propext`, `Classical.choice`, and `Quot.sound`. The generator's dependency walk determines the selected rows and their order. Soundness of the selected prefix follows from the Lean verification of each selected target and parent, regardless of how the selection was found.
+
+The binary trie walks one branch per bit of the literal number and shares prefixes. A blocked-literal query or insertion takes a number of trie steps linear in the encoding length of that literal. Each hint still scans its parent clause. Row lookup still costs a walk in the archive's frame list and its selected frame, or a logarithmic-depth walk in the balanced derived-row tree. Packet decoding also incurs work. The generator packed up to 32 references per packet using 18 bits for the row index and 13 for the signed literal. These field widths cover this certificate. It emitted 464,185 bytes of Lean source for the prefix. Extraction including the root walk took 12.46 s. Compilation of the shared database took 23.98 s and the final assembly took 12.94 s. The previous raw 1,024-addition sample used 19,530 hints and its separate alignment took 439.61 s. Since the samples have different hint counts and selections, the timings establish no like-for-like speedup factor. The shared representation avoids the separate restoration and alignment pass for every part.
+
+To replay with the #262 archive artifacts present, run these from the workspace root:
+
+```powershell
+pwsh -NoProfile -File work/check-research-lean.ps1 -Source outputs/ResidualTrieRup.lean
+pwsh -NoProfile -File work/check-research-lean.ps1 -Source outputs/ResidualTrieRupChunks.lean
+python -B work/monotone-four-certificate/check_rooted_trie_rup.py outputs/CoupledRootedTrie --length 2048 --part-size 128 --chunk-size 16 --jobs 4
+```
+
+The remaining rooted additions and final empty clause still require a kernel check tied to the source. This prefix concerns one finite synthesis instance. The uniform decision algorithm and fixed polynomial worst-case bit-time bound for arbitrary 3-SAT remain open.

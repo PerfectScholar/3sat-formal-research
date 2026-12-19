@@ -1,0 +1,32 @@
+import ResidualWidePairIndexedClosureNative
+import ResidualWidePairIndexedClosureBudget
+import ResidualWidePairIndexedClosureReplay
+
+#print axioms CanonicalResidual.WidePairSupport.IndexedProbing.Closure.firstPrefix_isPrefix
+#print axioms CanonicalResidual.WidePairSupport.IndexedProbing.Closure.firstPrefix_all
+#print axioms CanonicalResidual.WidePairSupport.IndexedProbing.Closure.firstPrefix_model
+#print axioms CanonicalResidual.WidePairSupport.IndexedProbing.Closure.fold_keep
+#print axioms CanonicalResidual.WidePairSupport.IndexedProbing.Closure.scan_prefix
+#print axioms CanonicalResidual.WidePairSupport.IndexedProbing.Closure.scan_exact
+#print axioms CanonicalResidual.WidePairSupport.IndexedProbing.Closure.scan_keeps_verdict
+#print axioms CanonicalResidual.WidePairSupport.IndexedProbing.Closure.contraction_exact
+#print axioms CanonicalResidual.WidePairSupport.IndexedProbing.Closure.contraction_shrinks
+#print axioms CanonicalResidual.WidePairSupport.IndexedProbing.Closure.round_cases
+#print axioms CanonicalResidual.WidePairSupport.IndexedProbing.Closure.round_residual_exact
+#print axioms CanonicalResidual.WidePairSupport.IndexedProbing.Closure.round_verdict_exact
+#print axioms CanonicalResidual.WidePairSupport.IndexedProbing.Closure.round_shrinks
+#print axioms CanonicalResidual.WidePairSupport.IndexedProbing.Closure.run_exact
+#print axioms CanonicalResidual.WidePairSupport.IndexedProbing.Closure.run_rank
+#print axioms CanonicalResidual.WidePairSupport.IndexedProbing.Closure.finish_stops
+#print axioms CanonicalResidual.WidePairSupport.IndexedProbing.Closure.decideCNF_exact
+#print axioms CanonicalResidual.WidePairSupport.IndexedProbing.Closure.decideCNF_retains
+#print axioms CanonicalResidual.WidePairSupport.IndexedProbing.Closure.scan_poly
+#print axioms CanonicalResidual.WidePairSupport.IndexedProbing.Closure.afterScan_poly
+#print axioms CanonicalResidual.WidePairSupport.IndexedProbing.Closure.round_poly
+#print axioms CanonicalResidual.WidePairSupport.IndexedProbing.Closure.tick_poly
+#print axioms CanonicalResidual.WidePairSupport.IndexedProbing.Closure.finish_poly
+#print axioms CanonicalResidual.WidePairSupport.IndexedProbing.Closure.decideCNF_poly
+#print axioms CanonicalResidual.WidePairSupport.IndexedProbing.Closure.scan_probes_bound
+#print axioms CanonicalResidual.WidePairSupport.IndexedProbing.Closure.step_probe_budget
+#print axioms CanonicalResidual.WidePairSupport.IndexedProbing.Closure.totalProbes_bound
+#print axioms CanonicalResidual.WidePairSupport.IndexedProbing.Closure.raw_probes_bound

@@ -1,0 +1,27 @@
+import ReplayWidePairUnitDenial1725
+
+#print axioms CanonicalResidual.WidePairSupport.Capacity.SeparatedMenus.QuietBlocks.UnitDenial.central_frame_shape
+#print axioms CanonicalResidual.WidePairSupport.Capacity.SeparatedMenus.QuietBlocks.UnitDenial.central_frame_menus
+#print axioms CanonicalResidual.WidePairSupport.Capacity.SeparatedMenus.QuietBlocks.UnitDenial.sourceUnit_iff
+#print axioms CanonicalResidual.WidePairSupport.Capacity.SeparatedMenus.QuietBlocks.UnitDenial.unitPrep_single
+#print axioms CanonicalResidual.WidePairSupport.Capacity.SeparatedMenus.QuietBlocks.UnitDenial.restrict_unit_no_empty
+#print axioms CanonicalResidual.WidePairSupport.Capacity.SeparatedMenus.QuietBlocks.UnitDenial.unit_picks_center
+#print axioms CanonicalResidual.WidePairSupport.Capacity.SeparatedMenus.QuietBlocks.UnitDenial.prepared_residual_shape
+#print axioms CanonicalResidual.WidePairSupport.Capacity.SeparatedMenus.QuietBlocks.UnitDenial.inspect_prepared_declines
+#print axioms CanonicalResidual.WidePairSupport.Capacity.SeparatedMenus.QuietBlocks.UnitDenial.eligible_exact
+#print axioms CanonicalResidual.WidePairSupport.Capacity.SeparatedMenus.QuietBlocks.UnitDenial.prepare_exact
+#print axioms CanonicalResidual.WidePairSupport.Capacity.SeparatedMenus.QuietBlocks.UnitDenial.retains_old_decline
+#print axioms CanonicalResidual.WidePairSupport.Capacity.SeparatedMenus.QuietBlocks.UnitDenial.declineCheck_sound
+#print axioms CanonicalResidual.WidePairSupport.Capacity.SeparatedMenus.QuietBlocks.UnitDenial.declineCheck_not_fresh
+#print axioms CanonicalResidual.WidePairSupport.Capacity.SeparatedMenus.QuietBlocks.UnitDenial.inspectDenial_exact
+#print axioms CanonicalResidual.WidePairSupport.Capacity.SeparatedMenus.QuietBlocks.UnitDenial.prepare_poly
+#print axioms CanonicalResidual.WidePairSupport.Capacity.SeparatedMenus.QuietBlocks.UnitDenial.declineCheck_poly
+#print axioms CanonicalResidual.WidePairSupport.Capacity.SeparatedMenus.QuietBlocks.UnitDenial.inspectDenial_poly
+#print axioms CanonicalResidual.WidePairSupport.Capacity.SeparatedMenus.QuietBlocks.UnitDenial.Replay.across_still_skips
+#print axioms CanonicalResidual.WidePairSupport.Capacity.SeparatedMenus.QuietBlocks.UnitDenial.Replay.within_duplicate_units
+#print axioms CanonicalResidual.WidePairSupport.Capacity.SeparatedMenus.QuietBlocks.UnitDenial.Replay.within_one_binary
+#print axioms CanonicalResidual.WidePairSupport.Capacity.SeparatedMenus.QuietBlocks.UnitDenial.Replay.within_newly_skips
+#print axioms CanonicalResidual.WidePairSupport.Capacity.SeparatedMenus.QuietBlocks.UnitDenial.Replay.within_abstains
+#print axioms CanonicalResidual.WidePairSupport.Capacity.SeparatedMenus.QuietBlocks.UnitDenial.Replay.cyclic_frame_overlaps
+#print axioms CanonicalResidual.WidePairSupport.Capacity.SeparatedMenus.QuietBlocks.UnitDenial.Replay.cyclic_does_not_skip
+

@@ -1,0 +1,30 @@
+import ResidualWidePairCapacityBareScan
+import ResidualWidePairBareSingleton
+
+#print axioms CanonicalResidual.WidePairSupport.Capacity.SeparatedMenus.relaxation_passes
+#print axioms CanonicalResidual.WidePairSupport.Capacity.SeparatedMenus.menus_nodup
+#print axioms CanonicalResidual.WidePairSupport.Capacity.SeparatedMenus.seed_fixed_of_separation
+#print axioms CanonicalResidual.WidePairSupport.Capacity.SeparatedMenus.misses_false_of_separation
+#print axioms CanonicalResidual.WidePairSupport.Capacity.SeparatedMenus.rows_survive_of_diagonal
+#print axioms CanonicalResidual.WidePairSupport.Capacity.SeparatedMenus.inspect_declines_iff_of_separation
+#print axioms CanonicalResidual.WidePairSupport.Capacity.SeparatedMenus.Bare.base_empty
+#print axioms CanonicalResidual.WidePairSupport.Capacity.SeparatedMenus.Bare.wide_eq_self
+#print axioms CanonicalResidual.WidePairSupport.Capacity.SeparatedMenus.Bare.same_name_test
+#print axioms CanonicalResidual.WidePairSupport.Capacity.SeparatedMenus.Bare.same_name_compat
+#print axioms CanonicalResidual.WidePairSupport.Capacity.SeparatedMenus.Bare.absent_iff_opposite
+#print axioms CanonicalResidual.WidePairSupport.Capacity.SeparatedMenus.Bare.seed_fixed
+#print axioms CanonicalResidual.WidePairSupport.Capacity.SeparatedMenus.Bare.allocation_edge
+#print axioms CanonicalResidual.WidePairSupport.Capacity.SeparatedMenus.Bare.inspect_declines_iff_opposite_wedge
+#print axioms CanonicalResidual.WidePairSupport.Capacity.SeparatedMenus.Bare.cofactor_unit_free
+#print axioms CanonicalResidual.WidePairSupport.Capacity.SeparatedMenus.Bare.bans_are_tautologies
+#print axioms CanonicalResidual.WidePairSupport.Capacity.SeparatedMenus.Bare.compiled_cofactor_unit_free
+#print axioms CanonicalResidual.WidePairSupport.Capacity.SeparatedMenus.Bare.singleton_inspection_eq_cofactor
+#print axioms CanonicalResidual.WidePairSupport.Capacity.SeparatedMenus.Bare.finish_unchanged_iff_cofactors
+#print axioms CanonicalResidual.WidePairSupport.Capacity.SeparatedMenus.Bare.polarityWedge_exact
+#print axioms CanonicalResidual.WidePairSupport.Capacity.SeparatedMenus.Bare.polarityWedge_detects_abstention
+#print axioms CanonicalResidual.WidePairSupport.Capacity.SeparatedMenus.Bare.polarityWedge_poly
+#print axioms CanonicalResidual.WidePairSupport.Capacity.SeparatedMenus.Bare.pureCheck_exact
+#print axioms CanonicalResidual.WidePairSupport.Capacity.SeparatedMenus.Bare.pureCheck_poly
+#print axioms CanonicalResidual.WidePairSupport.Capacity.SeparatedMenus.Bare.guardedInspect_exact
+#print axioms CanonicalResidual.WidePairSupport.Capacity.SeparatedMenus.Bare.guardedInspect_poly
+

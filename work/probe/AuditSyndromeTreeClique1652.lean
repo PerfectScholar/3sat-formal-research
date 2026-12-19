@@ -1,0 +1,26 @@
+import ReplaySyndromeTreeClique1652
+import AffineConditionalSyndromeSharedTreeCliqueAdaptive
+
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.SharedTree.Visit.partition
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.SharedTree.Visit.table_exists
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.SharedTree.Tree.balanced_visit
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.SharedTree.table_has_capacity
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.SharedTree.Clique.column_at
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.SharedTree.Clique.edge_comm
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.SharedTree.Clique.row_injective
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.SharedTree.Clique.blocks_nodup
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.SharedTree.Clique.vertices_card
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.SharedTree.Clique.all_zero
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.SharedTree.Clique.code_choices
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.SharedTree.Clique.code_injective
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.SharedTree.Clique.balanced_crossing
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.SharedTree.Clique.crossing_rank
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.SharedTree.Clique.every_tree_has_quadratic_cut
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.SharedTree.Clique.crossing_capacity
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.SharedTree.Clique.every_tree_declines
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.SharedTree.Clique.every_tree_rank
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.SharedTree.Clique.encoding_bound
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.SharedTree.Clique.emitted_clique_budget
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.SharedTree.Clique.adaptive_declines
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.SharedTree.Clique.Replay.same_input
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.SharedTree.Clique.Replay.replays

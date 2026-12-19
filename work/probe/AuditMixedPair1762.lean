@@ -1,0 +1,44 @@
+import ReplayMixedPair1762
+import ModThreeMixedPairFeedbackNative
+
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.Relative.PairHull.meet_models
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.Relative.PairHull.meet_length
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.Relative.PairHull.meet_names
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.Relative.PairHull.plan_scope
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.Relative.PairHull.plan_exact
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.Relative.PairHull.plan_iff
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.Relative.PairHull.plan_iff_aux
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.Relative.PairHull.meet_poly
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.Relative.PairHull.plan_poly
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.Relative.PairHull.FeedbackPairs.mem_card
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.Relative.PairHull.FeedbackPairs.select_spec
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.Relative.PairHull.FeedbackPairs.select_finds
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.Relative.PairHull.FeedbackPairs.round_shape
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.Relative.PairHull.FeedbackPairs.fixed_of_enough
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.Relative.PairHull.FeedbackPairs.close_stuck
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.Relative.PairHull.FeedbackPairs.selected_exact
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.Relative.PairHull.FeedbackPairs.selected_scope
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.Relative.PairHull.FeedbackPairs.installation_exact
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.Relative.PairHull.FeedbackPairs.step_exact
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.Relative.PairHull.FeedbackPairs.round_exact
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.Relative.PairHull.FeedbackPairs.close_pair_refusal
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.Relative.PairHull.FeedbackPairs.firstPass_exact
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.Relative.PairHull.FeedbackPairs.solve_exact
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.Relative.PairHull.FeedbackPairs.cards_poly
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.Relative.PairHull.FeedbackPairs.select_poly
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.Relative.PairHull.FeedbackPairs.step_poly
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.Relative.PairHull.FeedbackPairs.state_bits
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.Relative.PairHull.FeedbackPairs.close_poly
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.Relative.PairHull.FeedbackPairs.firstPass_poly
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.Relative.PairHull.FeedbackPairs.solve_poly
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.Relative.PairHull.FeedbackPairs.Replay.no_alias_shortcut
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.Relative.PairHull.FeedbackPairs.Replay.prior_fixed_point
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.Relative.PairHull.FeedbackPairs.Replay.positive_joint_exact
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.Relative.PairHull.FeedbackPairs.Replay.positive_selects
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.Relative.PairHull.FeedbackPairs.Replay.positive_clears
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.Relative.PairHull.FeedbackPairs.Replay.control_no_aux
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.Relative.PairHull.FeedbackPairs.Replay.control_fixed_point
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.Relative.PairHull.FeedbackPairs.Replay.positive_solves
+#print axioms CanonicalResidual.ModThreeDense.PairMasks.ResidueReadouts.LocalLift.BooleanHull.Products.Board.Dominance.Mixed.solvePairs_exact
+#print axioms CanonicalResidual.ModThreeDense.PairMasks.ResidueReadouts.LocalLift.BooleanHull.Products.Board.Dominance.Mixed.solvePairs_source_exact
+#print axioms CanonicalResidual.ModThreeDense.PairMasks.ResidueReadouts.LocalLift.BooleanHull.Products.Board.Dominance.Mixed.solvePairs_poly

@@ -1,0 +1,5 @@
+milestone	interface	decision	Lean evidence
+1828	SourceTorso -> forest schedule	Reuses support-component decomposition, with no executable transfer to the anchored rook pricing or complement solver.	outputs/ResidualHornSharedProductFactoredTransversalTriangleForestComponents.lean:25
+1888	One-boundary NAE search	Reuses a generic findSome bit-cost lemma; no solver handoff.	outputs/ResidualColourNeighbourhoodBoundaryNAEOneBoundaryNative.lean:105
+1894	NAE + XOR	A real executable affine handoff inside the existing main component.	outputs/ResidualColourNeighbourhoodBoundaryNAEFourBoundaryAffineJointSchedule.lean:110
+1907	Reduced affine components + NAE guide	A real executable continuation of the same NAE/affine family; no edge to either disconnected pair.	outputs/ResidualColourNeighbourhoodBoundaryNAEAffineGuideReducedComponentsNative.lean:86

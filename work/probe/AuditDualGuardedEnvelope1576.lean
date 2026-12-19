@@ -1,0 +1,44 @@
+import ResidualDualGuardedEnvelopeNative
+import ResidualDualGuardedEnvelopeControls
+
+#print axioms CanonicalResidual.PinSummary.ExteriorScope.DualGuardedEnvelope.swap_accepts
+#print axioms CanonicalResidual.PinSummary.ExteriorScope.DualGuardedEnvelope.swap_binary
+#print axioms CanonicalResidual.PinSummary.ExteriorScope.DualGuardedEnvelope.refutes_sound
+#print axioms CanonicalResidual.PinSummary.ExteriorScope.DualGuardedEnvelope.learn_sublist
+#print axioms CanonicalResidual.PinSummary.ExteriorScope.DualGuardedEnvelope.learn_retains
+#print axioms CanonicalResidual.PinSummary.ExteriorScope.DualGuardedEnvelope.learn_sound
+#print axioms CanonicalResidual.PinSummary.ExteriorScope.DualGuardedEnvelope.step_sublist
+#print axioms CanonicalResidual.PinSummary.ExteriorScope.DualGuardedEnvelope.step_retains
+#print axioms CanonicalResidual.PinSummary.ExteriorScope.DualGuardedEnvelope.rounds_sublist
+#print axioms CanonicalResidual.PinSummary.ExteriorScope.DualGuardedEnvelope.rounds_nested
+#print axioms CanonicalResidual.PinSummary.ExteriorScope.DualGuardedEnvelope.rounds_width
+#print axioms CanonicalResidual.PinSummary.ExteriorScope.DualGuardedEnvelope.rounds_sound
+#print axioms CanonicalResidual.PinSummary.ExteriorScope.DualGuardedEnvelope.length_le_of_includes
+#print axioms CanonicalResidual.PinSummary.ExteriorScope.DualGuardedEnvelope.eq_of_includes_of_size
+#print axioms CanonicalResidual.PinSummary.ExteriorScope.DualGuardedEnvelope.close_fixed
+#print axioms CanonicalResidual.PinSummary.ExteriorScope.DualGuardedEnvelope.cut_exact
+#print axioms CanonicalResidual.PinSummary.ExteriorScope.DualGuardedEnvelope.solve_with_exact
+#print axioms CanonicalResidual.PinSummary.ExteriorScope.DualGuardedEnvelope.swap_rows_poly
+#print axioms CanonicalResidual.PinSummary.ExteriorScope.DualGuardedEnvelope.pools_poly
+#print axioms CanonicalResidual.PinSummary.ExteriorScope.DualGuardedEnvelope.work_poly
+#print axioms CanonicalResidual.PinSummary.ExteriorScope.DualGuardedEnvelope.refutes_poly
+#print axioms CanonicalResidual.PinSummary.ExteriorScope.DualGuardedEnvelope.learn_poly
+#print axioms CanonicalResidual.PinSummary.ExteriorScope.DualGuardedEnvelope.step_poly
+#print axioms CanonicalResidual.PinSummary.ExteriorScope.DualGuardedEnvelope.size_poly
+#print axioms CanonicalResidual.PinSummary.ExteriorScope.DualGuardedEnvelope.close_poly
+#print axioms CanonicalResidual.PinSummary.ExteriorScope.DualGuardedEnvelope.dead_poly
+#print axioms CanonicalResidual.PinSummary.ExteriorScope.DualGuardedEnvelope.found_poly
+#print axioms CanonicalResidual.PinSummary.ExteriorScope.DualGuardedEnvelope.run_poly
+#print axioms CanonicalResidual.PinSummary.ExteriorScope.DualGuardedEnvelope.test_poly
+#print axioms CanonicalResidual.PinSummary.ExteriorScope.DualGuardedEnvelope.decide_cut_poly
+#print axioms CanonicalResidual.PinSummary.ExteriorScope.DualGuardedEnvelope.locate_poly
+#print axioms CanonicalResidual.PinSummary.ExteriorScope.DualGuardedEnvelope.solve_with_poly
+#print axioms CanonicalResidual.PinSummary.ExteriorScope.DualGuardedEnvelope.solve_poly
+#print axioms CanonicalResidual.PinSummary.ExteriorScope.DualGuardedEnvelope.Controls.first_public_fact
+#print axioms CanonicalResidual.PinSummary.ExteriorScope.DualGuardedEnvelope.Controls.comparison_before_feedback
+#print axioms CanonicalResidual.PinSummary.ExteriorScope.DualGuardedEnvelope.Controls.fact_at_round_two
+#print axioms CanonicalResidual.PinSummary.ExteriorScope.DualGuardedEnvelope.Controls.fact_at_fixed
+#print axioms CanonicalResidual.PinSummary.ExteriorScope.DualGuardedEnvelope.Controls.independent_keeps_gap
+#print axioms CanonicalResidual.PinSummary.ExteriorScope.DualGuardedEnvelope.Controls.joint_excludes_gap
+#print axioms CanonicalResidual.PinSummary.ExteriorScope.DualGuardedEnvelope.Controls.admit_sat
+#print axioms CanonicalResidual.PinSummary.ExteriorScope.DualGuardedEnvelope.Controls.detect_unsat

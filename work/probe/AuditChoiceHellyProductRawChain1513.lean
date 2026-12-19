@@ -1,0 +1,18 @@
+import ResidualPhaseChoiceHellyProductRawChain
+
+#print axioms CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.ShortTail.RawWidth.Chain.chain_length
+#print axioms CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.ShortTail.RawWidth.Chain.raw_source_exact
+#print axioms CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.ShortTail.RawWidth.Chain.raw_satisfiable_iff
+#print axioms CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.ShortTail.RawWidth.Chain.read_raw_source
+#print axioms CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.ShortTail.RawWidth.Chain.check_raw_source
+#print axioms CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.ShortTail.RawWidth.Chain.check_source_exact
+#print axioms CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.ShortTail.RawWidth.Chain.raw_source_length
+#print axioms CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.ShortTail.RawWidth.Chain.source_width
+#print axioms CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.ShortTail.RawWidth.Chain.raw_source_names
+#print axioms CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.ShortTail.RawWidth.Chain.raw_source_bits
+#print axioms CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.ShortTail.RawWidth.Chain.distinct_entry_odd_wide
+#print axioms CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.ShortTail.RawWidth.Chain.distinct_entry_from_raw
+#print axioms CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.ShortTail.RawWidth.Chain.distinct_entry_raw_probe_declines
+#print axioms CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.ShortTail.RawWidth.Chain.swapped_eval
+#print axioms CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.ShortTail.RawWidth.Chain.swapped_declined
+

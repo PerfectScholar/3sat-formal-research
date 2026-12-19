@@ -1,0 +1,3 @@
+component	n	paths
+1	16	affine,autarky,binary,bucket,bundle_components,cofactor,colour,matching,probe,resolution,selectors,signed_alias,signed_board,syndrome,tables,tickets
+2	2	complement,rook_price

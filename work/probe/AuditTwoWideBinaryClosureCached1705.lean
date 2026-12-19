@@ -1,0 +1,36 @@
+import ResidualTwoWideBinaryClosureCachedNative
+import ResidualTwoWideBinaryClosureCachedReplay
+
+#print axioms CanonicalResidual.TwoWideBinaryClosure.Cached.compatible_exact
+#print axioms CanonicalResidual.TwoWideBinaryClosure.Cached.checkPins_eq
+#print axioms CanonicalResidual.TwoWideBinaryClosure.Cached.survives_eq
+#print axioms CanonicalResidual.TwoWideBinaryClosure.Cached.live_mem
+#print axioms CanonicalResidual.TwoWideBinaryClosure.Cached.pair_mem
+#print axioms CanonicalResidual.TwoWideBinaryClosure.Cached.family_mem
+#print axioms CanonicalResidual.TwoWideBinaryClosure.Cached.families_length
+#print axioms CanonicalResidual.TwoWideBinaryClosure.Cached.admits_eq
+#print axioms CanonicalResidual.TwoWideBinaryClosure.Cached.report_eq
+#print axioms CanonicalResidual.TwoWideBinaryClosure.Cached.compatibilityChecks_count
+#print axioms CanonicalResidual.TwoWideBinaryClosure.Cached.universe_scope
+#print axioms CanonicalResidual.TwoWideBinaryClosure.Cached.raw_compatibilityChecks_bound
+#print axioms CanonicalResidual.TwoWideBinaryClosure.Cached.step_eq
+#print axioms CanonicalResidual.TwoWideBinaryClosure.Cached.tick_eq
+#print axioms CanonicalResidual.TwoWideBinaryClosure.Cached.tick_valid
+#print axioms CanonicalResidual.TwoWideBinaryClosure.Cached.close_eq
+#print axioms CanonicalResidual.TwoWideBinaryClosure.Cached.decideCNF_eq
+#print axioms CanonicalResidual.TwoWideBinaryClosure.Cached.decideCNF_exact
+#print axioms CanonicalResidual.TwoWideBinaryClosure.Cached.matrix_poly
+#print axioms CanonicalResidual.TwoWideBinaryClosure.Cached.pairs_poly
+#print axioms CanonicalResidual.TwoWideBinaryClosure.Cached.families_poly
+#print axioms CanonicalResidual.TwoWideBinaryClosure.Cached.compile_poly
+#print axioms CanonicalResidual.TwoWideBinaryClosure.Cached.checkPins_poly
+#print axioms CanonicalResidual.TwoWideBinaryClosure.Cached.survives_poly
+#print axioms CanonicalResidual.TwoWideBinaryClosure.Cached.live_poly
+#print axioms CanonicalResidual.TwoWideBinaryClosure.Cached.admits_poly
+#print axioms CanonicalResidual.TwoWideBinaryClosure.Cached.report_poly
+#print axioms CanonicalResidual.TwoWideBinaryClosure.Cached.step_poly
+#print axioms CanonicalResidual.TwoWideBinaryClosure.Cached.tick_poly
+#print axioms CanonicalResidual.TwoWideBinaryClosure.Cached.close_poly
+#print axioms CanonicalResidual.TwoWideBinaryClosure.Cached.tryClosed_poly
+#print axioms CanonicalResidual.TwoWideBinaryClosure.Cached.decideCNF_poly
+#print axioms CanonicalResidual.TwoWideBinaryClosure.Cached.Replay.stripped_decision

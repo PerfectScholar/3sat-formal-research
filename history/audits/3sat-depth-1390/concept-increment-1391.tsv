@@ -1,0 +1,2 @@
+from_milestone	to_milestone	depth	provider	consumer	reference	theorem
+1390	1391	821	ResidualAffineCoverProjectedSource	ResidualAffineCoverProjectedLinearRefutation	CanonicalResidual.PhaseJoin.AffineCoverTwoCuts.Learning.Iteration.ProjectedSource.runCNF_exact	CanonicalResidual.PhaseJoin.AffineCoverTwoCuts.Learning.Iteration.ProjectedSource.LinearWitness.linear_fixture_unsatisfiable

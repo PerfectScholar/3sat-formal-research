@@ -1,0 +1,111 @@
+import ResidualNAEQuadraticSignedBalancePrivateSpectrumCombinedStorage
+
+namespace CanonicalResidual.NAE.QuadraticStar.Batch.ParityCore.SignedClique.BalanceExchange.PrivateSpectrum.Combined
+
+open Cslib.Logic.PL Cslib.Complexity Turing.MultiTapeTM ComputableInPolyTime
+open Constraint (encBalances)
+open Direction (TallyState encTallyState)
+open Global (MaskState encMaskState)
+open TallyBank (ValidState)
+open TallyBank.Closure (rank rank_poly validFlag validFlag_exact validFlag_poly)
+open WidePortObstruction.ParityRow.PrivatePairs.Extract (State Models)
+set_option maxHeartbeats 1600000
+attribute [local irreducible] ComputableInPolyTime
+
+private abbrev U := encUnary
+private abbrev B := encBool
+private abbrev S := encTallyState
+private abbrev X := encPair U S
+private abbrev O := encOption B
+
+attribute [local irreducible] TallyAffine.reduce TallyBank.Closure.tick Bundle.Pair.choose in
+theorem step_poly : ComputableInPolyTime (fun q : Nat×TallyState=>step q.1 q.2) X S := by
+  let old := snd U S
+  let a := TallyAffine.reduce_poly
+  let localStep := TallyBank.Closure.tick_poly
+  let pair := optionGetDWithInput Bundle.Pair.choose_poly old
+  let before := rank_poly.comp old.snd'
+  let aSize := rank_poly.comp a.snd'
+  let lSize := rank_poly.comp localStep.snd'
+  exact ((unary_lt' aSize before).ite a ((unary_lt' lSize before).ite localStep pair)).of_enc_eq
+    (fun _=>by simp [step,Function.comp_apply])
+
+def safeStep (cap : Nat) (s : TallyState) : TallyState := if validFlag cap s then step cap s else s
+
+theorem safe_iterate (cap n : Nat) (s : TallyState) (valid : ValidState cap s) :
+    (safeStep cap)^[n] s=(step cap)^[n] s := by
+  induction n with
+  | zero => rfl
+  | succ n ih =>
+    rw [Function.iterate_succ_apply',Function.iterate_succ_apply',ih]
+    simp [safeStep,(validFlag_exact cap _).mpr (iterate_valid cap n s valid)]
+
+def run (cap : Nat) (s : TallyState) : TallyState := (safeStep cap)^[rank s.2+1] s
+
+theorem run_eq (cap : Nat) (s : TallyState) (valid : ValidState cap s) : run cap s=close cap s := safe_iterate cap _ s valid
+
+theorem safe_step_poly : ComputableInPolyTime (fun q : Nat×TallyState=>safeStep q.1 q.2) X S :=
+  validFlag_poly.ite step_poly (snd U S)
+
+theorem safe_storage (cap n : Nat) (s : TallyState) :
+    (S ((safeStep cap)^[n] s)).length ≤ stateBits (X (cap,s)).length := by
+  by_cases yes : validFlag cap s=true
+  · rw [safe_iterate cap n s ((validFlag_exact cap s).mp yes)]
+    exact iterate_storage cap n s ((validFlag_exact cap s).mp yes)
+  · have fixed : safeStep cap s=s := by simp [safeStep,yes]
+    rw [Function.iterate_fixed fixed]
+    have baseLe : (S s).length≤(X (cap,s)).length := length_le_encPair_right U S (cap,s)
+    unfold stateBits
+    omega
+
+theorem run_poly : ComputableInPolyTime (fun q : Nat×TallyState=>run q.1 q.2) X S :=
+  iterateWith (par:=Prod.fst) (step:=safeStep) (fst U S)
+    (unary_add' (rank_poly.comp (snd U S).snd') (const 1)) (snd U S)
+    safe_step_poly stateBits_poly (fun q n _=>safe_storage q.1 n q.2)
+
+def maskRun (s : MaskState) : TallyState := run (TallyProject.budget s) (Direction.reduce s)
+
+theorem mask_run_exact (s : MaskState) : (∃ a,Direction.Models (maskRun s) a)↔∃ a,Global.MaskModels s a := by
+  unfold maskRun
+  rw [run_eq _ _ (TallyProject.reduce_valid s),close_exact _ _ (TallyProject.reduce_valid s)]
+  exact exists_congr (Direction.reduce_exact s)
+
+theorem mask_run_valid (s : MaskState) : ValidState (TallyProject.budget s) (maskRun s) := by
+  unfold maskRun
+  rw [run_eq _ _ (TallyProject.reduce_valid s)]
+  exact iterate_valid _ _ _ (TallyProject.reduce_valid s)
+
+theorem mask_run_fixed (s : MaskState) : step (TallyProject.budget s) (maskRun s)=maskRun s := by
+  unfold maskRun
+  rw [run_eq _ _ (TallyProject.reduce_valid s)]
+  exact close_fixed _ _
+
+attribute [local irreducible] run Direction.reduce in
+theorem mask_run_poly : ComputableInPolyTime maskRun encMaskState S :=
+  run_poly.comp (TallyProject.budget_poly.prod Direction.reduce_poly)
+
+def solveMask (s : MaskState) : Option Bool := TallyAffine.decideAffine (maskRun s)
+
+theorem solve_mask_exact (s : MaskState) (b : Bool) (hit : solveMask s=some b) : b=true↔∃ a,Global.MaskModels s a :=
+  (TallyAffine.decide_affine_exact _ b hit).trans (mask_run_exact s)
+
+theorem solve_mask_poly : ComputableInPolyTime solveMask encMaskState O := TallyAffine.decide_affine_poly.comp mask_run_poly
+
+def solveBank (s : State) : Option Bool := solveMask (Global.reduce s)
+
+theorem solve_bank_exact (s : State) (b : Bool) (hit : solveBank s=some b) : b=true↔∃ a,Models s a :=
+  (solve_mask_exact (Global.reduce s) b hit).trans (Global.reduce_exact s)
+
+attribute [local irreducible] solveMask Global.reduce in
+theorem solve_bank_poly : ComputableInPolyTime solveBank (encPair XORSAT.encoding encBalances) O :=
+  solve_mask_poly.comp Global.reduce_poly
+
+#print axioms step_poly
+#print axioms safe_storage
+#print axioms run_poly
+#print axioms mask_run_exact
+#print axioms mask_run_fixed
+#print axioms solve_bank_exact
+#print axioms solve_bank_poly
+
+end CanonicalResidual.NAE.QuadraticStar.Batch.ParityCore.SignedClique.BalanceExchange.PrivateSpectrum.Combined

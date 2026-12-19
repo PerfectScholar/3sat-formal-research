@@ -1,0 +1,20 @@
+import AffineConditionalSyndromeClosedPairBarrier
+
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.PairClosure.regularize_menuShape
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.PairClosure.projectRound_menuShape
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.PairClosure.close_menuShape
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.PairClosure.menuShape_blocks
+#print axioms CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Representatives.Syndrome.Closure.staged_menuShape
+#print axioms CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Representatives.Syndrome.Closure.closed_menuShape
+#print axioms CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Representatives.Syndrome.Closure.closed_row_at_most_three
+#print axioms CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Representatives.Syndrome.Closure.original_pair_barrier_outside
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.ClosedPairBarrier.special_choices
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.ClosedPairBarrier.ordinary_choices
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.ClosedPairBarrier.mixed_menuShape
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.ClosedPairBarrier.mixed_fixed
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.ClosedPairBarrier.raw_exact
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.ClosedPairBarrier.exceptional_eq
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.ClosedPairBarrier.all_pair_patterns
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.ClosedPairBarrier.opposite_answers
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.ClosedPairBarrier.equal_observations
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.ClosedPairBarrier.no_decider_on_menu_fixed_points

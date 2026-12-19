@@ -1,0 +1,17 @@
+import ResidualNonGrowingPivotFixedPointNative
+
+#print axioms CanonicalResidual.NonGrowingPivot.FixedPoint.no_independent_auxiliaries
+#print axioms CanonicalResidual.NonGrowingPivot.FixedPoint.pad_pointwise
+#print axioms CanonicalResidual.NonGrowingPivot.FixedPoint.pad_sat
+#print axioms CanonicalResidual.NonGrowingPivot.FixedPoint.pad_row_count
+#print axioms CanonicalResidual.NonGrowingPivot.FixedPoint.degree_after_normalize
+#print axioms CanonicalResidual.NonGrowingPivot.FixedPoint.pad_fixed
+#print axioms CanonicalResidual.NonGrowingPivot.FixedPoint.pad_prepare
+#print axioms CanonicalResidual.NonGrowingPivot.FixedPoint.pad_residual_width
+#print axioms CanonicalResidual.NonGrowingPivot.FixedPoint.pad_residual_reachable
+#print axioms CanonicalResidual.NonGrowingPivot.FixedPoint.pad_poly
+#print axioms CanonicalResidual.NonGrowingPivot.FixedPoint.reduce_poly
+#print axioms CanonicalResidual.NonGrowingPivot.FixedPoint.reduce_exact
+#print axioms CanonicalResidual.NonGrowingPivot.FixedPoint.reduction
+#print axioms CanonicalResidual.NonGrowingPivot.FixedPoint.fixed_complete
+#print axioms CanonicalResidual.NonGrowingPivot.FixedPoint.P_eq_NP_of_fixed_solver

@@ -1,0 +1,7 @@
+milestone_start	milestone_end	status	M_exact	certified_lower	certified_upper	smallest_verified_common_witness_vars	evidence_id	basis
+1	76	exact	0	0	0	0	E01	No admitted entry; empty CNF
+77	79	exact	3	3	3	3	E77	Common witness certified against the historical entry inventory; at most two variables covered
+80	80	exact	3	3	3	3	E80	New common witness; prior witness decided
+81	86	exact	4	4	4	4	E81	All inventoried entries decline the four-variable witness
+87	155	lower_only		4			E81	Certified lower bound; no finite common upper bound validated for this snapshot
+156	1650	infinite	∞				E156	All formulas covered by the historically certified fixed-cap family

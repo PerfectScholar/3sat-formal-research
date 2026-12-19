@@ -1,0 +1,16 @@
+# An auxiliary lower bound from halfcube capacity
+
+For two disjoint exterior blocks with at least six variables each, a width-three encoding that uses only positive exterior literals and represents their two disjunctions exactly needs at least five auxiliary variables. The proof uses the choice table from #254 and covers every table obeying its conditions.
+
+1. A phase offers at most two choices per block. When it offers two, the guard budget forces a single auxiliary literal. Its active halfcube allows at most two distinct choices in total on that block. For any fixed coordinate and block, at most one of its two halfcubes can have this property because all block variables must occur somewhere and a pair of opposite halfcubes would allow at most four.
+2. Take such a halfcube from each block. If they fix different coordinates, at least 16 pairs of choices lie outside both of their pools. Those pairs can occur only in the quartercube that avoids both halfcubes. Four auxiliary variables leave at most four phases there, and each phase offers at most four pairs. Therefore every phase of the quartercube must offer two choices on both blocks.
+3. Pick a phase in that quartercube that also avoids every bounded halfcube of the first block on the free coordinates. Its two choices force a bounded halfcube. The first fixed coordinate cannot supply one because its opposite side already has one. The second fixed coordinate cannot supply one because all at least four choices outside the first pool must occur in the quartercube. The remaining coordinates were chosen to avoid all such halfcubes. Opposite halfcubes on the same coordinate also fail to cover the complementary pairs. Thus any two bounded halfcubes from different blocks must agree on coordinate and value.
+4. Each block must have a double offer somewhere because otherwise the at most 16 phases cover at most 32 of the required 36 pairs. The resulting bounded halfcubes agree by step 3. On their opposite halfcube both blocks can offer only one choice per phase, since any double would force a bounded halfcube at that phase. Its at most eight phases cannot cover the 16 complementary pairs.
+
+The finite counts are checked by Lean. They discharge the entire four-auxiliary search in this model without enumerating tables or replaying the 383,958-action LRAT trace from #254. The larger-table corollary projects onto any two sufficiently large blocks by fixing arbitrary choices in the other nonempty blocks. Applying the bound before synthesis requires the target block sizes, disjointness, the width limit, and the exterior sign restriction. Given an explicit candidate formula, width and signs are checkable in a single literal scan with an auxiliary-set membership lookup for each literal. The theorem treats exact representation as the synthesis requirement and supplies no test for that property on a general input. It does not establish attainability at five auxiliaries, cover mixed exterior polarities, or give a solver for arbitrary 3-SAT.
+
+```powershell
+pwsh -NoProfile -File work/check-research-lean.ps1 -Source outputs/ResidualMonotoneGuardHalves.lean
+pwsh -NoProfile -File work/check-research-lean.ps1 -Source outputs/ResidualMonotoneGuardRectangles.lean
+pwsh -NoProfile -File work/check-research-lean.ps1 -Source outputs/ResidualMonotoneFourAnalytic.lean
+```

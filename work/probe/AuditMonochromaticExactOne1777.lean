@@ -1,0 +1,22 @@
+import ReplayMonochromaticExactOne1777
+
+#print axioms CanonicalResidual.MonochromaticLinearPadding.Recovery.ExactOne.read_normalized
+#print axioms CanonicalResidual.MonochromaticLinearPadding.Recovery.ExactOne.read_rebuild
+#print axioms CanonicalResidual.MonochromaticLinearPadding.Recovery.ExactOne.rebuilt_length
+#print axioms CanonicalResidual.MonochromaticLinearPadding.Recovery.ExactOne.recover_shape
+#print axioms CanonicalResidual.MonochromaticLinearPadding.Recovery.ExactOne.recover_sat
+#print axioms CanonicalResidual.MonochromaticLinearPadding.Recovery.ExactOne.recover_compiled
+#print axioms CanonicalResidual.MonochromaticLinearPadding.Recovery.ExactOne.recover_image
+#print axioms CanonicalResidual.MonochromaticLinearPadding.Recovery.ExactOne.read_poly
+#print axioms CanonicalResidual.MonochromaticLinearPadding.Recovery.ExactOne.rebuild_poly
+#print axioms CanonicalResidual.MonochromaticLinearPadding.Recovery.ExactOne.verify_poly
+#print axioms CanonicalResidual.MonochromaticLinearPadding.Recovery.ExactOne.recoverPositive_poly
+#print axioms CanonicalResidual.MonochromaticLinearPadding.Recovery.ExactOne.solveRecovered_exact
+#print axioms CanonicalResidual.MonochromaticLinearPadding.Recovery.ExactOne.solveRecovered_poly
+#print axioms CanonicalResidual.MonochromaticLinearPadding.Recovery.ExactOne.solve_exact
+#print axioms CanonicalResidual.MonochromaticLinearPadding.Recovery.ExactOne.solve_poly
+#print axioms CanonicalResidual.MonochromaticLinearPadding.Recovery.ExactOne.solve_image
+#print axioms CanonicalResidual.MonochromaticLinearPadding.Recovery.ExactOne.P_eq_NP_of_coverage
+#print axioms CanonicalResidual.MonochromaticLinearPadding.Recovery.ExactOne.Replay.compact_controls
+#print axioms CanonicalResidual.MonochromaticLinearPadding.Recovery.ExactOne.Replay.refuses_other_input
+#print axioms CanonicalResidual.MonochromaticLinearPadding.Recovery.ExactOne.Replay.disjunction_loses_exactness

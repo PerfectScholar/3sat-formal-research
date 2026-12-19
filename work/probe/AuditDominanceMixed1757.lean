@@ -1,0 +1,24 @@
+import ReplayDominanceMixed1757
+
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.checkSide_exact
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.forms_width
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.clause_value
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.forms_exact
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.solve_exact
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.clause_poly
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.checkSide_poly
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.forms_poly
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.solve_poly
+#print axioms CanonicalResidual.ModThreeDense.PairMasks.ResidueReadouts.LocalLift.BooleanHull.Products.Board.Dominance.Mixed.problem_width
+#print axioms CanonicalResidual.ModThreeDense.PairMasks.ResidueReadouts.LocalLift.BooleanHull.Products.Board.Dominance.Mixed.problem_eligible
+#print axioms CanonicalResidual.ModThreeDense.PairMasks.ResidueReadouts.LocalLift.BooleanHull.Products.Board.Dominance.Mixed.dense_evaluate
+#print axioms CanonicalResidual.ModThreeDense.PairMasks.ResidueReadouts.LocalLift.BooleanHull.Products.Board.Dominance.Mixed.problem_exact
+#print axioms CanonicalResidual.ModThreeDense.PairMasks.ResidueReadouts.LocalLift.BooleanHull.Products.Board.Dominance.Mixed.solve_exact
+#print axioms CanonicalResidual.ModThreeDense.PairMasks.ResidueReadouts.LocalLift.BooleanHull.Products.Board.Dominance.Mixed.solve_source_exact
+#print axioms CanonicalResidual.ModThreeDense.PairMasks.ResidueReadouts.LocalLift.BooleanHull.Products.Board.Dominance.Mixed.problem_poly
+#print axioms CanonicalResidual.ModThreeDense.PairMasks.ResidueReadouts.LocalLift.BooleanHull.Products.Board.Dominance.Mixed.solve_poly
+#print axioms CanonicalResidual.ModThreeDense.PairMasks.ResidueReadouts.LocalLift.BooleanHull.Products.Board.Dominance.Mixed.solve_cells_poly
+#print axioms CanonicalResidual.ModThreeDense.PairMasks.ResidueReadouts.LocalLift.BooleanHull.Products.Board.Dominance.Mixed.Replay.two_binary_verdicts
+#print axioms CanonicalResidual.ModThreeDense.PairMasks.ResidueReadouts.LocalLift.BooleanHull.Products.Board.Dominance.Mixed.Replay.clause_increases_support
+#print axioms CanonicalResidual.ModThreeDense.PairMasks.ResidueReadouts.LocalLift.BooleanHull.Products.Board.Dominance.Mixed.Replay.wide_satisfiable
+#print axioms CanonicalResidual.ModThreeDense.PairMasks.ResidueReadouts.LocalLift.BooleanHull.Products.Board.Dominance.Mixed.Replay.sparse_names_replay

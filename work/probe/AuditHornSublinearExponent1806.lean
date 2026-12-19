@@ -1,0 +1,11 @@
+import ResidualHornSublinearBounds
+
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.HornMinimumSamples.Sublinear.le_prefixMax
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.HornMinimumSamples.Sublinear.prefixMax_nonnegative
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.HornMinimumSamples.Sublinear.prefixMax_sublinear
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.HornMinimumSamples.Sublinear.affine_sublinear
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.HornMinimumSamples.Sublinear.pullback
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.HornMinimumSamples.Sublinear.no_promised_sublinear_under_eth
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.HornMinimumSamples.Sublinear.no_mixed_sublinear_under_eth
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.HornMinimumSamples.Sublinear.no_threeSAT_sublinear_under_eth
+

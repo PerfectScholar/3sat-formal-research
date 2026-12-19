@@ -1,0 +1,24 @@
+import ReplaySyndromeSharedCutAdmission1650
+
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.SharedCut.origins_and_residuals
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.SharedCut.propose_valid_and_count
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.SharedCut.overlap_exact
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.SharedCut.attemptRankFirst_eq
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.SharedCut.attemptRankFirst_sound
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.SharedCut.compatible_above_cap
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.SharedCut.compatible_within_cap
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.SharedCut.overlap_poly
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.SharedCut.attemptRankFirst_poly
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.SharedCut.scanRankFirst_eq
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.SharedCut.scanRankFirst_poly
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.SharedCut.solveRankFirst_eq
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.SharedCut.solveRankFirst_poly
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.SharedCut.AdmissionReplay.affine_anchor_control
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.SharedCut.AdmissionReplay.rejection_controls
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.SharedCut.AdmissionReplay.scans_replay
+#print axioms CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Representatives.Syndrome.Closure.RankFirstSplit.attempt_eq
+#print axioms CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Representatives.Syndrome.Closure.RankFirstSplit.attempt_poly
+#print axioms CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Representatives.Syndrome.Closure.RankFirstSplit.attemptCNF_eq
+#print axioms CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Representatives.Syndrome.Closure.RankFirstSplit.attemptCNF_sound
+#print axioms CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Representatives.Syndrome.Closure.RankFirstSplit.attemptCNF_poly
+#print axioms CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Representatives.Syndrome.Closure.RankFirstSplit.P_eq_NP_if_total

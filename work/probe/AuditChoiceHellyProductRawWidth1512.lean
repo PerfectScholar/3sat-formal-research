@@ -1,0 +1,27 @@
+import ResidualPhaseChoiceHellyProductRawProjection
+
+#print axioms CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.ShortTail.RawWidth.raw_equation_length
+#print axioms CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.ShortTail.RawWidth.raw_ternary
+#print axioms CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.ShortTail.RawWidth.padded_job_outside_raw
+#print axioms CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.ShortTail.RawWidth.compiled_width
+#print axioms CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.ShortTail.RawWidth.start_width
+#print axioms CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.ShortTail.RawWidth.prepare_width
+#print axioms CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.ShortTail.RawWidth.project_width
+#print axioms CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.ShortTail.RawWidth.compact_width
+#print axioms CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.ShortTail.RawWidth.resolves_eq_edge
+#print axioms CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.ShortTail.RawWidth.advance_eq_edge
+#print axioms CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.ShortTail.RawWidth.advance_width
+#print axioms CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.ShortTail.RawWidth.finish_eq_edge
+#print axioms CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.ShortTail.RawWidth.simplify_eq_edge
+#print axioms CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.ShortTail.RawWidth.follow_eq_edge
+#print axioms CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.ShortTail.RawWidth.run_eq_edge
+#print axioms CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.ShortTail.RawWidth.probe_eq_edge
+#print axioms CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.ShortTail.RawWidth.raw_probe_eq_edge
+#print axioms CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.ShortTail.RawWidth.after_extract_poly
+#print axioms CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.ShortTail.RawWidth.after_extract_exact
+#print axioms CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.ShortTail.RawWidth.after_extract_reify_exact
+#print axioms CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.ShortTail.RawWidth.shared_system
+#print axioms CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.ShortTail.RawWidth.shared_exact
+#print axioms CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.ShortTail.RawWidth.shared_start_width
+#print axioms CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.ShortTail.RawWidth.shared_wider_than_raw
+

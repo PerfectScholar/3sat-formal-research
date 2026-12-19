@@ -1,0 +1,26 @@
+import ReplayMonochromaticLinear1775
+
+#print axioms CanonicalResidual.SemanticPivotFactor.DisjointPhases.of_linear
+#print axioms CanonicalResidual.SemanticPivotFactor.DisjointPhases.both_sides
+#print axioms CanonicalResidual.SemanticPivotFactor.DisjointPhases.linear_pick_none
+#print axioms CanonicalResidual.MonochromaticLinearPadding.pad_eq_color
+#print axioms CanonicalResidual.MonochromaticLinearPadding.pad_linear
+#print axioms CanonicalResidual.MonochromaticLinearPadding.pad_dense
+#print axioms CanonicalResidual.MonochromaticLinearPadding.pad_mono
+#print axioms CanonicalResidual.MonochromaticLinearPadding.fill_eval
+#print axioms CanonicalResidual.MonochromaticLinearPadding.fill_home
+#print axioms CanonicalResidual.MonochromaticLinearPadding.pad_pointwise
+#print axioms CanonicalResidual.MonochromaticLinearPadding.pad_sat
+#print axioms CanonicalResidual.SemanticPivotFactor.solveWithHall_declines_linear
+#print axioms CanonicalResidual.SemanticPivotFactor.solveJoint_exact
+#print axioms CanonicalResidual.SemanticPivotFactor.solveJoint_poly
+#print axioms CanonicalResidual.SemanticPivotFactor.HardImage.image_poly
+#print axioms CanonicalResidual.SemanticPivotFactor.HardImage.image_sat
+#print axioms CanonicalResidual.SemanticPivotFactor.HardImage.image_shape
+#print axioms CanonicalResidual.SemanticPivotFactor.HardImage.image_declines
+#print axioms CanonicalResidual.SemanticPivotFactor.HardImage.image_reduction
+#print axioms CanonicalResidual.SemanticPivotFactor.HardImage.unresolved_complete
+#print axioms CanonicalResidual.SemanticPivotFactor.HardImage.P_eq_NP_of_image_solver
+#print axioms CanonicalResidual.SemanticPivotFactor.Replay.twelve_same_incidence
+#print axioms CanonicalResidual.SemanticPivotFactor.Replay.twelve_joint_covered
+#print axioms CanonicalResidual.SemanticPivotFactor.Replay.hard_controls

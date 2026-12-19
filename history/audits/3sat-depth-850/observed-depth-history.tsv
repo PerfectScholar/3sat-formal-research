@@ -1,0 +1,23 @@
+milestone	concept_evidenced_prefix_depth	formal_D_observation	formal_D_scope	reverse_D_in_audited_graph
+3		not available		1
+203		27	Historical designated snapshot	2
+206	37	27	Historical designated snapshot	2
+280	95	27	Historical designated snapshot	2
+300	113	27	Historical designated snapshot	2
+369		30	Historical all-bridge inventory maximum	2
+403	205	30	Historical all-bridge inventory maximum	2
+436		30	Historical all-bridge inventory maximum	2
+482	270	unknown		2
+524		unknown	Current depth 33 measured for bridge introduced here, no historical maximum assigned	3
+566	320	unknown		3
+710	403	33	Historical maximum audit	3
+807	469	unknown	Current depth 50 measured for bridge introduced here, no historical maximum assigned	3
+841	500	unknown		3
+842	501	unknown		3
+844	503	unknown		4
+845	504	unknown		4
+846	505	unknown		5
+847	506	unknown		6
+848	507	unknown		6
+849	508	unknown		6
+850	509	50	Current maximum, designated 27	6

@@ -1,0 +1,23 @@
+[
+  {
+    "module": "GuardedAffineResearch",
+    "sha256": "6a64dfc47ad9c1a936dc1abcf7fa0011996c675387220ba301e01e6a0db17229",
+    "returncode": 0,
+    "mode": "fresh project import closure",
+    "lean": "4.36.0-rc2"
+  },
+  {
+    "module": "BlockRepresentatives",
+    "sha256": "c13c38a847eb1bc207b832b6486638772cc6373680abd1e48bfaca6fdeb13c9a",
+    "returncode": 0,
+    "mode": "fresh project import closure",
+    "lean": "4.36.0-rc2"
+  },
+  {
+    "module": "ResidualChoiceFrontierRowExamples",
+    "sha256": "c2d3407d4e818b1bf6dd0e6041d93bc8864f8615519d4f69376e53f787794d37",
+    "returncode": 0,
+    "mode": "target only using existing compiled project prerequisites",
+    "lean": "4.36.0-rc2"
+  }
+]

@@ -1,0 +1,32 @@
+{
+  "scope": "Core-line session records through milestone 2513 snapshot",
+  "initial_goal_created_utc": "2026-11-24T19:02:39.300Z",
+  "first_turn_context_utc": "2026-11-24T17:55:04.155Z",
+  "last_turn_context_at_cutoff_utc": "2026-12-19T15:10:40.765Z",
+  "turn_context_records": 2635,
+  "settings_counts": [
+    {
+      "model": "gpt-6.2-sol",
+      "reasoning_effort": "xhigh",
+      "records": 2633
+    },
+    {
+      "model": "gpt-6.2-sol",
+      "reasoning_effort": "high",
+      "records": 1
+    },
+    {
+      "model": "gpt-6.2-astra",
+      "reasoning_effort": "high",
+      "records": 1
+    }
+  ],
+  "compacted_records": 379,
+  "goal_management_calls_observed": {
+    "create_goal_with_objective": 1,
+    "update_goal_status_paused": 3,
+    "update_goal_with_new_objective": 0,
+    "clear_goal": 0
+  },
+  "limitations": "Count of recorded event types and explicit goal management calls in the core thread, not a claim about every implicit system action or proof of semantic goal preservation."
+}

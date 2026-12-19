@@ -1,0 +1,26 @@
+import ReplayMixedOrder1763
+import ModThreeMixedPairFeedbackNative
+
+#print axioms CanonicalResidual.BoundedMajorityAbsorption.models_union
+#print axioms CanonicalResidual.BoundedMajorityAbsorption.trim_block
+#print axioms CanonicalResidual.BoundedMajorityAbsorption.move_subset_terminal
+#print axioms CanonicalResidual.BoundedMajorityAbsorption.reachable_subset_terminal
+#print axioms CanonicalResidual.BoundedMajorityAbsorption.terminal_unique
+#print axioms CanonicalResidual.BoundedMajorityAbsorption.strengthen_trace
+#print axioms CanonicalResidual.BoundedMajorityAbsorption.move_closed
+#print axioms CanonicalResidual.BoundedMajorityAbsorption.reachable_closed
+#print axioms CanonicalResidual.BoundedMajorityAbsorption.union_move
+#print axioms CanonicalResidual.BoundedMajorityAbsorption.union_reachable
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.Relative.PairHull.FeedbackPairs.Order.projection_closed_iff
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.Relative.PairHull.FeedbackPairs.Order.step_realizes
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.Relative.PairHull.FeedbackPairs.Order.rounds_realize
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.Relative.PairHull.FeedbackPairs.Order.realizes_terminal
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.Relative.PairHull.FeedbackPairs.Order.close_summary
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.Relative.PairHull.FeedbackPairs.Order.greatest_handled
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.Relative.PairHull.FeedbackPairs.Order.alternative_terminal
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.Relative.PairHull.FeedbackPairs.Order.stronger_binary_context
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.Relative.PairHull.FeedbackPairs.Order.close_same_clauses
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.Relative.PairHull.FeedbackPairs.Order.Replay.swapped_positive_clears
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.Relative.PairHull.FeedbackPairs.Order.Replay.duplicated_control_residual
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.Relative.PairHull.FeedbackPairs.Order.Replay.duplicated_control_context
+#print axioms CanonicalResidual.ModThreeDense.MixedMasks.Relative.PairHull.FeedbackPairs.close_poly

@@ -1,0 +1,27 @@
+import ReplaySyndromeUnitMatching1653
+
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.UnitMatching.singletonSupport_exact
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.UnitMatching.check_exact
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.UnitMatching.menus_exact
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.UnitMatching.owners_exact
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.UnitMatching.attempt_sound
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.UnitMatching.attempt_complete
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.UnitMatching.attemptInBasis_sound
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.UnitMatching.attemptInBasis_complete
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.UnitMatching.check_poly
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.UnitMatching.menus_poly
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.UnitMatching.attempt_poly
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.UnitMatching.attemptInBasis_poly
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.UnitMatching.solve_retains
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.UnitMatching.solve_sound
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.UnitMatching.solve_poly
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.UnitMatching.shape_of_separated
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.SharedTree.Clique.unit_recognized
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.SharedTree.Clique.unit_total
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.UnitMatching.Replay.nonzero_targets
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.UnitMatching.Replay.negative_controls
+#print axioms CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Representatives.Syndrome.Closure.UnitSplit.attempt_poly
+#print axioms CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Representatives.Syndrome.Closure.UnitSplit.attemptCNF_sound
+#print axioms CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Representatives.Syndrome.Closure.UnitSplit.attemptCNF_retains
+#print axioms CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Representatives.Syndrome.Closure.UnitSplit.attemptCNF_poly
+#print axioms CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Representatives.Syndrome.Closure.UnitSplit.P_eq_NP_if_total

@@ -1,0 +1,11 @@
+import ResidualJointBoundaryUnateFourJointClosureHard
+
+#print axioms CanonicalResidual.WideAuxiliary.JointBoundary.UnateFour.PrivateSplits.PairScan.JointClosure.no_extract_of_degree
+#print axioms CanonicalResidual.WideAuxiliary.JointBoundary.UnateFour.PrivateSplits.PairScan.JointClosure.dense_catalog_empty
+#print axioms CanonicalResidual.WideAuxiliary.JointBoundary.UnateFour.PrivateSplits.PairScan.JointClosure.dense_no_admissible
+#print axioms CanonicalResidual.WideAuxiliary.JointBoundary.UnateFour.PrivateSplits.PairScan.JointClosure.dense_relabel
+#print axioms CanonicalResidual.WideAuxiliary.JointBoundary.UnateFour.PrivateSplits.PairScan.JointClosure.hard_image_no_next
+#print axioms CanonicalResidual.WideAuxiliary.JointBoundary.UnateFour.PrivateSplits.PairScan.JointClosure.hard_image_joint_fixed
+#print axioms CanonicalResidual.WideAuxiliary.JointBoundary.UnateFour.PrivateSplits.PairScan.JointClosure.joint_core_npHard
+#print axioms CanonicalResidual.WideAuxiliary.JointBoundary.UnateFour.PrivateSplits.PairScan.JointClosure.hard_image_survives_source
+#print axioms CanonicalResidual.WideAuxiliary.JointBoundary.UnateFour.PrivateSplits.PairScan.JointClosure.joint_source_image_npHard

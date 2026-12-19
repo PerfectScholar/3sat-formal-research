@@ -1,0 +1,32 @@
+import ResidualImplicationSyndromeScaffoldModNineProjectionNative
+import ResidualImplicationSyndromeScaffoldModNineProjectionReplay
+
+#print axioms CanonicalResidual.ModNineDense.Projection.lower_value
+#print axioms CanonicalResidual.ModNineDense.Projection.lower_of_lifted
+#print axioms CanonicalResidual.ModNineDense.Projection.lower_step
+#print axioms CanonicalResidual.ModNineDense.Projection.lift_step
+#print axioms CanonicalResidual.ModNineDense.Projection.record_eq
+#print axioms CanonicalResidual.ModNineDense.Projection.collect_exact
+#print axioms CanonicalResidual.ModNineDense.Projection.inflate_length
+#print axioms CanonicalResidual.ModNineDense.Projection.project_width
+#print axioms CanonicalResidual.ModNineDense.Projection.project_exact
+#print axioms CanonicalResidual.ModNineDense.Projection.record_size
+#print axioms CanonicalResidual.ModNineDense.Projection.collect_poly
+#print axioms CanonicalResidual.ModNineDense.Projection.inflate_poly
+#print axioms CanonicalResidual.ModNineDense.Projection.initial_poly
+#print axioms CanonicalResidual.ModNineDense.Projection.scatter_poly
+#print axioms CanonicalResidual.ModNineDense.Projection.checkedOutput_poly
+#print axioms CanonicalResidual.ModNineDense.Projection.project_poly
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.History.Scaffold.Periods.Counting.Nine.Projection.boolean_projects
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.History.Scaffold.Periods.Counting.Nine.Projection.learn_none
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.History.Scaffold.Periods.Counting.Nine.Projection.learn_sound
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.History.Scaffold.Periods.Counting.Nine.Projection.augment_exact
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.History.Scaffold.Periods.Counting.Nine.Projection.decideCNF_exact
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.History.Scaffold.Periods.Counting.Nine.Projection.decideCNF_retains
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.History.Scaffold.Periods.Counting.Nine.Projection.bank_poly
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.History.Scaffold.Periods.Counting.Nine.Projection.learn_poly
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.History.Scaffold.Periods.Counting.Nine.Projection.finish_poly
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.History.Scaffold.Periods.Counting.Nine.Projection.decideCNF_poly
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.History.Scaffold.Periods.Counting.Nine.Projection.Replay.newPins_sat
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.History.Scaffold.Periods.Counting.Nine.Projection.Replay.clash_has_nine_model
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.History.Scaffold.Periods.Counting.Nine.Projection.Replay.clash_compatible9

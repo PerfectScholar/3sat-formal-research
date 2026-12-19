@@ -1,0 +1,24 @@
+import ResidualImplicationSyndromeLeafHistoryComponentsNative
+import ResidualImplicationSyndromeLeafHistoryComponentsReplay
+
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.Partition.glue_agrees
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.Partition.layout_sat
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.History.Components.layout_permits
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.History.Components.combine_exact
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.History.Components.factor_exact
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.History.Components.factor_of_reports
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.History.Components.candidate_budget
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.History.Components.repair_sat
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.History.Components.solve_retains
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.History.Components.solve_exact
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.History.Components.solveRaw_exact
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.History.Components.solveWith_exact
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.History.Components.combine_poly
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.History.Components.gather_poly
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.History.Components.factor_poly
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.History.Components.reply_poly
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.History.Components.repair_poly
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.History.Components.finishPrior_poly
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.History.Components.solve_poly
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.History.Components.solveRaw_poly
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.History.Components.solveWith_poly

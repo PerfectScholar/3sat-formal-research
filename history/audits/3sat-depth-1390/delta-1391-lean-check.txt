@@ -1,0 +1,10 @@
+CanonicalResidual.PhaseJoin.AffineCoverTwoCuts.Learning.Iteration.ProjectedSource.LinearWitness.projected_linear_refuted :
+  CanonicalResidual.PhaseJoin.AffineCoverTwoCuts.Learning.Iteration.ProjectedSource.runCNF input = some false
+CanonicalResidual.PhaseJoin.AffineCoverTwoCuts.Learning.Iteration.ProjectedSource.LinearWitness.direct_route_abstains :
+  CanonicalResidual.PhaseJoin.AffineCoverTwoCuts.Learning.Iteration.runCNF input = none
+'CanonicalResidual.PhaseJoin.AffineCoverTwoCuts.Learning.Iteration.ProjectedSource.LinearWitness.projected_linear_refuted' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CanonicalResidual.PhaseJoin.AffineCoverTwoCuts.Learning.Iteration.ProjectedSource.LinearWitness.direct_route_abstains' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

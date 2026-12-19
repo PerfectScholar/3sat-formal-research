@@ -1,0 +1,11 @@
+CheckUniversalBounds.lean exit 0
+milestone77_cover: [propext, Classical.choice, Quot.sound]
+milestone81_cover: [propext, Classical.choice, Quot.sound]
+milestone156_cover: [propext, Classical.choice, Quot.sound]
+Alias.solveCNF_exact: [propext, Classical.choice, Quot.sound]
+Alias.solveCNF_poly: [propext, Classical.choice, Quot.sound]
+
+CheckCommonWitnesses.lean exit 0
+witness_77_79, witness_80, witness_81_83, witness_81_fixed_pivot, witness_82,
+witness_83, witness_84, witness_85, witness_86, witness_81_86_retired:
+  [propext, Classical.choice, Quot.sound]

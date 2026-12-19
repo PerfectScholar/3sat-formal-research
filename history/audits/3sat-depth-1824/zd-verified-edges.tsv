@@ -1,0 +1,17 @@
+milestone	left	right	delta	Lean evidence	scope
+82	autarky	binary	1	ResidualPureSweep.lean:prepare_sat; ResidualPureSweepNative.lean:prepared_lookahead_poly	純文字刪除後的原式直接交給已核驗的二元查找入口。
+90	probe	affine	1	ResidualAffineCertificate.lean:rejectWithHints_sound; ResidualAffineCertificateNative.lean:rejectWithHints_poly	固定深度探查核驗補入的子句，仿射辨識重讀增強後的原式。
+156	signed_alias	bucket	1	ResidualPhaseAlias.lean:step_exact; ResidualPhaseAliasRun.lean:solveCNF_poly	帶符號替換與有界邊界表輸出同一種因子網路狀態，後續消元接續該狀態。
+289	resolution	affine	1	ResidualPhaseNarrowAffine.lean:partial_exact; ResidualPhaseNarrowAffineNative.lean:partial_poly	追加短消解子句後再辨識仿射式。對照例中，追加的子句讓仿射反證得以成立。
+407	tables	affine	1	ResidualScopeAffineSamplesNative.lean:run_exact; ResidualScopeAffineSamplesNative.lean:run_poly	以重疊簽名取共同詞表的見證，證明採樣與完整相容詞表產生同一仿射包，接上仿射反證。
+705	signed_board	affine	1	ResidualSignedAffineFeedback.lean:attemptCNF_sound; ResidualSignedAffineFeedbackNative.lean:attemptCNF_poly	同一份三變數模型表同時產出二元關係與仿射式，把跨表消去得到的單位及帶符號關係寫回二元板。
+887	rook_price	complement	1	ResidualProbeSharedSeedPairCoverComplementJoinNative.lean:solve_exact; ResidualProbeSharedSeedPairCoverComplementJoinNative.lean:solve_poly	補圖分解產生帶外部付款的局部候選，每個候選交由既有列欄定價器檢查剩餘預算。
+1004	colour	affine	1	ResidualColourPairRigidAffineNative.lean:solve_cnf_exact; ResidualColourPairRigidAffineNative.lean:solve_cnf_poly	把著色各分支的色差限制投影到共用座標，證明可黏合的仿射摘要與原著色問題對應。
+1250	tickets	matching	1	ResidualChainMatchingNative.lean:solve_exact; ResidualChainMatchingNative.lean:solve_poly	把鏈上的需求和已核驗的負二元衝突轉成既有匹配器的清單，先接通有證據的拒絕路徑。
+1357	selectors	affine	1	ResidualMonotoneSelectorSharedNative.lean:runCNF_exact; ResidualMonotoneSelectorSharedNative.lean:runCNF_poly	把各選擇器分支的共用原式做一次仿射閉包，讓每個分支在共用狀態上加入自己的差額子句。
+1615	cofactor	affine	1	ResidualFourChoiceFeedbackAffineCacheNative.lean:solve_exact; ResidualFourChoiceFeedbackAffineCacheNative.lean:solve_poly	把已核驗仿射後果製成條件化二元資料，餵回原餘因子反饋迴圈。
+1647	bundle_components	syndrome	1	AffineConditionalSyndromeCoordinateComponentsNative.lean:attemptCNF_sound; AffineConditionalSyndromeCoordinateComponentsNative.lean:attemptCNF_poly	把校驗向量的活動座標當作共享資源，套用既有分組，各分量分別求和後再精確合成。
+1653	matching	syndrome	1	AffineConditionalSyndromeUnitMatchingNative.lean:attemptCNF_sound; AffineConditionalSyndromeUnitMatchingNative.lean:attemptCNF_poly	把基底座標下的單座標選項和轉成匹配清單，直接呼叫 #367 的 decideMatch。
+1674	syndrome	affine	1	outputs/ResidualLinearPacketSyndromeWedgeComponentReadout.lean:124; outputs/ResidualLinearPacketSyndromeWedgeComponentReadoutNative.lean:86	Pass an exact shared readout to Joint.solve.
+1675	syndrome	binary	1	outputs/ResidualLinearPacketSyndromeWedgeBinaryReadout.lean:34; outputs/ResidualLinearPacketSyndromeWedgeBinaryReadoutNative.lean:74	Translate each admitted packet to 2-CNF and run TwoSAT.solve.
+1707	binary	matching	0	outputs/ResidualWidePairCapacity.lean:68; outputs/ResidualWidePairCapacityNative.lean:98	Pass the exact closed compatibility graph to capacity matching.

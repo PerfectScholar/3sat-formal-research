@@ -1,0 +1,38 @@
+import AffineConditionalSyndromeBasisDirectSum
+import ReplaySyndromeBasisComponents1648
+
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.BasisComponents.coordinates_length
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.BasisComponents.decode_read
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.BasisComponents.decode_surjective
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.BasisComponents.hull_decode_bijective
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.BasisComponents.coordinate_read
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.BasisComponents.choices_translate
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.BasisComponents.normalize_exact
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.BasisComponents.normalize_width
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.BasisComponents.transform_exact
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.BasisComponents.outside_basis
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.BasisComponents.attempt_sound
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.BasisComponents.direct_sum_coordinates
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.BasisComponents.hull_preserves_direct_sum
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.BasisComponents.attempt_total_localCuts
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.BasisComponents.withoutDirection_poly
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.BasisComponents.coordinates_poly
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.BasisComponents.transform_poly
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.BasisComponents.attempt_poly
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.BasisComponents.solve_sound
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.BasisComponents.solve_retains
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.BasisComponents.solve_poly
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.BasisComponents.Replay.shear_length
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.BasisComponents.Replay.shear_involutive
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.BasisComponents.Replay.shearMap_involutive
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.BasisComponents.Replay.replay_mixed_connected
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.BasisComponents.Replay.replay_basis_recovers_three
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.BasisComponents.Replay.replay_basis_decides_mixed
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.BasisComponents.Replay.replay_offsets_absorbed
+#print axioms CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Representatives.Syndrome.Closure.BasisSplit.attempt_sound
+#print axioms CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Representatives.Syndrome.Closure.BasisSplit.attempt_retains
+#print axioms CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Representatives.Syndrome.Closure.BasisSplit.attempt_poly
+#print axioms CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Representatives.Syndrome.Closure.BasisSplit.attemptCNF_sound
+#print axioms CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Representatives.Syndrome.Closure.BasisSplit.attemptCNF_poly
+#print axioms CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Representatives.Syndrome.Closure.BasisSplit.P_eq_NP_if_total
+

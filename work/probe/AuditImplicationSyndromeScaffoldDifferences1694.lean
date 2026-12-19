@@ -1,0 +1,47 @@
+import ResidualImplicationSyndromeScaffoldDifferencesNative
+import ResidualImplicationSyndromeScaffoldDifferencesReplay
+
+#print axioms CanonicalResidual.ModThreeDense.pivot_lead
+#print axioms CanonicalResidual.ModThreeDense.holds_cons_iff
+#print axioms CanonicalResidual.ModThreeDense.value_cons
+#print axioms CanonicalResidual.ModThreeDense.solveHead_spec
+#print axioms CanonicalResidual.ModThreeDense.substitute_value
+#print axioms CanonicalResidual.ModThreeDense.rowCoeffs_poly
+#print axioms CanonicalResidual.ModThreeDense.rowRhs_poly
+#print axioms CanonicalResidual.ModThreeDense.rowLead_poly
+#print axioms CanonicalResidual.ModThreeDense.rowDrop_poly
+#print axioms CanonicalResidual.ModThreeDense.row_size_mono
+#print axioms CanonicalResidual.ModThreeDense.pivotOf_poly
+#print axioms CanonicalResidual.ModThreeDense.eliminate_poly
+#print axioms CanonicalResidual.ModThreeDense.substitute_poly
+#print axioms CanonicalResidual.ModThreeDense.Signatures.forward_rows
+#print axioms CanonicalResidual.ModThreeDense.Signatures.prepare_exact
+#print axioms CanonicalResidual.ModThreeDense.Signatures.signature_exact
+#print axioms CanonicalResidual.ModThreeDense.Signatures.trace_length
+#print axioms CanonicalResidual.ModThreeDense.Signatures.normal_length
+#print axioms CanonicalResidual.ModThreeDense.Signatures.normal_value
+#print axioms CanonicalResidual.ModThreeDense.Signatures.normal_mask
+#print axioms CanonicalResidual.ModThreeDense.Signatures.choose_free
+#print axioms CanonicalResidual.ModThreeDense.Signatures.difference_exact
+#print axioms CanonicalResidual.ModThreeDense.Signatures.collect_poly
+#print axioms CanonicalResidual.ModThreeDense.Signatures.prepare_poly
+#print axioms CanonicalResidual.ModThreeDense.Signatures.record_size
+#print axioms CanonicalResidual.ModThreeDense.Signatures.signature_poly
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.History.Scaffold.Periods.Counting.Differences.basis_width
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.History.Scaffold.Periods.Counting.Differences.basis_value
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.History.Scaffold.Periods.Counting.Differences.learn_none
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.History.Scaffold.Periods.Counting.Differences.report_sound
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.History.Scaffold.Periods.Counting.Differences.learn_sound
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.History.Scaffold.Periods.Counting.Differences.clash_sound
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.History.Scaffold.Periods.Counting.Differences.three_offsets_clash
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.History.Scaffold.Periods.Counting.Differences.augment_exact
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.History.Scaffold.Periods.Counting.Differences.finish_exact
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.History.Scaffold.Periods.Counting.Differences.decideCNF_exact
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.History.Scaffold.Periods.Counting.Differences.decideCNF_retains
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.History.Scaffold.Periods.Counting.Differences.entries_poly
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.History.Scaffold.Periods.Counting.Differences.report_poly
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.History.Scaffold.Periods.Counting.Differences.units_poly
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.History.Scaffold.Periods.Counting.Differences.learn_poly
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.History.Scaffold.Periods.Counting.Differences.finish_poly
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.History.Scaffold.Periods.Counting.Differences.decideCNF_poly
+#print axioms CanonicalResidual.ImplicationSyndrome.SharedFrame.LeafMessages.History.Scaffold.Periods.Counting.Differences.Replay.twoOffsets_sat

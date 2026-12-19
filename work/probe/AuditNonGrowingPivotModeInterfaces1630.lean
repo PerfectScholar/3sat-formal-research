@@ -1,0 +1,30 @@
+import ResidualNonGrowingPivotModeInterfaceNative
+import ResidualNonGrowingPivotModeThreePorts
+import ReplayNonGrowingPivotModeInterfaces1630
+
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.Interfaces.mem_regions
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.Interfaces.region_covers
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.Interfaces.region_phase
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.Interfaces.toggle_phase
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.Interfaces.uniform_phase
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.Interfaces.trial_exact
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.Interfaces.pairSummary_exact
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.Interfaces.pair_extension
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.Interfaces.summary_extension
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.Interfaces.exported_exact
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.Interfaces.assemble
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.Interfaces.board_exact
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.Interfaces.solve_exact
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.Interfaces.attemptCNF_exact
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.Interfaces.regions_poly
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.Interfaces.exported_poly
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.Interfaces.interfaces_poly
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.Interfaces.solve_poly
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.Interfaces.attemptCNF_poly
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.Interfaces.ThreePorts.packet_projection
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.Interfaces.ThreePorts.no_exact_XOR
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.Interfaces.Replay.old_mixed_now_decides
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.Interfaces.Replay.two_ports_incompatible
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.Interfaces.Replay.two_ports_compatible
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.Interfaces.Replay.raw_both_verdicts
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.Interfaces.Replay.wide_declines

@@ -1,0 +1,32 @@
+import ReplaySyndromeMixedMatching1654
+
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.frontierAfter_poly
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.MixedMatching.partition_perm
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.MixedMatching.ordinary_shape
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.MixedMatching.collect_eq
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.MixedMatching.collectFrom_exact
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.MixedMatching.attempt_sound
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.MixedMatching.collectFrom_within
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.MixedMatching.attempt_within
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.MixedMatching.budget_of_rank
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.MixedMatching.ordinary_poly
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.MixedMatching.exceptional_poly
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.MixedMatching.collect_poly
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.MixedMatching.finish_poly
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.MixedMatching.attempt_poly
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.MixedMatching.adaptive_poly
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.MixedMatching.adaptive_within_log
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.MixedMatching.adaptive_within_rank
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.MixedMatching.attemptInBasis_sound
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.MixedMatching.attemptInBasis_poly
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.MixedMatching.solve_sound
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.MixedMatching.solve_retains
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.MixedMatching.solve_poly
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.MixedMatching.Replay.repeated_states
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.MixedMatching.Replay.decisions
+#print axioms BooleanWitnessAlgebra.Conditional.Syndrome.MixedMatching.Replay.private_coordinates
+#print axioms CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Representatives.Syndrome.Closure.MixedSplit.attempt_poly
+#print axioms CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Representatives.Syndrome.Closure.MixedSplit.attemptCNF_sound
+#print axioms CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Representatives.Syndrome.Closure.MixedSplit.attemptCNF_retains
+#print axioms CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Representatives.Syndrome.Closure.MixedSplit.attemptCNF_poly
+#print axioms CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Representatives.Syndrome.Closure.MixedSplit.P_eq_NP_if_total

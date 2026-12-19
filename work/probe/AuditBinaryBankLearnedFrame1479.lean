@@ -1,0 +1,44 @@
+import ResidualBinaryBankLearnedFrameScope
+import ResidualBinaryBankLearnedFrameControls
+
+#print axioms CanonicalResidual.BinaryBankHull.LearnedFrame.Outside.frame_width
+#print axioms CanonicalResidual.BinaryBankHull.LearnedFrame.Outside.frame_sound
+#print axioms CanonicalResidual.BinaryBankHull.LearnedFrame.Outside.frame_vars
+#print axioms CanonicalResidual.BinaryBankHull.LearnedFrame.banks_width
+#print axioms CanonicalResidual.BinaryBankHull.LearnedFrame.banks_size
+#print axioms CanonicalResidual.BinaryBankHull.LearnedFrame.banks_model
+#print axioms CanonicalResidual.BinaryBankHull.LearnedFrame.contextual_check_iff
+#print axioms CanonicalResidual.BinaryBankHull.LearnedFrame.contextual_summary_complete
+#print axioms CanonicalResidual.BinaryBankHull.LearnedFrame.finish_exact
+#print axioms CanonicalResidual.BinaryBankHull.LearnedFrame.narrowPass_spec
+#print axioms CanonicalResidual.BinaryBankHull.LearnedFrame.narrowPass_exact
+#print axioms CanonicalResidual.BinaryBankHull.LearnedFrame.narrowPass_projects
+#print axioms CanonicalResidual.BinaryBankHull.LearnedFrame.narrowPass_sat
+#print axioms CanonicalResidual.BinaryBankHull.LearnedFrame.narrowPass_wide_rows
+#print axioms CanonicalResidual.BinaryBankHull.LearnedFrame.narrowPass_width
+#print axioms CanonicalResidual.BinaryBankHull.LearnedFrame.widthCheck_exact
+#print axioms CanonicalResidual.BinaryBankHull.LearnedFrame.decideAt_exact
+#print axioms CanonicalResidual.BinaryBankHull.LearnedFrame.bank_scope
+#print axioms CanonicalResidual.BinaryBankHull.LearnedFrame.narrowPass_scope
+#print axioms CanonicalResidual.BinaryBankHull.LearnedFrame.narrowPass_drops
+#print axioms CanonicalResidual.BinaryBankHull.LearnedFrame.frame_poly
+#print axioms CanonicalResidual.BinaryBankHull.LearnedFrame.banks_poly
+#print axioms CanonicalResidual.BinaryBankHull.LearnedFrame.finish_poly
+#print axioms CanonicalResidual.BinaryBankHull.LearnedFrame.tryProject_poly
+#print axioms CanonicalResidual.BinaryBankHull.LearnedFrame.decideAt_poly
+#print axioms CanonicalResidual.BinaryBankHull.LearnedFrame.scan_exact
+#print axioms CanonicalResidual.BinaryBankHull.LearnedFrame.scan_covers
+#print axioms CanonicalResidual.BinaryBankHull.LearnedFrame.scan_poly
+#print axioms CanonicalResidual.BinaryBankHull.LearnedFrame.solve_exact
+#print axioms CanonicalResidual.BinaryBankHull.LearnedFrame.solve_poly
+#print axioms CanonicalResidual.BinaryBankHull.LearnedFrame.Controls.fixture_shape
+#print axioms CanonicalResidual.BinaryBankHull.LearnedFrame.Controls.fixture_exterior
+#print axioms CanonicalResidual.BinaryBankHull.LearnedFrame.Controls.old_entries_decline
+#print axioms CanonicalResidual.BinaryBankHull.LearnedFrame.Controls.opposite_learns_guard
+#print axioms CanonicalResidual.BinaryBankHull.LearnedFrame.Controls.opposite_recognized
+#print axioms CanonicalResidual.BinaryBankHull.LearnedFrame.Controls.opposite_decides
+#print axioms CanonicalResidual.BinaryBankHull.LearnedFrame.Controls.opposite_scan
+#print axioms CanonicalResidual.BinaryBankHull.LearnedFrame.Controls.same_sign_not_representable
+#print axioms CanonicalResidual.BinaryBankHull.LearnedFrame.Controls.same_sign_declines
+#print axioms CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Matching.Hardness.Bounded.ComponentDeficit.SignedQuotient.probeLearnedFrame_exact
+#print axioms CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Matching.Hardness.Bounded.ComponentDeficit.SignedQuotient.probeLearnedFrame_poly

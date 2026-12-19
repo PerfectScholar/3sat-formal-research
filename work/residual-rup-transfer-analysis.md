@@ -1,0 +1,20 @@
+# Composition and query cost of RUP propagation summaries
+
+Milestone #265 asks when a fixed unit-propagation sequence can be replaced by a shared summary, and what that replacement can save. A summary consists of the literals that must already be blocked and the literals that will be blocked after the sequence. For two summaries with sets `(N₁, G₁)` and `(N₂, G₂)`, their composition has sets `(N₁ ∪ (N₂ ∖ G₁), G₁ ∪ G₂)`. `Transfer.admits_thenDo` and `Transfer.adds_thenDo` prove these are the exact admission and output relations. `verify_eq_admits_fold` proves that a fixed annotated RUP chain ending in a specified conflict is accepted exactly when its folded summary is admitted. `Transfer.no_new_requirements_iff` shows that extending a chain leaves the admission test equivalent for all initial fact sets precisely when `N₂ ⊆ N₁ ∪ G₁`.
+
+The cost model in `FactQuery` charges one read for asking whether a literal is blocked. The chain and its summary are fixed before the blocked set is supplied. Every exact deterministic decision tree must query each distinct element of the required set on its all-yes path. Otherwise a finite blocked set containing that path and the required literals and the same set with the omitted literal removed give identical answers along the path and require opposite decisions. Testing the distinct required literals attains this worst-case read count. The bound counts membership queries to an unknown blocked set. Models with access to an encoded set or extra information about its contents can have other operations and costs.
+
+For the actual certificate extension from 3,072 to 4,096 derived rows, the input and target IDs are identical in the two replays. The interval has 1,024 additions with original IDs 24,504 through 34,636, and 18,547 unit uses plus 1,024 final conflicts. The 9,032 disjoint adjacent pairs contain 5,016 distinct sequences. The generator compiles the 229 pairs that occur at least six times and uses them 2,774 times. The original replay tests 34,155 nonpivot parent literals against the blocked set. The shared replay tests 31,781 summary or single-unit prerequisites. The 2,374 saved checks exclude the common target initialization and conflict checks. Pair certification reads the parents of every compiled pair (1,010 literal positions) and also compares the summary, de-duplicates lists, and builds the dictionary. Pair uses perform a balanced-tree lookup and still insert the literals supplied by the summary.
+
+Lean checks each compiled pair against the same clause database and each amended replay against its prior clauses and final conflict. Both assembled theorems prove 4,096 derived rows from the original source, with only `propext`, `Classical.choice`, and `Quot.sound`. The two runs share the new database, which compiled in 24.91 s, and the extraction and identification phase, which took 12.43 s. With four workers and the same 128-addition parts and 16-addition chunks, the raw proof took 88.98 s and emitted 201,843 proof-source bytes beyond the common data. The shared proof including dictionary construction took 108.90 s and emitted 495,010 such bytes. The lower prerequisite read count yielded a longer total kernel run in this sample. The measurements are single local runs.
+
+With the #264 artifacts present, replay from the workspace root:
+
+```powershell
+pwsh -NoProfile -File work/check-research-lean.ps1 -Source outputs/ResidualRupTransfer.lean
+pwsh -NoProfile -File work/check-research-lean.ps1 -Source outputs/ResidualRupSharedPairs.lean
+pwsh -NoProfile -File work/check-research-lean.ps1 -Source outputs/ResidualRupTransferQuery.lean
+python -B work/monotone-four-certificate/check_shared_rup_pairs.py outputs/CoupledSharedPairs4096 --resume outputs/CoupledRootedTrie3072/ResidualCoupledRootedTrie3072Data.lean --baseline
+```
+
+The finite refutation still has 230,630 derivation rows after this prefix, including the final empty clause. The query bound is for a given propagation chain. The uniform fixed-polynomial worst-case bit-time solver for arbitrary 3-SAT remains unproved.

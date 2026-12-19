@@ -1,0 +1,16 @@
+import ReplayImplicationSyndrome1682
+
+#print axioms CanonicalResidual.ImplicationSyndrome.closure_closed
+#print axioms CanonicalResidual.ImplicationSyndrome.closure_eq
+#print axioms CanonicalResidual.ImplicationSyndrome.few_generators
+#print axioms CanonicalResidual.ImplicationSyndrome.Binary.model_closed
+#print axioms CanonicalResidual.ImplicationSyndrome.Binary.model_down
+#print axioms CanonicalResidual.ImplicationSyndrome.Binary.bits_change
+#print axioms CanonicalResidual.ImplicationSyndrome.Binary.binary_signature_exact
+#print axioms CanonicalResidual.ImplicationSyndrome.Binary.pinList_exact
+#print axioms CanonicalResidual.ImplicationSyndrome.Binary.pinList_width
+#print axioms CanonicalResidual.ImplicationSyndrome.Binary.materialize_exact
+#print axioms CanonicalResidual.ImplicationSyndrome.Binary.materialize_model
+#print axioms CanonicalResidual.ImplicationSyndrome.Binary.search_exact
+#print axioms CanonicalResidual.ImplicationSyndrome.Binary.candidate_count
+#print axioms CanonicalResidual.ImplicationSyndrome.Binary.Replay.finiteSAT_oracle

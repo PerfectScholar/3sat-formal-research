@@ -1,0 +1,20 @@
+import ReplayChainResourceMatchingObstruction1623
+
+open CanonicalResidual.SemanticSupport.ChoiceMatching.Relations
+open CanonicalResidual.ChainMatching.Resources
+open CanonicalResidual.ChainMatching.Resources.Lifting.Hardness
+
+#print axioms not_closed_iff_obstruction
+#print axioms local_of_scheme
+#print axioms local_label_scheme
+#print axioms scheme_iff_local
+#print axioms verified_false_iff_obstruction
+#print axioms collisionCompatibility_symm
+#print axioms attempt_isSome_iff_local
+#print axioms attempt_none_iff_obstruction
+#print axioms opposite_rows_iff_local
+#print axioms inspect_returns_iff_opposite_rows
+#print axioms inspect_returns_iff_mixed_signs_once
+#print axioms ObstructionTests.alternating_path_certificate
+#print axioms ObstructionTests.triple_test_alone_passes
+#print axioms ObstructionTests.removing_middle_conflict_restores_matching

@@ -1,0 +1,26 @@
+import ReplayLinearPacketCycleHardness1636
+
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.LinearPacket.triple_names
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.LinearPacket.labelFrame_regular
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.LinearPacket.Hardness.normalize_shape
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.LinearPacket.Hardness.normalize_edges
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.LinearPacket.Hardness.normalize_linear
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.LinearPacket.Hardness.normalize_positive
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.LinearPacket.Hardness.normalize_sat
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.LinearPacket.Hardness.source_shape
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.LinearPacket.Hardness.source_linear
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.LinearPacket.Hardness.source_exact
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.LinearPacket.Hardness.normalize_poly
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.LinearPacket.Hardness.source_poly
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.LinearPacket.Hardness.cycleImage_poly
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.LinearPacket.Hardness.cycleImage_regular
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.LinearPacket.Hardness.cycleImage_ordinary_sat
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.LinearPacket.Hardness.cycleImage_exact
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.LinearPacket.Hardness.threeSAT_to_regularJoint
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.LinearPacket.Hardness.regularJoint_npHard
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.LinearPacket.Hardness.P_eq_NP_of_image_solver
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.LinearPacket.Hardness.P_eq_NP_of_regular_solver
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.LinearPacket.Hardness.Replay.normalizes_duplicate_supports
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.LinearPacket.Hardness.Replay.opposite_joint_answers
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.LinearPacket.Hardness.Replay.controls_ordinary_sat
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.LinearPacket.Hardness.Replay.both_regular

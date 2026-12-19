@@ -1,0 +1,25 @@
+import ResidualNonGrowingPivotThreeTableNative
+import ReplayNonGrowingPivotThreeTable1631
+
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.Interfaces.ThreeTable.writeCode_exact
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.Interfaces.ThreeTable.nonAffine_code
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.Interfaces.ThreeTable.at_most_two_rows
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.Interfaces.ThreeTable.table_exact
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.Interfaces.ThreeTable.table_extension
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.Interfaces.ThreeTable.lower_exact
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.Interfaces.ThreeTable.threeSummary_exact
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.Interfaces.ThreeTable.affineRows_exact
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.Interfaces.ThreeTable.localSummary_exact
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.Interfaces.ThreeTable.joined_exact
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.Interfaces.ThreeTable.solve_exact
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.Interfaces.ThreeTable.attemptCNF_exact
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.Interfaces.ThreeTable.table_poly
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.Interfaces.ThreeTable.writeCode_poly
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.Interfaces.ThreeTable.localSummary_poly
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.Interfaces.ThreeTable.joined_poly
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.Interfaces.ThreeTable.solve_poly
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.Interfaces.ThreeTable.attemptCNF_poly
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.Interfaces.ThreeTable.Replay.old_verdicts
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.Interfaces.ThreeTable.Replay.mixed_survives
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.Interfaces.ThreeTable.Replay.raw_verdicts
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.Interfaces.ThreeTable.Replay.replay_answers

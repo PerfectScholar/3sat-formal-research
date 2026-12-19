@@ -1,0 +1,6 @@
+CheckUniversalBounds.lean exit 0
+milestone77_cover: [propext, Classical.choice, Quot.sound]
+milestone81_cover: [propext, Classical.choice, Quot.sound]
+milestone156_cover: [propext, Classical.choice, Quot.sound]
+Alias.solveCNF_exact: [propext, Classical.choice, Quot.sound]
+Alias.solveCNF_poly: [propext, Classical.choice, Quot.sound]

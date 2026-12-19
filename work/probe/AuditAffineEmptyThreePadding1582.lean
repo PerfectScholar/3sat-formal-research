@@ -1,0 +1,25 @@
+import ResidualAffineEmptyThreePaddingNative
+import ResidualAffineEmptyThreePaddingPigeonhole
+
+#print axioms CanonicalResidual.AffineEmptyThreeEncoding.transfer_refutation
+#print axioms CanonicalResidual.AffineEmptyThreeEncoding.Padding.build_length_le
+#print axioms CanonicalResidual.AffineEmptyThreeEncoding.Padding.fill_shape
+#print axioms CanonicalResidual.AffineEmptyThreeEncoding.Padding.padded_shape
+#print axioms CanonicalResidual.AffineEmptyThreeEncoding.Padding.fill_eval
+#print axioms CanonicalResidual.AffineEmptyThreeEncoding.Padding.padded_eval
+#print axioms CanonicalResidual.AffineEmptyThreeEncoding.Padding.padded_satisfiable
+#print axioms CanonicalResidual.AffineEmptyThreeEncoding.Padding.padded_width_back
+#print axioms CanonicalResidual.AffineEmptyThreeEncoding.Padding.padded_width_forward
+#print axioms CanonicalResidual.AffineEmptyThreeEncoding.Padding.encode_width_forward
+#print axioms CanonicalResidual.AffineEmptyThreeEncoding.Padding.build_shape
+#print axioms CanonicalResidual.AffineEmptyThreeEncoding.Padding.build_satisfiable
+#print axioms CanonicalResidual.AffineEmptyThreeEncoding.Padding.build_width_iff
+#print axioms CanonicalResidual.AffineEmptyThreeEncoding.Padding.padded_poly
+#print axioms CanonicalResidual.AffineEmptyThreeEncoding.Padding.build_poly
+#print axioms CanonicalResidual.AffineEmptyThreeEncoding.Padding.pigeonhole_shape
+#print axioms CanonicalResidual.AffineEmptyThreeEncoding.Padding.family_normal_form
+#print axioms CanonicalResidual.AffineEmptyThreeEncoding.Padding.family_unsat
+#print axioms CanonicalResidual.AffineEmptyThreeEncoding.Padding.family_width_lower
+#print axioms CanonicalResidual.AffineEmptyThreeEncoding.Padding.family_mixed_declines
+#print axioms CanonicalResidual.AffineEmptyThreeEncoding.Padding.exact_seven_pigeons_six_holes
+#print axioms CanonicalResidual.AffineEmptyThreeEncoding.Padding.exact_seven_pigeons_six_holes_count

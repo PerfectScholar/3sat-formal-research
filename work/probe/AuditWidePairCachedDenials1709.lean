@@ -1,0 +1,27 @@
+import ResidualWidePairCachedDenialsBudget
+import ResidualWidePairCachedDenialsNative
+import ResidualWidePairCachedDenialsReplay
+
+#print axioms CanonicalResidual.WidePairSupport.CachedDenials.restrict_key
+#print axioms CanonicalResidual.WidePairSupport.CachedDenials.learns_key
+#print axioms CanonicalResidual.WidePairSupport.CachedDenials.base_shortcut
+#print axioms CanonicalResidual.WidePairSupport.CachedDenials.hits_nodup
+#print axioms CanonicalResidual.WidePairSupport.CachedDenials.hits_exact
+#print axioms CanonicalResidual.WidePairSupport.CachedDenials.learned_eq
+#print axioms CanonicalResidual.WidePairSupport.CachedDenials.enrich_eq
+#print axioms CanonicalResidual.WidePairSupport.CachedDenials.decideCNF_eq
+#print axioms CanonicalResidual.WidePairSupport.CachedDenials.decideCNF_exact
+#print axioms CanonicalResidual.WidePairSupport.CachedDenials.keys_bound
+#print axioms CanonicalResidual.WidePairSupport.CachedDenials.liveKeys_bound
+#print axioms CanonicalResidual.WidePairSupport.CachedDenials.key_poly
+#print axioms CanonicalResidual.WidePairSupport.CachedDenials.viable_poly
+#print axioms CanonicalResidual.WidePairSupport.CachedDenials.keys_poly
+#print axioms CanonicalResidual.WidePairSupport.CachedDenials.answer_poly
+#print axioms CanonicalResidual.WidePairSupport.CachedDenials.hits_poly
+#print axioms CanonicalResidual.WidePairSupport.CachedDenials.learned_poly
+#print axioms CanonicalResidual.WidePairSupport.CachedDenials.enrich_poly
+#print axioms CanonicalResidual.WidePairSupport.CachedDenials.afterInspect_poly
+#print axioms CanonicalResidual.WidePairSupport.CachedDenials.decideCNF_poly
+#print axioms CanonicalResidual.WidePairSupport.CachedDenials.Replay.same_variable_control
+#print axioms CanonicalResidual.WidePairSupport.CachedDenials.Replay.opposite_not_shortcut
+#print axioms CanonicalResidual.WidePairSupport.CachedDenials.Replay.binary_shortcut_control

@@ -1,0 +1,15 @@
+import ReplayCoordinateSum1752
+
+#print axioms CanonicalResidual.ModThreeDense.PairMasks.ResidueReadouts.CoordinateSum.step_zero_sum
+#print axioms CanonicalResidual.ModThreeDense.PairMasks.ResidueReadouts.CoordinateSum.normal_sum
+#print axioms CanonicalResidual.ModThreeDense.PairMasks.ResidueReadouts.CoordinateSum.counts_sum
+#print axioms CanonicalResidual.ModThreeDense.PairMasks.ResidueReadouts.CoordinateSum.board_coordinate_sum
+#print axioms CanonicalResidual.ModThreeDense.PairMasks.ResidueReadouts.CoordinateSum.prepared_board_coordinate_sum
+#print axioms CanonicalResidual.ModThreeDense.PairMasks.ResidueReadouts.CoordinateSum.atom_sum
+#print axioms CanonicalResidual.ModThreeDense.PairMasks.ResidueReadouts.CoordinateSum.board_dense_support_incompatible
+#print axioms CanonicalResidual.ModThreeDense.PairMasks.ResidueReadouts.CoordinateSum.collapse_sum
+#print axioms CanonicalResidual.ModThreeDense.PairMasks.ResidueReadouts.CoordinateSum.zero_sum_requires_signed_change
+#print axioms CanonicalResidual.ModThreeDense.PairMasks.ResidueReadouts.CoordinateSum.Replay.pinned_fork_replay
+#print axioms CanonicalResidual.ModThreeDense.PairMasks.ResidueReadouts.CoordinateSum.Replay.fixed_coordinate_replay
+#print axioms CanonicalResidual.ModThreeDense.PairMasks.ResidueReadouts.CoordinateSum.Replay.pinned_fork_extra_constraint
+#print axioms CanonicalResidual.ModThreeDense.PairMasks.ResidueReadouts.CoordinateSum.Replay.pinned_fork_satisfiable

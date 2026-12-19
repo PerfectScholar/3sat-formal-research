@@ -1,0 +1,14 @@
+import ReplayCompanionSquarePaddingExact1621
+
+open CanonicalResidual.CompanionSquare
+
+#print axioms source_of_support
+#print axioms forces_source_unit
+#print axioms contract_units_exact
+#print axioms contract_keeps_packet_iff
+#print axioms contract_rows_exact
+#print axioms pigeonhole_unique_wide
+#print axioms pigeonhole_no_unit_in_wide
+#print axioms pigeonhole_contract_rows_exact
+#print axioms PaddingExactTests.native_square_adds_unit
+#print axioms PaddingExactTests.zero_holes_matcher_misses_empty

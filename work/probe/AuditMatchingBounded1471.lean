@@ -1,0 +1,34 @@
+import ResidualCNFParityEliminationMatchingBounded
+import ResidualCNFParityEliminationMatchingHardnessBarrier
+
+#print axioms CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Matching.Hardness.width_of_exact
+#print axioms CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Matching.Hardness.emit_forward_width
+#print axioms CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Matching.Hardness.emit_backward_width
+#print axioms CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Matching.Hardness.origin_bounds
+#print axioms CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Matching.Hardness.support_catalog
+#print axioms CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Matching.Hardness.covered_triangle
+#print axioms CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Matching.Hardness.chord_of_triangle
+#print axioms CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Matching.Hardness.row_vars
+#print axioms CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Matching.Hardness.row_three
+#print axioms CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Matching.Hardness.board_disjoint
+#print axioms CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Matching.Hardness.emitted_ready
+#print axioms CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Matching.Hardness.Bounded.absent_mem
+#print axioms CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Matching.Hardness.Bounded.guard_eval
+#print axioms CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Matching.Hardness.Bounded.guarded_sat
+#print axioms CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Matching.Hardness.Bounded.guarded_shape
+#print axioms CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Matching.Hardness.Bounded.guarded_support
+#print axioms CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Matching.Hardness.Bounded.guarded_board
+#print axioms CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Matching.Hardness.Bounded.guarded_frame
+#print axioms CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Matching.Hardness.Bounded.guarded_ready
+#print axioms CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Matching.Hardness.Bounded.live_origin
+#print axioms CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Matching.Hardness.Bounded.guarded_small_components
+#print axioms CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Matching.Hardness.Bounded.absent_poly
+#print axioms CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Matching.Hardness.Bounded.guarded_poly
+#print axioms CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Matching.Hardness.Bounded.split_bounds
+#print axioms CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Matching.Hardness.Bounded.boundedImage_poly
+#print axioms CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Matching.Hardness.Bounded.boundedImage_keeps_class
+#print axioms CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Matching.Hardness.Bounded.boundedImage_exact
+#print axioms CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Matching.Hardness.Bounded.smallPositive_npHard
+#print axioms CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Matching.Hardness.Bounded.P_eq_NP_if_decides_small
+#print axioms CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Matching.Hardness.Bounded.exact_distinct_control
+#print axioms CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Matching.Hardness.Bounded.guarded_binary_control

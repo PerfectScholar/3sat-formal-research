@@ -1,0 +1,653 @@
+{
+  "snapshot": 2465,
+  "count": 534,
+  "missing": [],
+  "top": {
+    "module": "ResidualNAEQuadraticSignedBalanceDirectCNF",
+    "name": "P_eq_NP_of_positive_coverage",
+    "full": "CanonicalResidual.NAE.QuadraticStar.Batch.ParityCore.SignedClique.BalanceExchange.WidePortObstruction.Cubes.Direct.P_eq_NP_of_positive_coverage",
+    "number": 2457,
+    "line": 178,
+    "lo": 104,
+    "hi": 104,
+    "chain": [
+      [
+        "ResidualNAEQuadraticSignedBalanceDirectCNF",
+        "CanonicalResidual.NAE.QuadraticStar.Batch.ParityCore.SignedClique.BalanceExchange.WidePortObstruction.Cubes.Direct.P_eq_NP_of_positive_coverage"
+      ],
+      [
+        "ResidualNAEQuadraticSignedBalanceDirectCNF",
+        "CanonicalResidual.NAE.QuadraticStar.Batch.ParityCore.SignedClique.BalanceExchange.WidePortObstruction.Cubes.Direct.accept_poly"
+      ],
+      [
+        "ResidualNAEQuadraticSignedBalanceDirectCNF",
+        "CanonicalResidual.NAE.QuadraticStar.Batch.ParityCore.SignedClique.BalanceExchange.WidePortObstruction.Cubes.Direct.decide_poly"
+      ],
+      [
+        "ResidualNAEQuadraticSignedBalanceFourPortFixed",
+        "CanonicalResidual.NAE.QuadraticStar.Batch.ParityCore.SignedClique.BalanceExchange.FourPortProjection.Search.Fixed.solve_poly"
+      ],
+      [
+        "ResidualNAEQuadraticSignedBalanceFourPortSearchNative",
+        "CanonicalResidual.NAE.QuadraticStar.Batch.ParityCore.SignedClique.BalanceExchange.FourPortProjection.Search.joint_poly"
+      ],
+      [
+        "ResidualNAEQuadraticSignedBalanceFourPortSearchNative",
+        "CanonicalResidual.NAE.QuadraticStar.Batch.ParityCore.SignedClique.BalanceExchange.FourPortProjection.Search.plan_poly"
+      ],
+      [
+        "ResidualNAEQuadraticSignedBalanceFourPortSearchNative",
+        "CanonicalResidual.NAE.QuadraticStar.Batch.ParityCore.SignedClique.BalanceExchange.FourPortProjection.Search.choose_poly"
+      ],
+      [
+        "ResidualNAEQuadraticSignedBalanceFourPortSearchNative",
+        "CanonicalResidual.NAE.QuadraticStar.Batch.ParityCore.SignedClique.BalanceExchange.FourPortProjection.Search.trial_poly"
+      ],
+      [
+        "ResidualNAEQuadraticSignedBalanceFourPortAggregateNative",
+        "CanonicalResidual.NAE.QuadraticStar.Batch.ParityCore.SignedClique.BalanceExchange.FourPortProjection.Aggregate.rewrite_at_poly"
+      ],
+      [
+        "ResidualNAEQuadraticSignedBalanceFourPortAggregateNative",
+        "CanonicalResidual.NAE.QuadraticStar.Batch.ParityCore.SignedClique.BalanceExchange.FourPortProjection.Aggregate.reports_poly"
+      ],
+      [
+        "ResidualNAEQuadraticSignedBalanceFourPortProjectionNative",
+        "CanonicalResidual.NAE.QuadraticStar.Batch.ParityCore.SignedClique.BalanceExchange.FourPortProjection.mask_poly"
+      ],
+      [
+        "ResidualNAEQuadraticSignedBalanceFourPortProjectionNative",
+        "CanonicalResidual.NAE.QuadraticStar.Batch.ParityCore.SignedClique.BalanceExchange.FourPortProjection.inspect_poly"
+      ],
+      [
+        "ResidualNAEQuadraticSignedBalanceFourPortProjectionNative",
+        "CanonicalResidual.NAE.QuadraticStar.Batch.ParityCore.SignedClique.BalanceExchange.FourPortProjection.local_query_poly"
+      ],
+      [
+        "ResidualNAEQuadraticSignedBalanceTripleProjectionFixedNative",
+        "CanonicalResidual.NAE.QuadraticStar.Batch.ParityCore.SignedClique.BalanceExchange.TripleProjection.Search.Fixed.solve_poly"
+      ],
+      [
+        "ResidualNAEQuadraticSignedBalanceTripleProjectionFixedNative",
+        "CanonicalResidual.NAE.QuadraticStar.Batch.ParityCore.SignedClique.BalanceExchange.TripleProjection.Search.Fixed.joint_poly"
+      ],
+      [
+        "ResidualNAEQuadraticSignedBalanceTripleProjectionSearchNative",
+        "CanonicalResidual.NAE.QuadraticStar.Batch.ParityCore.SignedClique.BalanceExchange.TripleProjection.Search.plan_poly"
+      ],
+      [
+        "ResidualNAEQuadraticSignedBalanceTripleProjectionSearchNative",
+        "CanonicalResidual.NAE.QuadraticStar.Batch.ParityCore.SignedClique.BalanceExchange.TripleProjection.Search.choose_poly"
+      ],
+      [
+        "ResidualNAEQuadraticSignedBalanceTripleProjectionSearchNative",
+        "CanonicalResidual.NAE.QuadraticStar.Batch.ParityCore.SignedClique.BalanceExchange.TripleProjection.Search.trial_poly"
+      ],
+      [
+        "ResidualNAEQuadraticSignedBalanceTripleProjectionNative",
+        "CanonicalResidual.NAE.QuadraticStar.Batch.ParityCore.SignedClique.BalanceExchange.TripleProjection.rewrite_at_poly"
+      ],
+      [
+        "ResidualNAEQuadraticSignedBalanceTripleProjectionNative",
+        "CanonicalResidual.NAE.QuadraticStar.Batch.ParityCore.SignedClique.BalanceExchange.TripleProjection.summarize_poly"
+      ],
+      [
+        "ResidualNAEQuadraticSignedBalanceTripleProjectionNative",
+        "CanonicalResidual.NAE.QuadraticStar.Batch.ParityCore.SignedClique.BalanceExchange.TripleProjection.mask_poly"
+      ],
+      [
+        "ResidualNAEQuadraticSignedBalanceTripleProjectionNative",
+        "CanonicalResidual.NAE.QuadraticStar.Batch.ParityCore.SignedClique.BalanceExchange.TripleProjection.inspect_poly"
+      ],
+      [
+        "ResidualNAEQuadraticSignedBalanceTripleProjectionNative",
+        "CanonicalResidual.NAE.QuadraticStar.Batch.ParityCore.SignedClique.BalanceExchange.TripleProjection.local_query_poly"
+      ],
+      [
+        "ResidualNAEQuadraticSignedBalanceBoundaryProjectionClosureNative",
+        "CanonicalResidual.NAE.QuadraticStar.Batch.ParityCore.SignedClique.BalanceExchange.BoundaryProjection.Closure.solve_poly"
+      ],
+      [
+        "ResidualNAEQuadraticSignedBalanceBoundaryProjectionClosureNative",
+        "CanonicalResidual.NAE.QuadraticStar.Batch.ParityCore.SignedClique.BalanceExchange.BoundaryProjection.Closure.fast_close_poly"
+      ],
+      [
+        "ResidualNAEQuadraticSignedBalanceBoundaryProjectionClosureNative",
+        "CanonicalResidual.NAE.QuadraticStar.Batch.ParityCore.SignedClique.BalanceExchange.BoundaryProjection.Closure.fast_tick_poly"
+      ],
+      [
+        "ResidualNAEQuadraticSignedBalanceBoundaryProjectionClosureNative",
+        "CanonicalResidual.NAE.QuadraticStar.Batch.ParityCore.SignedClique.BalanceExchange.BoundaryProjection.Closure.advance_poly"
+      ],
+      [
+        "ResidualNAEQuadraticSignedBalanceBoundaryProjectionClosureNative",
+        "CanonicalResidual.NAE.QuadraticStar.Batch.ParityCore.SignedClique.BalanceExchange.BoundaryProjection.Closure.advance_some_poly"
+      ],
+      [
+        "ResidualNAEQuadraticSignedBalanceBoundaryProjectionClosureNative",
+        "CanonicalResidual.NAE.QuadraticStar.Batch.ParityCore.SignedClique.BalanceExchange.BoundaryProjection.Closure.plan_poly"
+      ],
+      [
+        "ResidualNAEQuadraticSignedBalanceBoundaryProjectionClosureNative",
+        "CanonicalResidual.NAE.QuadraticStar.Batch.ParityCore.SignedClique.BalanceExchange.BoundaryProjection.Closure.choose_poly"
+      ],
+      [
+        "ResidualNAEQuadraticSignedBalanceBoundaryProjectionClosureNative",
+        "CanonicalResidual.NAE.QuadraticStar.Batch.ParityCore.SignedClique.BalanceExchange.BoundaryProjection.Closure.trial_poly"
+      ],
+      [
+        "ResidualNAEQuadraticSignedBalanceBoundaryProjectionClosureNative",
+        "CanonicalResidual.NAE.QuadraticStar.Batch.ParityCore.SignedClique.BalanceExchange.BoundaryProjection.Closure.assembled_poly"
+      ],
+      [
+        "ResidualNAEQuadraticSignedBalanceBoundaryProjectionNative",
+        "CanonicalResidual.NAE.QuadraticStar.Batch.ParityCore.SignedClique.BalanceExchange.BoundaryProjection.rewritten_poly"
+      ],
+      [
+        "ResidualNAEQuadraticSignedBalanceBoundaryProjectionNative",
+        "CanonicalResidual.NAE.QuadraticStar.Batch.ParityCore.SignedClique.BalanceExchange.BoundaryProjection.reports_poly"
+      ],
+      [
+        "ResidualNAEQuadraticSignedBalanceBoundaryProjectionNative",
+        "CanonicalResidual.NAE.QuadraticStar.Batch.ParityCore.SignedClique.BalanceExchange.BoundaryProjection.summarize_poly"
+      ],
+      [
+        "ResidualNAEQuadraticSignedBalanceBoundaryProjectionNative",
+        "CanonicalResidual.NAE.QuadraticStar.Batch.ParityCore.SignedClique.BalanceExchange.BoundaryProjection.other_phase_poly"
+      ],
+      [
+        "ResidualNAEQuadraticSignedBalanceBoundaryProjectionNative",
+        "CanonicalResidual.NAE.QuadraticStar.Batch.ParityCore.SignedClique.BalanceExchange.BoundaryProjection.local_query_poly"
+      ],
+      [
+        "ResidualNAEQuadraticSignedBalanceArticulationClosureNative",
+        "CanonicalResidual.NAE.QuadraticStar.Batch.ParityCore.SignedClique.BalanceExchange.Articulation.Closure.solve_poly"
+      ],
+      [
+        "ResidualNAEQuadraticSignedBalanceArticulationDecision",
+        "CanonicalResidual.NAE.QuadraticStar.Batch.ParityCore.SignedClique.BalanceExchange.Articulation.decide_banks_poly"
+      ],
+      [
+        "ResidualNAEQuadraticSignedBalanceReducedReach",
+        "CanonicalResidual.NAE.QuadraticStar.Batch.ParityCore.SignedClique.BalanceExchange.ReducedReach.solve_poly"
+      ],
+      [
+        "ResidualNAEQuadraticSignedBalanceReducedReach",
+        "CanonicalResidual.NAE.QuadraticStar.Batch.ParityCore.SignedClique.BalanceExchange.ReducedReach.decide_reduced_poly"
+      ],
+      [
+        "ResidualNAEQuadraticSignedBalanceGramNative",
+        "CanonicalResidual.NAE.QuadraticStar.Batch.ParityCore.SignedClique.BalanceExchange.Gram.solve_poly"
+      ],
+      [
+        "ResidualNAEQuadraticSignedBalanceAffineFeedbackDirect",
+        "CanonicalResidual.NAE.QuadraticStar.Batch.SignedBalanceAffineFeedbackDirect.unified_poly"
+      ],
+      [
+        "ResidualNAEQuadraticSignedBalanceAffineFeedbackDirect",
+        "CanonicalResidual.NAE.QuadraticStar.Batch.SignedBalanceAffineFeedbackDirect.combined_poly"
+      ],
+      [
+        "ResidualNAEQuadraticSignedBalanceFeedbackDirect",
+        "CanonicalResidual.NAE.QuadraticStar.Batch.SignedBalanceFeedbackDirect.combined_poly"
+      ],
+      [
+        "ResidualNAEQuadraticSignedCliqueDirect",
+        "CanonicalResidual.NAE.QuadraticStar.Batch.SignedCliqueDirect.combined_poly"
+      ],
+      [
+        "ResidualNAEQuadraticCliqueSymmetricPairDegreeSplitJointArmAggregateParitySolver",
+        "CanonicalResidual.NAE.QuadraticStar.Batch.CliqueBalance.SymmetricPair.Activation.DegreeSplit.JointArmObjective.parity_combined_poly"
+      ],
+      [
+        "ResidualNAEQuadraticCliqueSymmetricPairDegreeSplitJointArmAggregateTriangleSolver",
+        "CanonicalResidual.NAE.QuadraticStar.Batch.CliqueBalance.SymmetricPair.Activation.DegreeSplit.JointArmObjective.triangle_combined_poly"
+      ],
+      [
+        "ResidualNAEQuadraticCliqueSymmetricPairDegreeSplitJointArmAggregateRelationSolver",
+        "CanonicalResidual.NAE.QuadraticStar.Batch.CliqueBalance.SymmetricPair.Activation.DegreeSplit.JointArmObjective.relation_combined_poly"
+      ],
+      [
+        "ResidualNAEQuadraticCliqueSymmetricPairDegreeSplitJointArmAggregateBoundedSolver",
+        "CanonicalResidual.NAE.QuadraticStar.Batch.CliqueBalance.SymmetricPair.Activation.DegreeSplit.JointArmObjective.bounded_combined_poly"
+      ],
+      [
+        "ResidualNAEQuadraticCliqueSymmetricPairDegreeSplitJointArmAggregateClosedSolver",
+        "CanonicalResidual.NAE.QuadraticStar.Batch.CliqueBalance.SymmetricPair.Activation.DegreeSplit.JointArmObjective.closed_combined_poly"
+      ],
+      [
+        "ResidualNAEQuadraticCliqueSymmetricPairDegreeSplitJointArmAggregateTripleSolver",
+        "CanonicalResidual.NAE.QuadraticStar.Batch.CliqueBalance.SymmetricPair.Activation.DegreeSplit.JointArmObjective.triple_combined_poly"
+      ],
+      [
+        "ResidualNAEQuadraticCliqueSymmetricPairDegreeSplitJointArmAggregateWeightedSolverNative",
+        "CanonicalResidual.NAE.QuadraticStar.Batch.CliqueBalance.SymmetricPair.Activation.DegreeSplit.JointArmObjective.weighted_combined_oracle_poly"
+      ],
+      [
+        "ResidualNAEQuadraticCliqueSymmetricPairDegreeSplitJointArmAggregateFloorSolverNative",
+        "CanonicalResidual.NAE.QuadraticStar.Batch.CliqueBalance.SymmetricPair.Activation.DegreeSplit.JointArmObjective.floor_combined_oracle_poly"
+      ],
+      [
+        "ResidualNAEQuadraticCliqueSymmetricPairDegreeSplitJointArmAggregateWideBankNative",
+        "CanonicalResidual.NAE.QuadraticStar.Batch.CliqueBalance.SymmetricPair.Activation.DegreeSplit.JointArmObjective.wide_combined_oracle_poly"
+      ],
+      [
+        "ResidualNAEQuadraticCliqueSymmetricPairDegreeSplitJointArmAggregateWideBankNative",
+        "CanonicalResidual.NAE.QuadraticStar.Batch.CliqueBalance.SymmetricPair.Activation.DegreeSplit.JointArmObjective.wide_aggregate_decide_poly"
+      ],
+      [
+        "ResidualNAEQuadraticCliqueSymmetricPairDegreeSplitJointArmAggregateProjectedCompileNative",
+        "CanonicalResidual.NAE.QuadraticStar.Batch.CliqueBalance.SymmetricPair.Activation.DegreeSplit.JointArmObjective.projected_unified_decide_poly"
+      ],
+      [
+        "ResidualNAEQuadraticCliqueSymmetricPairDegreeSplitJointArmAggregateProjectedCompileNative",
+        "CanonicalResidual.NAE.QuadraticStar.Batch.CliqueBalance.SymmetricPair.Activation.DegreeSplit.JointArmObjective.projected_combined_oracle_poly"
+      ],
+      [
+        "ResidualNAEQuadraticCliqueSymmetricPairDegreeSplitJointArmAggregateProjectedCompileNative",
+        "CanonicalResidual.NAE.QuadraticStar.Batch.CliqueBalance.SymmetricPair.Activation.DegreeSplit.JointArmObjective.projected_aggregate_decide_poly"
+      ],
+      [
+        "ResidualNAEQuadraticCliqueSymmetricPairDegreeSplitJointArmAggregateOracleEntry",
+        "CanonicalResidual.NAE.QuadraticStar.Batch.CliqueBalance.SymmetricPair.Activation.DegreeSplit.JointArmObjective.sharp_unified_decide_poly"
+      ],
+      [
+        "ResidualNAEQuadraticCliqueSymmetricPairDegreeSplitJointArmAggregateOracleEntry",
+        "CanonicalResidual.NAE.QuadraticStar.Batch.CliqueBalance.SymmetricPair.Activation.DegreeSplit.JointArmObjective.aggregate_oracle_decide_poly"
+      ],
+      [
+        "ResidualNAEQuadraticCliqueSymmetricPairDegreeSplitJointArmAggregateOracleEntry",
+        "CanonicalResidual.NAE.QuadraticStar.Batch.CliqueBalance.SymmetricPair.Activation.DegreeSplit.JointArmObjective.aggregate_oracle_run_poly"
+      ],
+      [
+        "ResidualNAEQuadraticCliqueSymmetricPairDegreeSplitJointArmAggregateOracleEntry",
+        "CanonicalResidual.NAE.QuadraticStar.Batch.CliqueBalance.SymmetricPair.Activation.DegreeSplit.JointArmObjective.aggregate_oracle_encoded_bound"
+      ],
+      [
+        "ResidualNAEQuadraticCliqueSymmetricPairDegreeSplitJointArmAggregateRelationEntryNative",
+        "CanonicalResidual.NAE.QuadraticStar.Batch.CliqueBalance.SymmetricPair.Activation.DegreeSplit.JointArmObjective.aggregate_relation_encoded_bound"
+      ],
+      [
+        "ResidualNAEQuadraticCliqueSymmetricPairDegreeSplitJointArmAggregateRelationEntry",
+        "CanonicalResidual.NAE.QuadraticStar.Batch.CliqueBalance.SymmetricPair.Activation.DegreeSplit.JointArmObjective.aggregate_relation_iterate_resources"
+      ],
+      [
+        "ResidualNAEQuadraticCliqueSymmetricPairDegreeSplitJointArmAnchoredFeedbackRun",
+        "CanonicalResidual.NAE.QuadraticStar.Batch.CliqueBalance.SymmetricPair.Activation.DegreeSplit.JointArmObjective.relation_feedback_iterate_resources"
+      ],
+      [
+        "ResidualNAEQuadraticCliqueSymmetricPairDegreeSplitJointArmAnchoredFeedbackRun",
+        "CanonicalResidual.NAE.QuadraticStar.Batch.CliqueBalance.SymmetricPair.Activation.DegreeSplit.JointArmObjective.relation_feedback_step_resources"
+      ],
+      [
+        "ResidualNAEQuadraticCliqueSymmetricPairDegreeSplitJointArmParityFeedbackRun",
+        "CanonicalResidual.NAE.QuadraticStar.Batch.CliqueBalance.SymmetricPair.Activation.DegreeSplit.JointArmObjective.parity_feedback_step_resources"
+      ],
+      [
+        "ResidualNAEQuadraticCliqueSymmetricPairDegreeSplitJointArmParityFeedback",
+        "CanonicalResidual.NAE.QuadraticStar.Batch.CliqueBalance.SymmetricPair.Activation.DegreeSplit.JointArmObjective.parity_feedback_batch_pending"
+      ],
+      [
+        "ResidualNAEQuadraticCliqueSymmetricPairDegreeSplitJointArmParityFeedback",
+        "CanonicalResidual.NAE.QuadraticStar.Batch.CliqueBalance.SymmetricPair.Activation.DegreeSplit.JointArmObjective.parity_feedback_contract_strict"
+      ],
+      [
+        "ResidualNAEQuadraticCliqueSymmetricPairDegreeSplitJointArmParityFeedback",
+        "CanonicalResidual.NAE.QuadraticStar.Batch.CliqueBalance.SymmetricPair.Activation.DegreeSplit.JointArmObjective.parity_feedback_pin_spec"
+      ],
+      [
+        "ResidualNAEQuadraticCliqueSymmetricPairDegreeSplitJointArmParityFeedback",
+        "CanonicalResidual.NAE.QuadraticStar.Batch.CliqueBalance.SymmetricPair.Activation.DegreeSplit.JointArmObjective.parityFeedbackPins"
+      ],
+      [
+        "ResidualNAEQuadraticCliqueSymmetricPairDegreeSplitJointArmParityFeedback",
+        "CanonicalResidual.NAE.QuadraticStar.Batch.CliqueBalance.SymmetricPair.Activation.DegreeSplit.JointArmObjective.parityReports"
+      ],
+      [
+        "ResidualNAEQuadraticCliqueSymmetricPairDegreeSplitJointArmParityFeedback",
+        "CanonicalResidual.NAE.QuadraticStar.Batch.CliqueBalance.SymmetricPair.Activation.DegreeSplit.JointArmObjective.parityReport"
+      ],
+      [
+        "ResidualNAEQuadraticCliqueSymmetricPairDegreeSplitJointArmRawEnergyEntry",
+        "CanonicalResidual.NAE.QuadraticStar.Batch.CliqueBalance.SymmetricPair.Activation.DegreeSplit.JointArmObjective.rawBooleanDecide"
+      ],
+      [
+        "ResidualNAEQuadraticCliqueSymmetricPairDegreeSplitJointArmRawEnergyEntry",
+        "CanonicalResidual.NAE.QuadraticStar.Batch.CliqueBalance.SymmetricPair.Activation.DegreeSplit.JointArmObjective.rawResidualDecide"
+      ],
+      [
+        "ResidualNAEQuadraticCliqueResidual",
+        "CanonicalResidual.NAE.QuadraticStar.Batch.CliqueBalance.Residual.run"
+      ],
+      [
+        "ResidualNAEQuadraticCliqueResidual",
+        "CanonicalResidual.NAE.QuadraticStar.Batch.CliqueBalance.Residual.prepare"
+      ],
+      [
+        "ResidualNAEQuadraticCliqueResidual",
+        "CanonicalResidual.NAE.QuadraticStar.Batch.CliqueBalance.Residual.initial"
+      ],
+      [
+        "ResidualNAEQuadraticCliqueTripleRewriteEntry",
+        "CanonicalResidual.NAE.QuadraticStar.Batch.CliqueBalance.Recover.TripleBoundary.run"
+      ],
+      [
+        "ResidualNAEQuadraticCliqueTripleRewriteEntry",
+        "CanonicalResidual.NAE.QuadraticStar.Batch.CliqueBalance.Recover.TripleBoundary.afterPairs"
+      ],
+      [
+        "ResidualNAEQuadraticCliqueTripleRewriteEntry",
+        "CanonicalResidual.NAE.QuadraticStar.Batch.CliqueBalance.Recover.TripleBoundary.follow"
+      ],
+      [
+        "ResidualNAEQuadraticCliquePairSummarySweep",
+        "CanonicalResidual.NAE.QuadraticStar.Batch.CliqueBalance.Recover.PairBoundary.Summary.run"
+      ],
+      [
+        "ResidualNAEQuadraticCliquePairBoundaryEntry",
+        "CanonicalResidual.NAE.QuadraticStar.Batch.CliqueBalance.Recover.PairBoundary.run"
+      ],
+      [
+        "ResidualNAEQuadraticCliqueBridgeEntry",
+        "CanonicalResidual.NAE.QuadraticStar.Batch.CliqueBalance.Recover.Bridge.run"
+      ],
+      [
+        "ResidualNAEQuadraticCliqueBridgeEntry",
+        "CanonicalResidual.NAE.QuadraticStar.Batch.CliqueBalance.Recover.Bridge.fallback"
+      ],
+      [
+        "ResidualNAEQuadraticCliqueRecoveredThreshold",
+        "CanonicalResidual.NAE.QuadraticStar.Batch.CliqueBalance.Recover.run"
+      ],
+      [
+        "ResidualNAEQuadraticCliqueEntry",
+        "CanonicalResidual.NAE.QuadraticStar.Batch.CliqueBalance.run"
+      ],
+      [
+        "ResidualNAEQuadraticPaidCoreClosure",
+        "CanonicalResidual.NAE.QuadraticStar.Batch.PaidCore.run"
+      ],
+      [
+        "ResidualNAEQuadraticPaidCoreClosure",
+        "CanonicalResidual.NAE.QuadraticStar.Batch.PaidCore.close"
+      ],
+      [
+        "ResidualNAEQuadraticPaidCoreClosure",
+        "CanonicalResidual.NAE.QuadraticStar.Batch.PaidCore.pass"
+      ],
+      [
+        "ResidualNAEQuadraticParityCoreClosure",
+        "CanonicalResidual.NAE.QuadraticStar.Batch.ParityCore.pass"
+      ],
+      [
+        "ResidualNAEQuadraticTriangleClosure",
+        "CanonicalResidual.NAE.QuadraticStar.Batch.TrianglePacking.pass"
+      ],
+      [
+        "ResidualNAEQuadraticDominanceClosure",
+        "CanonicalResidual.NAE.QuadraticStar.Batch.Dominance.pass"
+      ],
+      [
+        "ResidualNAEQuadraticAlternating",
+        "CanonicalResidual.NAE.QuadraticStar.Batch.Alternating.pass"
+      ],
+      [
+        "ResidualNAEQuadraticIteration",
+        "CanonicalResidual.NAE.QuadraticStar.Batch.Iteration.tick"
+      ],
+      [
+        "ResidualNAEQuadraticIteration",
+        "CanonicalResidual.NAE.QuadraticStar.Batch.Iteration.advance"
+      ],
+      [
+        "ResidualNAEQuadraticBatchDiscover",
+        "CanonicalResidual.NAE.QuadraticStar.Batch.pickCentres"
+      ],
+      [
+        "ResidualNAEQuadraticBatchDiscover",
+        "CanonicalResidual.NAE.QuadraticStar.Batch.catalogue"
+      ],
+      [
+        "ResidualNAEQuadraticBatchDiscover",
+        "CanonicalResidual.NAE.QuadraticStar.Batch.centreReport"
+      ],
+      [
+        "ResidualNAEQuadraticBatchDiscover",
+        "CanonicalResidual.NAE.QuadraticStar.Batch.quarticTicket"
+      ],
+      [
+        "ResidualNAEQuadraticQuartic",
+        "CanonicalResidual.NAE.QuadraticStar.Batch.key"
+      ],
+      [
+        "ResidualNAEQuadraticQuartic",
+        "CanonicalResidual.NAE.QuadraticStar.Batch.names"
+      ],
+      [
+        "ResidualNAEQuadraticReduction",
+        "CanonicalResidual.NAE.QuadraticStar.Four"
+      ],
+      [
+        "ResidualNAEQuadraticReduction",
+        "CanonicalResidual.NAE.QuadraticStar.Spoke"
+      ]
+    ]
+  },
+  "designated": {
+    "module": "ResidualGuardedParityDelayedSyndromeCNFBlockNative",
+    "name": "P_eq_NP_of_native_block_checker",
+    "full": "CanonicalResidual.PhaseJoin.GuardedParityPath.Cut.Streams.Delayed.Factored.Syndrome.CNFBlock.P_eq_NP_of_native_block_checker",
+    "number": null,
+    "line": 170,
+    "lo": 27,
+    "hi": 27,
+    "chain": [
+      [
+        "ResidualGuardedParityDelayedSyndromeCNFBlockNative",
+        "CanonicalResidual.PhaseJoin.GuardedParityPath.Cut.Streams.Delayed.Factored.Syndrome.CNFBlock.P_eq_NP_of_native_block_checker"
+      ],
+      [
+        "ResidualGuardedParityDelayedSyndromeCNFBlockNative",
+        "CanonicalResidual.PhaseJoin.GuardedParityPath.Cut.Streams.Delayed.Factored.Syndrome.CNFBlock.decideThree_exact"
+      ],
+      [
+        "ResidualGuardedParityDelayedSyndromeCNFBlock",
+        "CanonicalResidual.PhaseJoin.GuardedParityPath.Cut.Streams.Delayed.Factored.Syndrome.CNFBlock.encoded_checker_exact"
+      ],
+      [
+        "ResidualGuardedParityDelayedSyndromeReduced",
+        "CanonicalResidual.PhaseJoin.GuardedParityPath.Cut.Streams.Delayed.Factored.Syndrome.acceptsComponentRows_exact"
+      ],
+      [
+        "ResidualGuardedParityDelayedSyndromeReduced",
+        "CanonicalResidual.PhaseJoin.GuardedParityPath.Cut.Streams.Delayed.Factored.Syndrome.checkBlock_exact"
+      ],
+      [
+        "ResidualGuardedParityDelayedSyndromeReduced",
+        "CanonicalResidual.PhaseJoin.GuardedParityPath.Cut.Streams.Delayed.Factored.Syndrome.settle_valid"
+      ],
+      [
+        "ResidualGuardedParityDelayedSyndromeReduced",
+        "CanonicalResidual.PhaseJoin.GuardedParityPath.Cut.Streams.Delayed.Factored.Syndrome.settle_descent"
+      ],
+      [
+        "ResidualGuardedParityDelayedSyndromeReduced",
+        "CanonicalResidual.PhaseJoin.GuardedParityPath.Cut.Streams.Delayed.Factored.Syndrome.settle.eq_1"
+      ],
+      [
+        "ResidualGuardedParityDelayedSyndromeReduced",
+        "CanonicalResidual.PhaseJoin.GuardedParityPath.Cut.Streams.Delayed.Factored.Syndrome.settle.eq_def"
+      ],
+      [
+        "ResidualGuardedParityDelayedSyndromeReduced",
+        "CanonicalResidual.PhaseJoin.GuardedParityPath.Cut.Streams.Delayed.Factored.Syndrome.settle"
+      ],
+      [
+        "ResidualGuardedParityDelayedSyndromeReduced",
+        "CanonicalResidual.PhaseJoin.GuardedParityPath.Cut.Streams.Delayed.Factored.Syndrome.settle._proof_1"
+      ],
+      [
+        "ResidualGuardedParityDelayedSyndromeReduced",
+        "CanonicalResidual.PhaseJoin.GuardedParityPath.Cut.Streams.Delayed.Factored.Syndrome.selectBlock"
+      ],
+      [
+        "ResidualGuardedParityDelayedSyndromeReduced",
+        "CanonicalResidual.PhaseJoin.GuardedParityPath.Cut.Streams.Delayed.Factored.Syndrome.imageBlock"
+      ],
+      [
+        "ResidualGuardedParityDelayedSyndromeReduced",
+        "CanonicalResidual.PhaseJoin.GuardedParityPath.Cut.Streams.Delayed.Factored.Syndrome.checkRows"
+      ],
+      [
+        "ResidualGuardedParityDelayedSyndromeQuotientCover",
+        "CanonicalResidual.PhaseJoin.GuardedParityPath.Cut.Streams.Delayed.Factored.Syndrome.Quotient.improveBody"
+      ],
+      [
+        "ResidualGuardedParityDelayedSyndromeQuotientCover",
+        "CanonicalResidual.PhaseJoin.GuardedParityPath.Cut.Streams.Delayed.Factored.Syndrome.Quotient.improve"
+      ],
+      [
+        "ResidualGuardedParityDelayedSyndromeQuotientCover",
+        "CanonicalResidual.PhaseJoin.GuardedParityPath.Cut.Streams.Delayed.Factored.Syndrome.Quotient.exactCover"
+      ],
+      [
+        "ResidualGuardedParityDelayedSyndromeQuotientCover",
+        "CanonicalResidual.PhaseJoin.GuardedParityPath.Cut.Streams.Delayed.Factored.Syndrome.Quotient.option"
+      ],
+      [
+        "ResidualGuardedParityDelayedSyndromeQuotientClosure",
+        "CanonicalResidual.PhaseJoin.GuardedParityPath.Cut.Streams.Delayed.Factored.Syndrome.Quotient.close"
+      ],
+      [
+        "ResidualGuardedParityDelayedSyndromeQuotientClosure",
+        "CanonicalResidual.PhaseJoin.GuardedParityPath.Cut.Streams.Delayed.Factored.Syndrome.Quotient.grow"
+      ],
+      [
+        "ResidualGuardedParityDelayedSyndromeParallel",
+        "CanonicalResidual.PhaseJoin.GuardedParityPath.Cut.Streams.Delayed.Factored.Syndrome.Parallels.join"
+      ],
+      [
+        "ResidualGuardedParityDelayedSyndromeParallel",
+        "CanonicalResidual.PhaseJoin.GuardedParityPath.Cut.Streams.Delayed.Factored.Syndrome.Parallels.rawJoin"
+      ],
+      [
+        "ResidualGuardedParityDelayedSyndromeParallel",
+        "CanonicalResidual.PhaseJoin.GuardedParityPath.Cut.Streams.Delayed.Factored.Syndrome.Parallels.combineRow"
+      ],
+      [
+        "ResidualGuardedParityDelayedSyndromeParallel",
+        "CanonicalResidual.PhaseJoin.GuardedParityPath.Cut.Streams.Delayed.Factored.Syndrome.Parallels.changes"
+      ],
+      [
+        "ResidualGuardedParityDelayedSyndromeParallel",
+        "CanonicalResidual.PhaseJoin.GuardedParityPath.Cut.Streams.Delayed.Factored.Syndrome.Parallels.rightRhs"
+      ],
+      [
+        "ResidualAffineWidthTwo",
+        "CanonicalResidual.PhaseJoin.AffineWidthTwo.implies"
+      ],
+      [
+        "ResidualAffineWidthTwo",
+        "CanonicalResidual.PhaseJoin.AffineWidthTwo.negate"
+      ],
+      [
+        "ResidualPhaseAffineProjection",
+        "CanonicalResidual.PhaseJoin.AffineRows.Eqn"
+      ]
+    ]
+  },
+  "upper": 104,
+  "top10": [
+    {
+      "module": "ResidualNAEQuadraticSignedBalanceDirectCNF",
+      "name": "P_eq_NP_of_positive_coverage",
+      "full": "CanonicalResidual.NAE.QuadraticStar.Batch.ParityCore.SignedClique.BalanceExchange.WidePortObstruction.Cubes.Direct.P_eq_NP_of_positive_coverage",
+      "number": 2457,
+      "line": 178,
+      "lo": 104,
+      "hi": 104
+    },
+    {
+      "module": "ResidualNAEQuadraticSignedBalanceBoundaryProjectionDirect",
+      "name": "P_eq_NP_of_unified_complete",
+      "full": "CanonicalResidual.NAE.QuadraticStar.Batch.SignedBalanceBoundaryProjectionDirect.P_eq_NP_of_unified_complete",
+      "number": 2443,
+      "line": 81,
+      "lo": 92,
+      "hi": 92
+    },
+    {
+      "module": "ResidualNAEQuadraticSignedBalanceArticulationDirect",
+      "name": "P_eq_NP_of_unified_complete",
+      "full": "CanonicalResidual.NAE.QuadraticStar.Batch.SignedBalanceArticulationDirect.P_eq_NP_of_unified_complete",
+      "number": 2438,
+      "line": 81,
+      "lo": 80,
+      "hi": 80
+    },
+    {
+      "module": "ResidualNAEQuadraticSignedBalanceReducedReachDirect",
+      "name": "P_eq_NP_of_unified_complete",
+      "full": "CanonicalResidual.NAE.QuadraticStar.Batch.SignedBalanceReducedReachDirect.P_eq_NP_of_unified_complete",
+      "number": 2434,
+      "line": 81,
+      "lo": 76,
+      "hi": 76
+    },
+    {
+      "module": "ResidualNAEQuadraticSignedBalanceModFourFeedbackDirect",
+      "name": "P_eq_NP_of_unified_complete",
+      "full": "CanonicalResidual.NAE.QuadraticStar.Batch.SignedBalanceModFourFeedbackDirect.P_eq_NP_of_unified_complete",
+      "number": 2425,
+      "line": 81,
+      "lo": 65,
+      "hi": 65
+    },
+    {
+      "module": "ResidualNAEQuadraticSignedBalanceAffineFeedbackDirect",
+      "name": "P_eq_NP_of_unified_complete",
+      "full": "CanonicalResidual.NAE.QuadraticStar.Batch.SignedBalanceAffineFeedbackDirect.P_eq_NP_of_unified_complete",
+      "number": 2422,
+      "line": 81,
+      "lo": 64,
+      "hi": 64
+    },
+    {
+      "module": "ResidualWidePairSingletonStallHardness",
+      "name": "P_eq_NP_if_backend_covers_value",
+      "full": "CanonicalResidual.WidePairSupport.Capacity.SeparatedMenus.MatchingFrame.StallPadding.P_eq_NP_if_backend_covers_value",
+      "number": 1723,
+      "line": 100,
+      "lo": 64,
+      "hi": 64
+    },
+    {
+      "module": "ResidualNAEQuadraticSignedBalanceFeedbackDirect",
+      "name": "P_eq_NP_of_unified_complete",
+      "full": "CanonicalResidual.NAE.QuadraticStar.Batch.SignedBalanceFeedbackDirect.P_eq_NP_of_unified_complete",
+      "number": 2420,
+      "line": 81,
+      "lo": 63,
+      "hi": 63
+    },
+    {
+      "module": "ResidualNAEQuadraticSignedCliqueDirect",
+      "name": "P_eq_NP_of_unified_complete",
+      "full": "CanonicalResidual.NAE.QuadraticStar.Batch.SignedCliqueDirect.P_eq_NP_of_unified_complete",
+      "number": 2415,
+      "line": 140,
+      "lo": 62,
+      "hi": 62
+    },
+    {
+      "module": "ResidualNAEQuadraticCliqueSymmetricPairDegreeSplitJointArmAggregateParitySolver",
+      "name": "P_eq_NP_of_parity_unified_complete",
+      "full": "CanonicalResidual.NAE.QuadraticStar.Batch.CliqueBalance.SymmetricPair.Activation.DegreeSplit.JointArmObjective.P_eq_NP_of_parity_unified_complete",
+      "number": 2408,
+      "line": 173,
+      "lo": 61,
+      "hi": 61
+    }
+  ],
+  "strict_leaf_checked": true
+}

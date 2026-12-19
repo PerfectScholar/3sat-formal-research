@@ -1,0 +1,27 @@
+import ResidualWidePairCapacityNative
+import ResidualWidePairCapacityReplay
+
+#print axioms CanonicalResidual.WidePairSupport.Capacity.compat_symm
+#print axioms CanonicalResidual.WidePairSupport.Capacity.liveRows_mem
+#print axioms CanonicalResidual.WidePairSupport.Capacity.seed_compat
+#print axioms CanonicalResidual.WidePairSupport.Capacity.model_seed
+#print axioms CanonicalResidual.WidePairSupport.Capacity.allocation_exact
+#print axioms CanonicalResidual.WidePairSupport.Capacity.mem_withEdges
+#print axioms CanonicalResidual.WidePairSupport.Capacity.lift_unique
+#print axioms CanonicalResidual.WidePairSupport.Capacity.allocation_model
+#print axioms CanonicalResidual.WidePairSupport.Capacity.tryAlloc_exact
+#print axioms CanonicalResidual.WidePairSupport.Capacity.inspect_rejects
+#print axioms CanonicalResidual.WidePairSupport.Capacity.inspect_exact
+#print axioms CanonicalResidual.WidePairSupport.Capacity.afterInspect_eq
+#print axioms CanonicalResidual.WidePairSupport.Capacity.decideCNF_exact
+#print axioms CanonicalResidual.WidePairSupport.Capacity.decideCNF_retains
+#print axioms CanonicalResidual.WidePairSupport.Capacity.liveRows_poly
+#print axioms CanonicalResidual.WidePairSupport.Capacity.compat_poly
+#print axioms CanonicalResidual.WidePairSupport.Capacity.withEdges_poly
+#print axioms CanonicalResidual.WidePairSupport.Capacity.lift_poly
+#print axioms CanonicalResidual.WidePairSupport.Capacity.tryAlloc_poly
+#print axioms CanonicalResidual.WidePairSupport.Capacity.inspect_poly
+#print axioms CanonicalResidual.WidePairSupport.Capacity.afterInspect_poly
+#print axioms CanonicalResidual.WidePairSupport.Capacity.decideCNF_poly
+#print axioms CanonicalResidual.WidePairSupport.Capacity.Replay.unguarded_sat
+#print axioms CanonicalResidual.WidePairSupport.Capacity.Replay.wheel_unsat

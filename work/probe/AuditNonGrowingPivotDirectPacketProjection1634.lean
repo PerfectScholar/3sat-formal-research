@@ -1,0 +1,27 @@
+import ResidualNonGrowingPivotDirectPacketProjectionNative
+import ReplayNonGrowingPivotDirectPacketProjection1634
+
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.Direct.privatePivot_exact
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.Direct.test_exact
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.Direct.full_exact
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.Direct.projected_exact
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.Direct.restore_unowned
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.Direct.compile_exact
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.Direct.compile_sat
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.Direct.compile_size
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.Direct.compile_shape
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.Direct.compileRaw_exact
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.Direct.prepare_exact
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.Direct.privatePivot_poly
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.Direct.compile_poly
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.Direct.compileRaw_poly
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.Direct.prepare_poly
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.Direct.P_eq_NP_of_direct_decider
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.Direct.Replay.mixed_guards
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.Direct.Replay.mixed_size
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.Direct.Replay.blanketProjection_wrong
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.Direct.Replay.shared_conflict
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.Direct.Replay.guarded_keeps_conflict
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.Direct.Replay.restores_negative_literal
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.Direct.Replay.refuses_uncovered
+#print axioms CanonicalResidual.NonGrowingPivot.Overlap.PairModes.Direct.Replay.fano_answers

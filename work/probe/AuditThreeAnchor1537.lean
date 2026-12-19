@@ -1,0 +1,26 @@
+import ResidualThreeAnchorCubeComparison
+
+#print axioms CanonicalResidual.ThreeAnchorCube.place_inj
+#print axioms CanonicalResidual.ThreeAnchorCube.common_port
+#print axioms CanonicalResidual.ThreeAnchorCube.copy_row
+#print axioms CanonicalResidual.ThreeAnchorCube.live
+#print axioms CanonicalResidual.ThreeAnchorCube.var_origin
+#print axioms CanonicalResidual.ThreeAnchorCube.row_has_at_most_one_port
+#print axioms CanonicalResidual.ThreeAnchorCube.linear
+#print axioms CanonicalResidual.ThreeAnchorCube.always_private_literal
+#print axioms CanonicalResidual.ThreeAnchorCube.all_ports_extend
+#print axioms CanonicalResidual.ThreeAnchorCube.shape_template
+#print axioms CanonicalResidual.ThreeAnchorCube.table_size
+#print axioms CanonicalResidual.ThreeAnchorCube.connected_two
+#print axioms CanonicalResidual.ThreeAnchorCube.mem_vertices
+#print axioms CanonicalResidual.ThreeAnchorCube.vertex_count
+#print axioms CanonicalResidual.ThreeAnchorCube.image_projects
+#print axioms CanonicalResidual.ThreeAnchorCube.image_sat
+#print axioms CanonicalResidual.ThreeAnchorCube.image_poly
+#print axioms CanonicalResidual.ThreeAnchorCube.two_port_budget
+#print axioms CanonicalResidual.ThreeAnchorCube.no_two_port_layout
+#print axioms CanonicalResidual.ThreeAnchorCube.two_port_fixed
+#print axioms CanonicalResidual.ThreeAnchorCube.image_size
+#print axioms CanonicalResidual.ThreeAnchorCube.image_stalls_joint
+#print axioms CanonicalResidual.ThreeAnchorCube.joint_two_port_npHard
+#print axioms CanonicalResidual.ThreeAnchorCube.matched_two_port_comparison

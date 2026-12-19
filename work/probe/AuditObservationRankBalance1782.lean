@@ -1,0 +1,26 @@
+import ReplayObservationRankBalance1782
+
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.free_length_le_rank
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.rank_mono_scope
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.rank_observation
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.phase_basis_independent
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.rank_phase_add
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.split_rank
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.pieces_rank_le
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.phase_pieces_rank
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.halfBalanced_exact
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.phase_mass_credit
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.phase_mass_strict
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.phase_mass_flat
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.rankVisits_le
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.rank_poly
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.observationRank_poly
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.phasePackets_poly
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.halfBalanced_poly
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.chooseCut_sound
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.chooseCut_progress
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.chooseCut_poly
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.chooseLiveCut_visits
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.chooseLiveCut_poly
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.Replay.balanced_control
+#print axioms CanonicalResidual.PhaseJoin.AffineObservationRank.Conditioned.Replay.unbalanced_control

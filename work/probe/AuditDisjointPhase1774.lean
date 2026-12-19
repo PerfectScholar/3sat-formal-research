@@ -1,0 +1,22 @@
+import ReplayDisjointPhase1774
+
+#print axioms CanonicalResidual.SemanticPivotFactor.DisjointPhases.tail_width
+#print axioms CanonicalResidual.SemanticPivotFactor.DisjointPhases.mandatory_tail
+#print axioms CanonicalResidual.SemanticPivotFactor.DisjointPhases.width_four_required
+#print axioms CanonicalResidual.SemanticPivotFactor.DisjointPhases.product_clause_lower
+#print axioms CanonicalResidual.SemanticPivotFactor.DisjointPhases.tryPivot_refuses
+#print axioms CanonicalResidual.CNFPinHall.trim_empty_iff_hall
+#print axioms CanonicalResidual.CNFPinHall.trim_empty_of_degrees
+#print axioms CanonicalResidual.CNFPinHall.trim_projects_every_boundary_of_degrees
+#print axioms CanonicalResidual.CNFPinHall.trim_full_of_dense_degrees
+#print axioms CanonicalResidual.SemanticPivotFactor.trimSigned_sat
+#print axioms CanonicalResidual.SemanticPivotFactor.trimSigned_poly
+#print axioms CanonicalResidual.SemanticPivotFactor.solveWithHall_exact
+#print axioms CanonicalResidual.SemanticPivotFactor.solveWithHall_poly
+#print axioms CanonicalResidual.SemanticPivotFactor.Replay.seven_disjoint
+#print axioms CanonicalResidual.SemanticPivotFactor.Replay.seven_matching_empty
+#print axioms CanonicalResidual.SemanticPivotFactor.Replay.seven_covered
+#print axioms CanonicalResidual.SemanticPivotFactor.Replay.twelve_matching_full
+#print axioms CanonicalResidual.SemanticPivotFactor.Replay.twelve_disjoint
+#print axioms CanonicalResidual.SemanticPivotFactor.Replay.twelve_unresolved
+#print axioms CanonicalResidual.SemanticPivotFactor.Replay.twelve_sat

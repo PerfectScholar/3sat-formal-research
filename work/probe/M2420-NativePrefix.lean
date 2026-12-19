@@ -1,0 +1,51 @@
+import ResidualNAEQuadraticSignedBalanceParityClosure
+
+namespace CanonicalResidual.NAE.QuadraticStar.Batch.ParityCore.SignedClique.BalanceExchange.Feedback
+
+open Cslib.Logic.PL Cslib.Complexity Turing.MultiTapeTM ComputableInPolyTime
+open Constraint (Balances encVertices encBalances)
+open CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Contraction (table table_poly)
+open CanonicalResidual.NAE.LowOccurrence.Weighted.Triple.Nonnegative.Relative.General.ParityTransport (moveRow move_row_poly)
+set_option maxHeartbeats 500000
+set_option maxRecDepth 18000
+attribute [local irreducible] ComputableInPolyTime
+
+private abbrev N := encNat
+private abbrev B := encBool
+private abbrev P := encPin
+private abbrev Ps := encPins
+private abbrev Ns := encList N
+private abbrev L := encPair N B
+private abbrev Ls := encVertices
+private abbrev Bs := encBalances
+private abbrev T := encList (encPair N (encPair N B))
+abbrev encState := encPair Ps Bs
+private abbrev S := encState
+private abbrev O := encOption S
+
+theorem names_poly : ComputableInPolyTime names Bs Ns :=
+  (ComputableInPolyTime.flatten N).comp (map (map (fst N B)))
+
+theorem scope_poly : ComputableInPolyTime scopeNames S Ns :=
+  listAppend' (SignedClique.scope_poly.comp (fst Ps Bs)) (names_poly.comp (snd Ps Bs))
+
+theorem pool_poly : ComputableInPolyTime pool Ns Ps := by
+  let X := encPair Ns N
+  let x := (fst X N).snd'
+  let y := snd X N
+  let key := x.prod y
+  let two := cons' (key.prod (const (encOut:=B) false))
+    (cons' (key.prod (const (encOut:=B) true)) (const (encOut:=Ps) []))
+  let inner := flatMapWithInput (f:=fun (p : List Nat×Nat) y=>[((p.2,y),false),((p.2,y),true)]) (fst Ns N) two
+  exact flatMapWithInput (f:=fun (ns : List Nat) x=>ns.flatMap (fun y=>[((x,y),false),((x,y),true)])) id' inner
+
+private theorem move_with_poly : ComputableInPolyTime (fun p : CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Contraction.Table×Balances=>p.2.map (moveRow p.1))
+    (encPair T Bs) Bs := by
+  let J := encPair T Bs
+  exact mapWithInput (f:=fun (p : CanonicalResidual.ParityElimination.WidthTwo.SupportForest.Cycles.Contraction.Table×Balances) r=>moveRow p.1 r)
+    (snd T Bs) (move_row_poly.comp ((fst J Ls).fst'.prod (snd J Ls)))
+
+
+#print axioms names_poly
+#print axioms pool_poly
+end CanonicalResidual.NAE.QuadraticStar.Batch.ParityCore.SignedClique.BalanceExchange.Feedback

@@ -1,0 +1,9 @@
+{
+  "snapshot": 2465,
+  "YD_max_confirmed": 56,
+  "YD_scope": "old graph retained, new energy chain of 20 checked; no direct compiled reference to any of 55 prior longest route entries from post-2063 declarations; other candidate routes screened, not an exhaustive proof of maximality in all possible obligation graphs",
+  "ZD_fixed_catalogue": 18,
+  "ZD_components": 2,
+  "ZD": 16,
+  "ZD_scope": "fixed catalogue; screened post-2063 declarations for direct references to RookComponentPrice and ComplementJoin, none; no additional certified connection located"
+}

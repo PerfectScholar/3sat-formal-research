@@ -1,0 +1,18 @@
+import ResidualPhaseChoiceHellyProductSharedAuxImage
+import ResidualPhaseChoiceHellyProductSharedAuxNative
+
+#print axioms CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.ShortTail.RawWidth.SharedAux.mixed_exact
+#print axioms CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.ShortTail.RawWidth.SharedAux.mem_hidden
+#print axioms CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.ShortTail.RawWidth.SharedAux.run_exact
+#print axioms CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.ShortTail.RawWidth.SharedAux.run_satisfiable
+#print axioms CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.ShortTail.RawWidth.SharedAux.extract_permuted
+#print axioms CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.ShortTail.RawWidth.SharedAux.check_permuted
+#print axioms CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.ShortTail.RawWidth.SharedAux.hidden_permuted
+#print axioms CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.ShortTail.RawWidth.SharedAux.run_permuted
+#print axioms CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.ShortTail.RawWidth.SharedAux.hidden_poly
+#print axioms CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.ShortTail.RawWidth.SharedAux.run_poly
+#print axioms CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.ShortTail.RawWidth.SharedAux.image_hidden
+#print axioms CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.ShortTail.RawWidth.SharedAux.image_checks
+#print axioms CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.ShortTail.RawWidth.SharedAux.recover_permuted_image
+#print axioms CanonicalResidual.ProjectionWidth.ChoiceHelly.Critical.ShortTail.RawWidth.SharedAux.recover_distinct_permuted
+

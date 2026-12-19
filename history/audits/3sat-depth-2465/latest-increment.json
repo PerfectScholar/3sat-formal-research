@@ -1,0 +1,45 @@
+{
+  "snapshot": 2467,
+  "base": 2465,
+  "changed_prior_source_or_objects": [],
+  "new_sources": [
+    [
+      "ResidualNAEQuadraticSignedBalancePrivateSpectrumTallyBank.lean",
+      false,
+      false
+    ],
+    [
+      "ResidualNAEQuadraticSignedBalancePrivateSpectrumTallyBankControls.lean",
+      false,
+      false
+    ],
+    [
+      "ResidualNAEQuadraticSignedBalancePrivateSpectrumTallyBankNative.lean",
+      false,
+      false
+    ],
+    [
+      "ResidualNAEQuadraticSignedBalancePrivateSpectrumTallyProject.lean",
+      false,
+      false
+    ],
+    [
+      "ResidualNAEQuadraticSignedBalancePrivateSpectrumTallyProjectControls.lean",
+      false,
+      false
+    ],
+    [
+      "ResidualNAEQuadraticSignedBalancePrivateSpectrumTallyProjectNative.lean",
+      false,
+      false
+    ],
+    [
+      "ResidualNAEQuadraticSignedBalancePrivateSpectrumTallyProjectOrigin.lean",
+      false,
+      false
+    ]
+  ],
+  "XD": 104,
+  "YD_confirmed": 56,
+  "ZD": 16
+}

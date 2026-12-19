@@ -1,0 +1,27 @@
+import ResidualOrientedLinkReductionControls
+
+#print axioms CanonicalResidual.CompanionCollapse.partner_sound
+#print axioms CanonicalResidual.CompanionCollapse.shorten_subset
+#print axioms CanonicalResidual.CompanionCollapse.shorten_sound
+#print axioms CanonicalResidual.CompanionCollapse.collapse_exact
+#print axioms CanonicalResidual.CompanionCollapse.collapse_sat
+#print axioms CanonicalResidual.CompanionCollapse.collapse_length
+#print axioms CanonicalResidual.CompanionCollapse.collapse_poly
+#print axioms CanonicalResidual.OrientedLinkBatch.offer_exact
+#print axioms CanonicalResidual.OrientedLinkBatch.selected_ready
+#print axioms CanonicalResidual.OrientedLinkBatch.no_shared_premise
+#print axioms CanonicalResidual.OrientedLinkBatch.reduce_exact
+#print axioms CanonicalResidual.OrientedLinkBatch.reduce_sat
+#print axioms CanonicalResidual.OrientedLinkBatch.emit_width
+#print axioms CanonicalResidual.OrientedLinkBatch.reduce_width
+#print axioms CanonicalResidual.OrientedLinkBatch.reduce_length
+#print axioms CanonicalResidual.OrientedLinkBatch.selected_poly
+#print axioms CanonicalResidual.OrientedLinkBatch.reduce_poly
+#print axioms CanonicalResidual.OrientedLinkBatch.Reduction.prepare_sat
+#print axioms CanonicalResidual.OrientedLinkBatch.Reduction.prepare_length
+#print axioms CanonicalResidual.OrientedLinkBatch.Reduction.run_exact
+#print axioms CanonicalResidual.OrientedLinkBatch.Reduction.prepare_poly
+#print axioms CanonicalResidual.OrientedLinkBatch.Reduction.run_poly
+#print axioms CanonicalResidual.OrientedLinkBatch.Reduction.Controls.shuffled_compacts
+#print axioms CanonicalResidual.OrientedLinkBatch.Reduction.Controls.shuffled_untagged
+#print axioms CanonicalResidual.OrientedLinkBatch.Reduction.Controls.shared_premise_preserved
