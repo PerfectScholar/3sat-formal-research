@@ -1,6 +1,6 @@
 # Contributing
 
-During the private review phase, publication and licensing decisions remain with PerfectScholar. Once the repository is shared with reviewers, contributors can use the following workflow.
+The public archive welcomes independent review and contributions. Original project material is released under Apache-2.0 as described in LICENSE and NOTICE. Contributors should identify the license and provenance of any separately licensed third-party material they submit.
 
 - Keep each result tied to a specific mathematical question and an exact executable Lean declaration.
 - State assumptions, permitted input class, output semantics and complete cost bounds. Include positive and negative controls where appropriate.

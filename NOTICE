@@ -1,0 +1,10 @@
+3-SAT formal research archive, milestone 2513
+Copyright 2026 PerfectScholar, to the extent of rights held.
+
+This project was initiated and directed by PerfectScholar with OpenAI Codex
+assistance. Third-party materials retain their applicable copyright and license
+notices. Upstream Lean, Cslib Frontier, CSLib, Mathlib and other dependencies
+are cited and pinned in environment/dependencies.json. Cslib Frontier's original
+LICENSE and NOTICE are retained in environment/.
+
+The archive is provided for independent review and continuation of the study.

@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use or discuss this research archive, please cite the snapshot and relevant theorem or milestone."
+title: "3-SAT formal research archive"
+type: software
+authors:
+  - name: PerfectScholar
+version: "2513"
+date-released: 2026-12-19
+license: Apache-2.0
+repository-code: "https://github.com/PerfectScholar/3sat-formal-research"

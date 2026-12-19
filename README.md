@@ -36,6 +36,6 @@ Registered mathematical sources retain their bytes and original relative paths. 
 
 ## Status and contributions
 
-This is a private review snapshot. The maintainer has deferred selection of an open-source license and public release. See [contribution guidance](CONTRIBUTING.md) and [attribution](docs/ATTRIBUTION.md). An open question remains open until a precise statement and its evidence are established. Please report any mistaken claim, import collision, missing dependency, proof replay failure or earlier related work with the source and exact theorem.
+This is a public research snapshot at milestone 2513. Original project material is available under the [Apache License 2.0](LICENSE) to the extent the maintainer has rights to license it. Third-party materials retain their own terms and notices. See [contribution guidance](CONTRIBUTING.md), [attribution](docs/ATTRIBUTION.md) and [citation metadata](CITATION.cff). An open question remains open until a precise statement and its evidence are established. Please report any mistaken claim, import collision, missing dependency, proof replay failure or earlier related work with the source and exact theorem.
 
 The snapshot does not claim P=NP or P≠NP, nor does it certify the novelty of every result. Read individual theorem types, applicability hypotheses, axiom reports and cost models.
